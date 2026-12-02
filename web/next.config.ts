@@ -42,6 +42,7 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   outputFileTracingIncludes: { "/api/card/[...parts]": ["./src/assets/fonts/**"] },
   images: {
+    unoptimized: true,
     remotePatterns: IMAGE_HOSTS.map((hostname) => ({ protocol: "https" as const, hostname, pathname: "/**" })),
   },
   turbopack: {
