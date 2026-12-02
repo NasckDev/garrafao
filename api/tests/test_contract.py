@@ -39,6 +39,9 @@ RESPONSE_MODELS: list[tuple[str, Any]] = [
 ]
 
 
+ACCOUNT_PREFIXES = ("/api/v1/me", "/api/v1/auth/", "/api/v1/challenge/", "/api/v1/nicknames/")
+
+
 def compact(body: Any) -> str:
     return json.dumps(body, ensure_ascii=False, separators=(",", ":"))
 
@@ -69,12 +72,12 @@ def test_error_bodies_fit_api_error() -> None:
 
 def test_openapi_lists_every_route_with_its_model(api: Api) -> None:
     schema = api.get("/api/v1/openapi.json").json()
-    assert len(schema["paths"]) == 25
+    assert len(schema["paths"]) == 42
     draft = schema["components"]["schemas"]["DraftAthlete"]
     assert "from" in draft["properties"] and "from_" not in draft["properties"]
     assert "HTTPValidationError" not in schema["components"]["schemas"]
     for path, operations in schema["paths"].items():
-        if not path.startswith(("/api/v1/polls/", "/api/v1/groups", "/api/v1/push/")):
+        if not path.startswith(("/api/v1/polls/", "/api/v1/groups", "/api/v1/push/", *ACCOUNT_PREFIXES)):
             assert set(operations["get"]["responses"]) == {"200", "400", "404", "502"}
     vote = schema["paths"]["/api/v1/polls/{gameId}"]["post"]
     assert set(vote["responses"]) == {"200", "400", "403", "404", "409", "413", "415", "429", "502", "503"}
@@ -105,6 +108,8 @@ def test_migration_file_matches_the_schema_the_api_ensures() -> None:
         "003_rate_limits.sql",
         "004_groups.sql",
         "005_push_subs.sql",
+        "006_accounts.sql",
+        "007_challenge.sql",
     ]
     statements = [statement for path in files for statement in _statements(path.read_text(encoding="utf-8"))]
     assert statements == [re.sub(r"\s+", " ", s) for s in SCHEMA_STATEMENTS]

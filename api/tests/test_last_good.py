@@ -160,7 +160,7 @@ class TestPostgresSchema:
         pg._connect = connect  # type: ignore[method-assign]
         await asyncio.gather(*(pg.save("teams", "", [], FIXTURE_NOW) for _ in range(3)))
         await pg.save("news", "", [], FIXTURE_NOW)
-        assert executed.count("create") == len(SCHEMA_STATEMENTS)
+        assert len(executed) - executed.count("insert") == len(SCHEMA_STATEMENTS)
         assert executed.count("insert") == 4
 
     async def test_schema_failure_is_retried_later_and_only_logged(self) -> None:
@@ -177,7 +177,7 @@ class TestPostgresSchema:
         await last_good.remember("teams", "", [], FIXTURE_NOW)
         assert logs == ["[api/v1] op=teams last_good save failed: ConnectionError"]
         await last_good.remember("news", "", [], FIXTURE_NOW)
-        assert executed == ["create"] * len(SCHEMA_STATEMENTS) + ["insert"]
+        assert executed == [statement.split()[0] for statement in SCHEMA_STATEMENTS] + ["insert"]
 
     def test_without_database_url_there_is_no_store(self, monkeypatch: pytest.MonkeyPatch) -> None:
         monkeypatch.delenv("DATABASE_URL", raising=False)

@@ -21,6 +21,12 @@ LOCAL_ORIGIN = re.compile(r"http://(localhost|127\.0\.0\.1)(:[0-9]{1,5})?")
 SAFE_METHODS = frozenset({"GET", "HEAD", "OPTIONS"})
 
 MAX_BODY_BYTES = 1024
+BODY_LIMITS = {
+    "/api/v1/me/passkeys/verify": 8192,
+    "/api/v1/auth/passkey/verify": 8192,
+    "/api/v1/me/groups/claim": 4096,
+}
+"""Corpos maiores por natureza: credencial WebAuthn e a lista de convites do aparelho."""
 MAX_QUERY_BYTES = 1024
 REQUESTS_PER_WINDOW = 120
 WINDOW_S = 60
@@ -161,15 +167,16 @@ class EdgeGuard:
         if not origin_allowed(headers):
             await self._reject(scope, send, 403)
             return None
+        limit = BODY_LIMITS.get(scope.get("path", ""), MAX_BODY_BYTES)
         declared = headers.get("content-length")
-        if declared is not None and (not declared.strip().isdigit() or int(declared) > MAX_BODY_BYTES):
+        if declared is not None and (not declared.strip().isdigit() or int(declared) > limit):
             await self._reject(scope, send, 413)
             return None
         body = bytearray()
         while True:
             message = await receive()
             body.extend(message.get("body", b""))
-            if len(body) > MAX_BODY_BYTES:
+            if len(body) > limit:
                 await self._reject(scope, send, 413)
                 return None
             if not message.get("more_body", False):

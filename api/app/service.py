@@ -43,6 +43,7 @@ class Deps:
     database: Database | None
     limiter: RateLimiter
     push_transport: httpx.AsyncBaseTransport | None = None
+    google_transport: httpx.AsyncBaseTransport | None = None
     memo: dict[str, Any] = field(default_factory=dict)
 
 

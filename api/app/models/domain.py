@@ -3,7 +3,7 @@ Contrato JSON das respostas, espelhando server/types.ts (mesmos nomes de campo).
 Todo campo que a fonte pode omitir é `null`, nunca um valor inventado.
 """
 
-from typing import Annotated, Literal
+from typing import Annotated, Any, Literal
 from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, Field
@@ -498,6 +498,167 @@ class CronReport(Model):
     notified: int
     removed: int
     failed: int
+
+
+class Linked(Model):
+    google: bool
+    passkeys: int
+    recovery: bool = Field(description="Há um código de recuperação ativo (vale uma entrada).")
+
+
+class AccountStats(Model):
+    challengesPlayed: int
+    challengesSolved: int
+    groups: int
+
+
+class Profile(Model):
+    id: str
+    nickname: str
+    tag: int = Field(description="0 a 9999; exibido com 4 dígitos.")
+    display: str = Field(description="Apelido com a tag, ex.: MãoQuente#0042.")
+    linked: Linked
+    stats: AccountStats
+
+
+class RenameBody(Model):
+    nickname: str = Field(max_length=64, description="3 a 20 letras, números ou _; sem palavrão.")
+
+
+class NicknameSuggestions(Model):
+    suggestions: list[str]
+
+
+class Providers(Model):
+    google: bool
+    passkey: bool
+    recovery: bool
+
+
+class RecoveryCode(Model):
+    code: str = Field(description="Mostrado só agora: XXXXX-XXXXX-XXXXX-XXXXX. Vale uma entrada.")
+
+
+class RecoveryLogin(Model):
+    code: str = Field(max_length=64)
+
+
+class WebAuthnCredential(Model):
+    """Credencial do navegador serializada (PublicKeyCredential.toJSON())."""
+
+    model_config = ConfigDict(extra="allow")
+
+    id: str = Field(max_length=1400)
+    rawId: str = Field(max_length=1400)
+    type: Literal["public-key"]
+    response: dict[str, Any]
+
+
+class MyGroup(Model):
+    group: GroupInfo
+    member: MemberInfo
+
+
+class MyGroups(Model):
+    groups: list[MyGroup]
+
+
+class ClaimItem(Model):
+    code: str = Field(max_length=32)
+    token: str = Field(max_length=64)
+
+
+class ClaimBody(Model):
+    items: list[ClaimItem] = Field(min_length=1, max_length=20)
+
+
+class ClaimResult(Model):
+    claimed: list[str] = Field(description="Convites cujos membros passaram para a conta.")
+    skipped: int
+
+
+class Clue(Model):
+    label: str
+    value: str
+    mark: Literal["hit", "near", "miss"]
+    arrow: Literal["", "↑", "↓"]
+
+
+class ChallengePlayer(Model):
+    id: str
+    name: str
+    headshot: str | None
+
+
+class ChallengeGuess(Model):
+    player: ChallengePlayer
+    clues: list[Clue]
+
+
+class ChallengeStatus(Model):
+    guesses: list[ChallengeGuess]
+    hints: list[str]
+    hintsUsed: int
+    solved: bool
+    over: bool
+    left: int
+    ms: int | None
+    answer: ChallengePlayer | None = Field(description="Só depois do fim da partida.")
+
+
+class ChallengeToday(Model):
+    day: str = Field(description="AAAA-MM-DD no horário de Brasília.")
+    maxGuesses: int
+    playerIds: list[str]
+    hints: list[str] = Field(description="A primeira dica do dia.")
+    hintsAvailable: int
+    status: ChallengeStatus | None = Field(description="Partida da conta; `null` sem sessão.")
+
+
+class GuessBody(Model):
+    playerId: str = Field(max_length=12)
+
+
+class GuessResult(Model):
+    day: str
+    player: ChallengePlayer
+    clues: list[Clue]
+    status: ChallengeStatus
+
+
+class HintResult(Model):
+    day: str
+    status: ChallengeStatus
+
+
+class DayRank(Model):
+    rank: int
+    display: str
+    guesses: int
+    ms: int
+
+
+class SeasonRank(Model):
+    rank: int
+    display: str
+    points: int = Field(description="9 menos as tentativas, por desafio resolvido.")
+    solved: int
+    streak: int
+    best: int
+
+
+class DayLeaderboard(Model):
+    scope: Literal["day"]
+    day: str
+    entries: list[DayRank]
+    me: DayRank | None
+
+
+class SeasonLeaderboard(Model):
+    scope: Literal["season"]
+    season: int
+    entries: list[SeasonRank]
+    me: SeasonRank | None
 
 
 class ApiError(Model):
