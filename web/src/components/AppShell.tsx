@@ -53,6 +53,10 @@ function Shell({ children }: { children: ReactNode }) {
     const standalone = window.matchMedia?.("(display-mode: standalone)").matches === true;
     trackOpened(sessionStorageOrNull(), state.optOut === true, standalone ? { modo: "app" } : undefined);
     const frame = window.requestAnimationFrame(() => {
+      if (window.location.pathname !== "/") {
+        document.documentElement.classList.remove(INTRO_VEIL);
+        return;
+      }
       if (state.intro) {
         document.documentElement.classList.remove(INTRO_VEIL);
         if (!state.teams.length && !state.skipTeam) setTeamsOpen(true);
