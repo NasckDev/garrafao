@@ -1,0 +1,298 @@
+{
+ "team": {
+  "id": "18",
+  "abbreviation": "NY",
+  "displayName": "New York Knicks",
+  "name": "Knicks",
+  "color": "1d428a",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png"
+ },
+ "athletes": [
+  {
+   "id": "4683730",
+   "displayName": "Jaden Akins",
+   "fullName": "Jaden Akins",
+   "jersey": "14",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683730.png"
+   },
+   "birthPlace": {
+    "city": "Farmington",
+    "state": "MI",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4277869",
+   "displayName": "Jose Alvarado",
+   "fullName": "Jose Alvarado",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4277869.png"
+   },
+   "birthPlace": {
+    "city": "Brooklyn",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3934719",
+   "displayName": "OG Anunoby",
+   "fullName": "OG Anunoby",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3934719.png"
+   },
+   "birthPlace": {
+    "city": "London",
+    "country": "England"
+   }
+  },
+  {
+   "id": "3147657",
+   "displayName": "Mikal Bridges",
+   "fullName": "Mikal Bridges",
+   "jersey": "25",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3147657.png"
+   },
+   "birthPlace": {
+    "city": "Malvern",
+    "state": "PA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3934672",
+   "displayName": "Jalen Brunson",
+   "fullName": "Jalen Brunson",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png"
+   },
+   "birthPlace": {
+    "city": "New Brunswick",
+    "state": "NJ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "2528426",
+   "displayName": "Jordan Clarkson",
+   "fullName": "Jordan Clarkson",
+   "jersey": "00",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2528426.png"
+   },
+   "birthPlace": {
+    "city": "San Antonio",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5211983",
+   "displayName": "Pacome Dadiet",
+   "fullName": "Pacome Dadiet",
+   "jersey": "4",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5211983.png"
+   },
+   "birthPlace": {
+    "city": "Aubagne",
+    "country": "France"
+   }
+  },
+  {
+   "id": "5289900",
+   "displayName": "Mohamed Diawara",
+   "fullName": "Mohamed Diawara",
+   "jersey": "51",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5289900.png"
+   },
+   "birthPlace": {
+    "city": "Paris",
+    "country": "France"
+   }
+  },
+  {
+   "id": "6585",
+   "displayName": "Andre Drummond",
+   "fullName": "Andre Drummond",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/6585.png"
+   },
+   "birthPlace": {
+    "city": "Mount Vernon",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3062679",
+   "displayName": "Josh Hart",
+   "fullName": "Josh Hart",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3062679.png"
+   },
+   "birthPlace": {
+    "city": "Silver Spring",
+    "state": "MD",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4897943",
+   "displayName": "Dalton Knecht",
+   "fullName": "Dalton Knecht",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4897943.png"
+   },
+   "birthPlace": {
+    "city": "Thornton",
+    "state": "CO",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433225",
+   "displayName": "Tyler Kolek",
+   "fullName": "Tyler Kolek",
+   "jersey": "13",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433225.png"
+   },
+   "birthPlace": {
+    "city": "Cumberland",
+    "state": "RI",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4431823",
+   "displayName": "Miles McBride",
+   "fullName": "Miles McBride",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431823.png"
+   },
+   "birthPlace": {
+    "city": "Cincinnati",
+    "state": "OH",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4838721",
+   "displayName": "Tyler Nickel",
+   "fullName": "Tyler Nickel",
+   "jersey": "55",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4838721.png"
+   },
+   "birthPlace": {
+    "city": "Harrisonburg",
+    "state": "VA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3914044",
+   "displayName": "Landry Shamet",
+   "fullName": "Landry Shamet",
+   "jersey": "44",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3914044.png"
+   },
+   "birthPlace": {
+    "city": "Kansas City",
+    "state": "MO",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3136195",
+   "displayName": "Karl-Anthony Towns",
+   "fullName": "Karl-Anthony Towns",
+   "jersey": "32",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3136195.png"
+   },
+   "birthPlace": {
+    "city": "Edison",
+    "state": "NJ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432808",
+   "displayName": "James Wiseman",
+   "fullName": "James Wiseman",
+   "jersey": "35",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432808.png"
+   },
+   "birthPlace": {
+    "city": "Nashville",
+    "state": "TN",
+    "country": "USA"
+   }
+  }
+ ]
+}

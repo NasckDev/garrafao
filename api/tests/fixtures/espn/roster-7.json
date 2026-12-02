@@ -1,0 +1,300 @@
+{
+ "team": {
+  "id": "7",
+  "abbreviation": "DEN",
+  "displayName": "Denver Nuggets",
+  "name": "Nuggets",
+  "color": "0e2240",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png"
+ },
+ "athletes": [
+  {
+   "id": "4277848",
+   "displayName": "Marvin Bagley III",
+   "fullName": "Marvin Bagley III",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4277848.png"
+   },
+   "birthPlace": {
+    "city": "Phoenix",
+    "state": "AZ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4431767",
+   "displayName": "Christian Braun",
+   "fullName": "Christian Braun",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431767.png"
+   },
+   "birthPlace": {
+    "city": "Burlington",
+    "state": "KS",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4698719",
+   "displayName": "Trevon Brazile",
+   "fullName": "Trevon Brazile",
+   "jersey": "7",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4698719.png"
+   },
+   "birthPlace": {
+    "city": "Springfield",
+    "state": "MO",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3978",
+   "displayName": "DeMar DeRozan",
+   "fullName": "DeMar DeRozan",
+   "jersey": "10",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3978.png"
+   },
+   "birthPlace": {
+    "city": "Compton",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4065813",
+   "displayName": "Alpha Diallo",
+   "fullName": "Alpha Diallo",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4065813.png"
+   },
+   "birthPlace": {
+    "city": "New York",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3064290",
+   "displayName": "Aaron Gordon",
+   "fullName": "Aaron Gordon",
+   "jersey": "32",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3064290.png"
+   },
+   "birthPlace": {
+    "city": "San Jose",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433607",
+   "displayName": "DaRon Holmes II",
+   "fullName": "DaRon Holmes II",
+   "jersey": "14",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433607.png"
+   },
+   "birthPlace": {
+    "city": "Goodyear",
+    "state": "AZ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4565698",
+   "displayName": "Bryce Hopkins",
+   "fullName": "Bryce Hopkins",
+   "jersey": "13",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4565698.png"
+   },
+   "birthPlace": {
+    "city": "Oak Park",
+    "state": "IL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3138196",
+   "displayName": "Cameron Johnson",
+   "fullName": "Cameron Johnson",
+   "jersey": "23",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3138196.png"
+   },
+   "birthPlace": {
+    "city": "Moon Township",
+    "state": "PA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3112335",
+   "displayName": "Nikola Jokic",
+   "fullName": "Nikola Jokic",
+   "jersey": "15",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3112335.png"
+   },
+   "birthPlace": {
+    "city": "Sombor",
+    "country": "Serbia"
+   }
+  },
+  {
+   "id": "4592427",
+   "displayName": "Spencer Jones",
+   "fullName": "Spencer Jones",
+   "jersey": "21",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4592427.png"
+   },
+   "birthPlace": {
+    "city": "Roeland Park",
+    "state": "KS",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3135046",
+   "displayName": "Tyus Jones",
+   "fullName": "Tyus Jones",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3135046.png"
+   },
+   "birthPlace": {
+    "city": "Burnsville",
+    "state": "MN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3936299",
+   "displayName": "Jamal Murray",
+   "fullName": "Jamal Murray",
+   "jersey": "27",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3936299.png"
+   },
+   "birthPlace": {
+    "city": "Kitchener",
+    "state": "ON",
+    "country": "Canada"
+   }
+  },
+  {
+   "id": "4433629",
+   "displayName": "Ryan Nembhard",
+   "fullName": "Ryan Nembhard",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433629.png"
+   },
+   "birthPlace": {
+    "city": "Aurora",
+    "state": "ON",
+    "country": "Canada"
+   }
+  },
+  {
+   "id": "4431690",
+   "displayName": "Zeke Nnaji",
+   "fullName": "Zeke Nnaji",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431690.png"
+   },
+   "birthPlace": {
+    "city": "Lakeville",
+    "state": "MN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432181",
+   "displayName": "Julian Strawther",
+   "fullName": "Julian Strawther",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432181.png"
+   },
+   "birthPlace": {
+    "city": "Las Vegas",
+    "state": "NV",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5105592",
+   "displayName": "Cam Whitmore",
+   "fullName": "Cam Whitmore",
+   "jersey": "00",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105592.png"
+   },
+   "birthPlace": {
+    "city": "Odenton",
+    "state": "MD",
+    "country": "USA"
+   }
+  }
+ ]
+}

@@ -1,0 +1,4984 @@
+{
+  "components": {
+    "schemas": {
+      "ApiError": {
+        "additionalProperties": false,
+        "properties": {
+          "error": {
+            "title": "Error",
+            "type": "string"
+          }
+        },
+        "required": [
+          "error"
+        ],
+        "title": "ApiError",
+        "type": "object"
+      },
+      "Athlete": {
+        "additionalProperties": false,
+        "properties": {
+          "active": {
+            "title": "Active",
+            "type": "boolean"
+          },
+          "age": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Age"
+          },
+          "birthPlace": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Birthplace"
+          },
+          "college": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "College"
+          },
+          "draft": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DraftSlot"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "experience": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Experience"
+          },
+          "first": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "First"
+          },
+          "headshot": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Headshot"
+          },
+          "heightIn": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Heightin"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "jersey": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Jersey"
+          },
+          "last": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Last"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "position": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Position"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "summary": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AthleteSummary"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Resumo da temporada publicado junto ao perfil."
+          },
+          "team": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TeamRef"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "weightLb": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Weightlb"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "first",
+          "last",
+          "jersey",
+          "position",
+          "team",
+          "headshot",
+          "heightIn",
+          "weightLb",
+          "age",
+          "birthPlace",
+          "college",
+          "draft",
+          "experience",
+          "active",
+          "summary"
+        ],
+        "title": "Athlete",
+        "type": "object"
+      },
+      "AthleteBrief": {
+        "additionalProperties": false,
+        "properties": {
+          "headshot": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Headshot"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "position": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Position"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "headshot",
+          "position"
+        ],
+        "title": "AthleteBrief",
+        "type": "object"
+      },
+      "AthleteStats": {
+        "additionalProperties": false,
+        "properties": {
+          "career": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/StatLine"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "season": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/StatLine"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Médias da temporada regular corrente."
+          }
+        },
+        "required": [
+          "season",
+          "career"
+        ],
+        "title": "AthleteStats",
+        "type": "object"
+      },
+      "AthleteSummary": {
+        "additionalProperties": false,
+        "properties": {
+          "ast": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ast"
+          },
+          "fg": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fg"
+          },
+          "label": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Label"
+          },
+          "pts": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pts"
+          },
+          "reb": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reb"
+          }
+        },
+        "required": [
+          "label",
+          "pts",
+          "reb",
+          "ast",
+          "fg"
+        ],
+        "title": "AthleteSummary",
+        "type": "object"
+      },
+      "Award": {
+        "additionalProperties": false,
+        "properties": {
+          "key": {
+            "enum": [
+              "mvp",
+              "finals-mvp",
+              "roy",
+              "dpoy",
+              "sixth",
+              "mip",
+              "clutch",
+              "cup-mvp",
+              "allstar-mvp"
+            ],
+            "title": "Key",
+            "type": "string"
+          },
+          "name": {
+            "description": "Nome em pt-BR.",
+            "title": "Name",
+            "type": "string"
+          },
+          "sourceName": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Nome original na fonte (inglês).",
+            "title": "Sourcename"
+          },
+          "winners": {
+            "items": {
+              "$ref": "#/components/schemas/AwardWinner"
+            },
+            "title": "Winners",
+            "type": "array"
+          }
+        },
+        "required": [
+          "key",
+          "name",
+          "sourceName",
+          "winners"
+        ],
+        "title": "Award",
+        "type": "object"
+      },
+      "AwardWinner": {
+        "additionalProperties": false,
+        "properties": {
+          "athlete": {
+            "$ref": "#/components/schemas/AthleteBrief"
+          },
+          "team": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TeamRef"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Time pelo qual o prêmio foi dado."
+          }
+        },
+        "required": [
+          "athlete",
+          "team"
+        ],
+        "title": "AwardWinner",
+        "type": "object"
+      },
+      "Brazilian": {
+        "additionalProperties": false,
+        "properties": {
+          "headshot": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Headshot"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "position": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Position"
+          },
+          "team": {
+            "$ref": "#/components/schemas/TeamRef"
+          },
+          "teamAbbr": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Teamabbr"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "teamAbbr",
+          "position",
+          "headshot",
+          "team"
+        ],
+        "title": "Brazilian",
+        "type": "object"
+      },
+      "ConferenceStandings": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "enum": [
+              "east",
+              "west"
+            ],
+            "title": "Id",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "teams": {
+            "items": {
+              "$ref": "#/components/schemas/TeamStanding"
+            },
+            "title": "Teams",
+            "type": "array"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "teams"
+        ],
+        "title": "ConferenceStandings",
+        "type": "object"
+      },
+      "CreateGroup": {
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "description": "De 1 a 40 letras, números, espaço, ponto, hífen, apóstrofo ou _.",
+            "maxLength": 200,
+            "title": "Name",
+            "type": "string"
+          },
+          "nickname": {
+            "description": "De 1 a 24 caracteres, mesmas regras do nome.",
+            "maxLength": 200,
+            "title": "Nickname",
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "nickname"
+        ],
+        "title": "CreateGroup",
+        "type": "object"
+      },
+      "CupGroup": {
+        "additionalProperties": false,
+        "properties": {
+          "count": {
+            "title": "Count",
+            "type": "integer"
+          },
+          "first": {
+            "title": "First",
+            "type": "string"
+          },
+          "last": {
+            "title": "Last",
+            "type": "string"
+          }
+        },
+        "required": [
+          "count",
+          "first",
+          "last"
+        ],
+        "title": "CupGroup",
+        "type": "object"
+      },
+      "CupInfo": {
+        "additionalProperties": false,
+        "properties": {
+          "group": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/CupGroup"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "knockout": {
+            "items": {
+              "$ref": "#/components/schemas/SeasonEvent"
+            },
+            "title": "Knockout",
+            "type": "array"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Name"
+          },
+          "rounds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rounds"
+          }
+        },
+        "required": [
+          "name",
+          "rounds",
+          "group",
+          "knockout"
+        ],
+        "title": "CupInfo",
+        "type": "object"
+      },
+      "DraftAthlete": {
+        "additionalProperties": false,
+        "properties": {
+          "from": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "From"
+          },
+          "headshot": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Headshot"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "position": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Position"
+          }
+        },
+        "required": [
+          "name",
+          "position",
+          "from",
+          "headshot"
+        ],
+        "title": "DraftAthlete",
+        "type": "object"
+      },
+      "DraftInfo": {
+        "additionalProperties": false,
+        "properties": {
+          "end": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "End"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "picks": {
+            "items": {
+              "$ref": "#/components/schemas/DraftPick"
+            },
+            "title": "Picks",
+            "type": "array"
+          },
+          "rounds": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rounds"
+          },
+          "start": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Start"
+          },
+          "state": {
+            "anyOf": [
+              {
+                "enum": [
+                  "pre",
+                  "in",
+                  "post"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "State"
+          },
+          "statusText": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Statustext"
+          },
+          "year": {
+            "title": "Year",
+            "type": "number"
+          }
+        },
+        "required": [
+          "year",
+          "name",
+          "start",
+          "end",
+          "rounds",
+          "state",
+          "statusText",
+          "picks"
+        ],
+        "title": "DraftInfo",
+        "type": "object"
+      },
+      "DraftPick": {
+        "additionalProperties": false,
+        "properties": {
+          "athlete": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DraftAthlete"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "overall": {
+            "title": "Overall",
+            "type": "number"
+          },
+          "pick": {
+            "title": "Pick",
+            "type": "number"
+          },
+          "round": {
+            "title": "Round",
+            "type": "number"
+          },
+          "team": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TeamRef"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "tradeNote": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tradenote"
+          },
+          "traded": {
+            "title": "Traded",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "overall",
+          "round",
+          "pick",
+          "team",
+          "athlete",
+          "traded",
+          "tradeNote"
+        ],
+        "title": "DraftPick",
+        "type": "object"
+      },
+      "DraftSlot": {
+        "additionalProperties": false,
+        "properties": {
+          "pick": {
+            "title": "Pick",
+            "type": "integer"
+          },
+          "round": {
+            "title": "Round",
+            "type": "integer"
+          },
+          "year": {
+            "title": "Year",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "year",
+          "round",
+          "pick"
+        ],
+        "title": "DraftSlot",
+        "type": "object"
+      },
+      "FinalsResult": {
+        "additionalProperties": false,
+        "properties": {
+          "champion": {
+            "$ref": "#/components/schemas/TeamRef"
+          },
+          "decidedAt": {
+            "description": "Data (ISO, UTC) do último jogo da série.",
+            "title": "Decidedat",
+            "type": "string"
+          },
+          "losses": {
+            "title": "Losses",
+            "type": "integer"
+          },
+          "runnerUp": {
+            "$ref": "#/components/schemas/TeamRef"
+          },
+          "wins": {
+            "title": "Wins",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "champion",
+          "runnerUp",
+          "wins",
+          "losses",
+          "decidedAt"
+        ],
+        "title": "FinalsResult",
+        "type": "object"
+      },
+      "Game": {
+        "additionalProperties": false,
+        "properties": {
+          "away": {
+            "$ref": "#/components/schemas/GameCompetitor"
+          },
+          "clock": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Clock"
+          },
+          "date": {
+            "description": "ISO 8601 em UTC, como a fonte publica.",
+            "title": "Date",
+            "type": "string"
+          },
+          "detail": {
+            "description": "Texto curto original da fonte, usado só como último recurso.",
+            "title": "Detail",
+            "type": "string"
+          },
+          "home": {
+            "$ref": "#/components/schemas/GameCompetitor"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "regular",
+              "cup",
+              "allstar",
+              "preseason",
+              "playin",
+              "playoffs"
+            ],
+            "title": "Kind",
+            "type": "string"
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Note"
+          },
+          "period": {
+            "title": "Period",
+            "type": "number"
+          },
+          "state": {
+            "enum": [
+              "pre",
+              "in",
+              "post"
+            ],
+            "title": "State",
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "scheduled",
+              "live",
+              "halftime",
+              "end-period",
+              "final",
+              "postponed",
+              "canceled",
+              "delayed",
+              "unknown"
+            ],
+            "title": "Status",
+            "type": "string"
+          },
+          "timeValid": {
+            "description": "Falso quando a fonte ainda não definiu o horário.",
+            "title": "Timevalid",
+            "type": "boolean"
+          },
+          "venue": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Venue"
+          }
+        },
+        "required": [
+          "id",
+          "date",
+          "timeValid",
+          "state",
+          "status",
+          "period",
+          "clock",
+          "detail",
+          "kind",
+          "note",
+          "venue",
+          "home",
+          "away"
+        ],
+        "title": "Game",
+        "type": "object"
+      },
+      "GameCompetitor": {
+        "additionalProperties": false,
+        "properties": {
+          "homeAway": {
+            "enum": [
+              "home",
+              "away"
+            ],
+            "title": "Homeaway",
+            "type": "string"
+          },
+          "linescores": {
+            "description": "Pontos por período (quartos e prorrogações), na ordem.",
+            "items": {
+              "type": "number"
+            },
+            "title": "Linescores",
+            "type": "array"
+          },
+          "record": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Record"
+          },
+          "score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Score"
+          },
+          "team": {
+            "$ref": "#/components/schemas/TeamRef"
+          },
+          "winner": {
+            "title": "Winner",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "team",
+          "homeAway",
+          "score",
+          "linescores",
+          "winner",
+          "record"
+        ],
+        "title": "GameCompetitor",
+        "type": "object"
+      },
+      "GameDetail": {
+        "additionalProperties": false,
+        "properties": {
+          "attendance": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Attendance"
+          },
+          "game": {
+            "$ref": "#/components/schemas/Game"
+          },
+          "leaders": {
+            "items": {
+              "$ref": "#/components/schemas/TeamLeaders"
+            },
+            "title": "Leaders",
+            "type": "array"
+          }
+        },
+        "required": [
+          "game",
+          "leaders",
+          "attendance"
+        ],
+        "title": "GameDetail",
+        "type": "object"
+      },
+      "GameLeader": {
+        "additionalProperties": false,
+        "properties": {
+          "athleteId": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Athleteid"
+          },
+          "category": {
+            "title": "Category",
+            "type": "string"
+          },
+          "headshot": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Headshot"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "shortName": {
+            "title": "Shortname",
+            "type": "string"
+          },
+          "value": {
+            "title": "Value",
+            "type": "string"
+          }
+        },
+        "required": [
+          "category",
+          "value",
+          "athleteId",
+          "name",
+          "shortName",
+          "headshot"
+        ],
+        "title": "GameLeader",
+        "type": "object"
+      },
+      "GroupGame": {
+        "additionalProperties": false,
+        "properties": {
+          "game": {
+            "$ref": "#/components/schemas/Game"
+          },
+          "locked": {
+            "description": "Jogo começou: palpites fechados e visíveis para o grupo.",
+            "title": "Locked",
+            "type": "boolean"
+          },
+          "myPick": {
+            "anyOf": [
+              {
+                "enum": [
+                  "home",
+                  "away"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mypick"
+          },
+          "picks": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/MemberPick"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Palpites do grupo; `null` até o jogo começar.",
+            "title": "Picks"
+          },
+          "winner": {
+            "anyOf": [
+              {
+                "enum": [
+                  "home",
+                  "away"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Winner"
+          }
+        },
+        "required": [
+          "game",
+          "locked",
+          "myPick",
+          "picks",
+          "winner"
+        ],
+        "title": "GroupGame",
+        "type": "object"
+      },
+      "GroupInfo": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "description": "Convite do grupo (16 caracteres url-safe).",
+            "title": "Code",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "name"
+        ],
+        "title": "GroupInfo",
+        "type": "object"
+      },
+      "GroupJoined": {
+        "additionalProperties": false,
+        "properties": {
+          "group": {
+            "$ref": "#/components/schemas/GroupInfo"
+          },
+          "member": {
+            "$ref": "#/components/schemas/MemberInfo"
+          },
+          "token": {
+            "description": "Token do membro: devolvido só agora; guarde no aparelho e mande como Bearer.",
+            "title": "Token",
+            "type": "string"
+          }
+        },
+        "required": [
+          "group",
+          "member",
+          "token"
+        ],
+        "title": "GroupJoined",
+        "type": "object"
+      },
+      "GroupView": {
+        "additionalProperties": false,
+        "properties": {
+          "date": {
+            "title": "Date",
+            "type": "string"
+          },
+          "games": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/GroupGame"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Jogos do dia; `null` quando a fonte não respondeu.",
+            "title": "Games"
+          },
+          "group": {
+            "$ref": "#/components/schemas/GroupInfo"
+          },
+          "me": {
+            "$ref": "#/components/schemas/MemberInfo"
+          },
+          "members": {
+            "items": {
+              "$ref": "#/components/schemas/MemberInfo"
+            },
+            "title": "Members",
+            "type": "array"
+          },
+          "ranking": {
+            "items": {
+              "$ref": "#/components/schemas/RankEntry"
+            },
+            "title": "Ranking",
+            "type": "array"
+          }
+        },
+        "required": [
+          "group",
+          "me",
+          "members",
+          "ranking",
+          "date",
+          "games"
+        ],
+        "title": "GroupView",
+        "type": "object"
+      },
+      "Highlight": {
+        "additionalProperties": false,
+        "properties": {
+          "ast": {
+            "title": "Ast",
+            "type": "number"
+          },
+          "athlete": {
+            "$ref": "#/components/schemas/HighlightAthlete"
+          },
+          "game": {
+            "$ref": "#/components/schemas/HighlightGame"
+          },
+          "pts": {
+            "title": "Pts",
+            "type": "number"
+          },
+          "reb": {
+            "title": "Reb",
+            "type": "number"
+          },
+          "team": {
+            "$ref": "#/components/schemas/TeamBrief"
+          }
+        },
+        "required": [
+          "athlete",
+          "team",
+          "pts",
+          "reb",
+          "ast",
+          "game"
+        ],
+        "title": "Highlight",
+        "type": "object"
+      },
+      "HighlightAthlete": {
+        "additionalProperties": false,
+        "properties": {
+          "headshot": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Headshot"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "headshot"
+        ],
+        "title": "HighlightAthlete",
+        "type": "object"
+      },
+      "HighlightGame": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "opponent": {
+            "$ref": "#/components/schemas/TeamBrief"
+          },
+          "opponentScore": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Opponentscore"
+          },
+          "teamScore": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Teamscore"
+          }
+        },
+        "required": [
+          "id",
+          "opponent",
+          "teamScore",
+          "opponentScore"
+        ],
+        "title": "HighlightGame",
+        "type": "object"
+      },
+      "Highlights": {
+        "additionalProperties": false,
+        "properties": {
+          "date": {
+            "description": "Dia da rodada (YYYYMMDD).",
+            "title": "Date",
+            "type": "string"
+          },
+          "failed": {
+            "description": "Ids dos jogos encerrados cujo box score não veio: falha parcial.",
+            "items": {
+              "type": "string"
+            },
+            "title": "Failed",
+            "type": "array"
+          },
+          "highlights": {
+            "description": "Até 10 atuações dos jogos encerrados, por pontos + rebotes + assistências; empate por pontos.",
+            "items": {
+              "$ref": "#/components/schemas/Highlight"
+            },
+            "title": "Highlights",
+            "type": "array"
+          }
+        },
+        "required": [
+          "date",
+          "highlights",
+          "failed"
+        ],
+        "title": "Highlights",
+        "type": "object"
+      },
+      "JoinGroup": {
+        "additionalProperties": false,
+        "properties": {
+          "nickname": {
+            "description": "De 1 a 24 caracteres; único no grupo (sem diferenciar caixa).",
+            "maxLength": 200,
+            "title": "Nickname",
+            "type": "string"
+          }
+        },
+        "required": [
+          "nickname"
+        ],
+        "title": "JoinGroup",
+        "type": "object"
+      },
+      "LeaderCategory": {
+        "additionalProperties": false,
+        "properties": {
+          "key": {
+            "enum": [
+              "pts",
+              "reb",
+              "ast",
+              "stl",
+              "blk",
+              "3pm"
+            ],
+            "title": "Key",
+            "type": "string"
+          },
+          "leaders": {
+            "items": {
+              "$ref": "#/components/schemas/LeaderEntry"
+            },
+            "title": "Leaders",
+            "type": "array"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          }
+        },
+        "required": [
+          "key",
+          "name",
+          "leaders"
+        ],
+        "title": "LeaderCategory",
+        "type": "object"
+      },
+      "LeaderEntry": {
+        "additionalProperties": false,
+        "properties": {
+          "athlete": {
+            "$ref": "#/components/schemas/AthleteBrief"
+          },
+          "team": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TeamRef"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Value"
+          }
+        },
+        "required": [
+          "athlete",
+          "team",
+          "value"
+        ],
+        "title": "LeaderEntry",
+        "type": "object"
+      },
+      "MemberInfo": {
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "title": "Id",
+            "type": "integer"
+          },
+          "nickname": {
+            "title": "Nickname",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "nickname"
+        ],
+        "title": "MemberInfo",
+        "type": "object"
+      },
+      "MemberPick": {
+        "additionalProperties": false,
+        "properties": {
+          "memberId": {
+            "title": "Memberid",
+            "type": "integer"
+          },
+          "nickname": {
+            "title": "Nickname",
+            "type": "string"
+          },
+          "side": {
+            "enum": [
+              "home",
+              "away"
+            ],
+            "title": "Side",
+            "type": "string"
+          }
+        },
+        "required": [
+          "memberId",
+          "nickname",
+          "side"
+        ],
+        "title": "MemberPick",
+        "type": "object"
+      },
+      "MonthsScan": {
+        "additionalProperties": false,
+        "properties": {
+          "failed": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Failed",
+            "type": "array"
+          },
+          "scanned": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Scanned",
+            "type": "array"
+          }
+        },
+        "required": [
+          "scanned",
+          "failed"
+        ],
+        "title": "MonthsScan",
+        "type": "object"
+      },
+      "NewsImage": {
+        "additionalProperties": false,
+        "properties": {
+          "alt": {
+            "title": "Alt",
+            "type": "string"
+          },
+          "url": {
+            "title": "Url",
+            "type": "string"
+          }
+        },
+        "required": [
+          "url",
+          "alt"
+        ],
+        "title": "NewsImage",
+        "type": "object"
+      },
+      "NewsItem": {
+        "additionalProperties": false,
+        "properties": {
+          "byline": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Byline"
+          },
+          "description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Description"
+          },
+          "headline": {
+            "title": "Headline",
+            "type": "string"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "image": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/NewsImage"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "published": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Published"
+          },
+          "url": {
+            "title": "Url",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "headline",
+          "description",
+          "published",
+          "url",
+          "image",
+          "byline"
+        ],
+        "title": "NewsItem",
+        "type": "object"
+      },
+      "PickBody": {
+        "additionalProperties": false,
+        "properties": {
+          "side": {
+            "enum": [
+              "home",
+              "away"
+            ],
+            "title": "Side",
+            "type": "string"
+          }
+        },
+        "required": [
+          "side"
+        ],
+        "title": "PickBody",
+        "type": "object"
+      },
+      "PickSaved": {
+        "additionalProperties": false,
+        "properties": {
+          "gameId": {
+            "title": "Gameid",
+            "type": "string"
+          },
+          "side": {
+            "enum": [
+              "home",
+              "away"
+            ],
+            "title": "Side",
+            "type": "string"
+          }
+        },
+        "required": [
+          "gameId",
+          "side"
+        ],
+        "title": "PickSaved",
+        "type": "object"
+      },
+      "PlayerProfile": {
+        "additionalProperties": false,
+        "properties": {
+          "athlete": {
+            "$ref": "#/components/schemas/Athlete"
+          },
+          "stats": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AthleteStats"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "athlete",
+          "stats"
+        ],
+        "title": "PlayerProfile",
+        "type": "object"
+      },
+      "PlayersBatch": {
+        "additionalProperties": false,
+        "properties": {
+          "missing": {
+            "description": "Ids que a origem não devolveu.",
+            "items": {
+              "type": "string"
+            },
+            "title": "Missing",
+            "type": "array"
+          },
+          "players": {
+            "items": {
+              "$ref": "#/components/schemas/PlayerProfile"
+            },
+            "title": "Players",
+            "type": "array"
+          }
+        },
+        "required": [
+          "players",
+          "missing"
+        ],
+        "title": "PlayersBatch",
+        "type": "object"
+      },
+      "PollCounts": {
+        "additionalProperties": false,
+        "properties": {
+          "away": {
+            "title": "Away",
+            "type": "integer"
+          },
+          "gameId": {
+            "title": "Gameid",
+            "type": "string"
+          },
+          "home": {
+            "title": "Home",
+            "type": "integer"
+          },
+          "total": {
+            "title": "Total",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "gameId",
+          "home",
+          "away",
+          "total"
+        ],
+        "title": "PollCounts",
+        "type": "object"
+      },
+      "PollVote": {
+        "additionalProperties": false,
+        "properties": {
+          "device": {
+            "description": "Identificador do dispositivo (UUID gerado pelo cliente).",
+            "format": "uuid",
+            "title": "Device",
+            "type": "string"
+          },
+          "side": {
+            "enum": [
+              "home",
+              "away"
+            ],
+            "title": "Side",
+            "type": "string"
+          }
+        },
+        "required": [
+          "side",
+          "device"
+        ],
+        "title": "PollVote",
+        "type": "object"
+      },
+      "Position": {
+        "additionalProperties": false,
+        "properties": {
+          "abbr": {
+            "title": "Abbr",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          }
+        },
+        "required": [
+          "abbr",
+          "name"
+        ],
+        "title": "Position",
+        "type": "object"
+      },
+      "PushKey": {
+        "additionalProperties": false,
+        "properties": {
+          "publicKey": {
+            "description": "Chave pública VAPID (applicationServerKey).",
+            "title": "Publickey",
+            "type": "string"
+          }
+        },
+        "required": [
+          "publicKey"
+        ],
+        "title": "PushKey",
+        "type": "object"
+      },
+      "PushKeys": {
+        "additionalProperties": false,
+        "properties": {
+          "auth": {
+            "maxLength": 100,
+            "title": "Auth",
+            "type": "string"
+          },
+          "p256dh": {
+            "maxLength": 200,
+            "title": "P256Dh",
+            "type": "string"
+          }
+        },
+        "required": [
+          "p256dh",
+          "auth"
+        ],
+        "title": "PushKeys",
+        "type": "object"
+      },
+      "PushSubscribe": {
+        "additionalProperties": false,
+        "properties": {
+          "device": {
+            "format": "uuid",
+            "title": "Device",
+            "type": "string"
+          },
+          "subscription": {
+            "$ref": "#/components/schemas/PushSubscriptionInfo"
+          },
+          "teams": {
+            "description": "Siglas da NBA como a ESPN publica (ex.: GS).",
+            "items": {
+              "maxLength": 5,
+              "type": "string"
+            },
+            "maxItems": 30,
+            "minItems": 1,
+            "title": "Teams",
+            "type": "array"
+          }
+        },
+        "required": [
+          "subscription",
+          "teams",
+          "device"
+        ],
+        "title": "PushSubscribe",
+        "type": "object"
+      },
+      "PushSubscriptionInfo": {
+        "properties": {
+          "endpoint": {
+            "maxLength": 1024,
+            "title": "Endpoint",
+            "type": "string"
+          },
+          "keys": {
+            "$ref": "#/components/schemas/PushKeys"
+          }
+        },
+        "required": [
+          "endpoint",
+          "keys"
+        ],
+        "title": "PushSubscriptionInfo",
+        "type": "object"
+      },
+      "PushUnsubscribe": {
+        "additionalProperties": false,
+        "properties": {
+          "endpoint": {
+            "maxLength": 1024,
+            "title": "Endpoint",
+            "type": "string"
+          }
+        },
+        "required": [
+          "endpoint"
+        ],
+        "title": "PushUnsubscribe",
+        "type": "object"
+      },
+      "RankEntry": {
+        "additionalProperties": false,
+        "properties": {
+          "hits": {
+            "title": "Hits",
+            "type": "integer"
+          },
+          "member": {
+            "$ref": "#/components/schemas/MemberInfo"
+          },
+          "picks": {
+            "title": "Picks",
+            "type": "integer"
+          },
+          "points": {
+            "description": "1 ponto por vencedor certo.",
+            "title": "Points",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "member",
+          "points",
+          "hits",
+          "picks"
+        ],
+        "title": "RankEntry",
+        "type": "object"
+      },
+      "Roster": {
+        "additionalProperties": false,
+        "properties": {
+          "players": {
+            "items": {
+              "$ref": "#/components/schemas/RosterPlayer"
+            },
+            "title": "Players",
+            "type": "array"
+          },
+          "team": {
+            "$ref": "#/components/schemas/TeamRef"
+          }
+        },
+        "required": [
+          "team",
+          "players"
+        ],
+        "title": "Roster",
+        "type": "object"
+      },
+      "RosterPlayer": {
+        "additionalProperties": false,
+        "properties": {
+          "headshot": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Headshot"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "jersey": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Jersey"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "position": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Position"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "jersey",
+          "position",
+          "headshot"
+        ],
+        "title": "RosterPlayer",
+        "type": "object"
+      },
+      "Scoreboard": {
+        "additionalProperties": false,
+        "properties": {
+          "date": {
+            "description": "Dia da rodada (YYYYMMDD, horário de Nova York).",
+            "title": "Date",
+            "type": "string"
+          },
+          "games": {
+            "items": {
+              "$ref": "#/components/schemas/Game"
+            },
+            "title": "Games",
+            "type": "array"
+          },
+          "hasLive": {
+            "title": "Haslive",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "date",
+          "games",
+          "hasLive"
+        ],
+        "title": "Scoreboard",
+        "type": "object"
+      },
+      "SearchHit": {
+        "additionalProperties": false,
+        "properties": {
+          "headshot": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Headshot"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "position": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Position"
+          },
+          "teamAbbr": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Teamabbr"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "teamAbbr",
+          "position",
+          "headshot"
+        ],
+        "title": "SearchHit",
+        "type": "object"
+      },
+      "SeasonAwards": {
+        "additionalProperties": false,
+        "properties": {
+          "awards": {
+            "items": {
+              "$ref": "#/components/schemas/Award"
+            },
+            "title": "Awards",
+            "type": "array"
+          },
+          "failed": {
+            "description": "Partes que falharam na origem.",
+            "items": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "mvp",
+                    "finals-mvp",
+                    "roy",
+                    "dpoy",
+                    "sixth",
+                    "mip",
+                    "clutch",
+                    "cup-mvp",
+                    "allstar-mvp"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "const": "finals",
+                  "type": "string"
+                }
+              ]
+            },
+            "title": "Failed",
+            "type": "array"
+          },
+          "finals": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/FinalsResult"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "label": {
+            "title": "Label",
+            "type": "string"
+          },
+          "year": {
+            "title": "Year",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "year",
+          "label",
+          "awards",
+          "finals",
+          "failed"
+        ],
+        "title": "SeasonAwards",
+        "type": "object"
+      },
+      "SeasonEvent": {
+        "additionalProperties": false,
+        "properties": {
+          "game": {
+            "$ref": "#/components/schemas/Game"
+          },
+          "label": {
+            "description": "Nota original da fonte, que identificou o jogo como parte do evento.",
+            "title": "Label",
+            "type": "string"
+          },
+          "stage": {
+            "enum": [
+              "group",
+              "quarterfinal",
+              "semifinal",
+              "final",
+              "allstar"
+            ],
+            "title": "Stage",
+            "type": "string"
+          }
+        },
+        "required": [
+          "stage",
+          "label",
+          "game"
+        ],
+        "title": "SeasonEvent",
+        "type": "object"
+      },
+      "SeasonEvents": {
+        "additionalProperties": false,
+        "properties": {
+          "allStar": {
+            "items": {
+              "$ref": "#/components/schemas/SeasonEvent"
+            },
+            "title": "Allstar",
+            "type": "array"
+          },
+          "cup": {
+            "$ref": "#/components/schemas/CupInfo"
+          },
+          "months": {
+            "$ref": "#/components/schemas/MonthsScan",
+            "description": "Meses lidos (YYYYMM) e os que falharam: falha parcial vira aviso."
+          },
+          "season": {
+            "$ref": "#/components/schemas/SeasonInfo"
+          }
+        },
+        "required": [
+          "season",
+          "cup",
+          "allStar",
+          "months"
+        ],
+        "title": "SeasonEvents",
+        "type": "object"
+      },
+      "SeasonInfo": {
+        "additionalProperties": false,
+        "properties": {
+          "end": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "End"
+          },
+          "label": {
+            "title": "Label",
+            "type": "string"
+          },
+          "phases": {
+            "items": {
+              "$ref": "#/components/schemas/SeasonPhase"
+            },
+            "title": "Phases",
+            "type": "array"
+          },
+          "start": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Start"
+          },
+          "year": {
+            "title": "Year",
+            "type": "number"
+          }
+        },
+        "required": [
+          "year",
+          "label",
+          "start",
+          "end",
+          "phases"
+        ],
+        "title": "SeasonInfo",
+        "type": "object"
+      },
+      "SeasonLeaders": {
+        "additionalProperties": false,
+        "properties": {
+          "categories": {
+            "items": {
+              "$ref": "#/components/schemas/LeaderCategory"
+            },
+            "title": "Categories",
+            "type": "array"
+          },
+          "label": {
+            "title": "Label",
+            "type": "string"
+          },
+          "year": {
+            "title": "Year",
+            "type": "number"
+          }
+        },
+        "required": [
+          "year",
+          "label",
+          "categories"
+        ],
+        "title": "SeasonLeaders",
+        "type": "object"
+      },
+      "SeasonPhase": {
+        "additionalProperties": false,
+        "properties": {
+          "end": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "End"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "slug": {
+            "enum": [
+              "preseason",
+              "regular",
+              "playin",
+              "playoffs",
+              "offseason",
+              "other"
+            ],
+            "title": "Slug",
+            "type": "string"
+          },
+          "start": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Start"
+          }
+        },
+        "required": [
+          "id",
+          "slug",
+          "name",
+          "start",
+          "end"
+        ],
+        "title": "SeasonPhase",
+        "type": "object"
+      },
+      "Standings": {
+        "additionalProperties": false,
+        "properties": {
+          "conferences": {
+            "items": {
+              "$ref": "#/components/schemas/ConferenceStandings"
+            },
+            "title": "Conferences",
+            "type": "array"
+          },
+          "season": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Season"
+          }
+        },
+        "required": [
+          "season",
+          "conferences"
+        ],
+        "title": "Standings",
+        "type": "object"
+      },
+      "StatLine": {
+        "additionalProperties": false,
+        "properties": {
+          "ast": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ast"
+          },
+          "blk": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Blk"
+          },
+          "fg": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fg"
+          },
+          "ft": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ft"
+          },
+          "gp": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Gp"
+          },
+          "min": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Min"
+          },
+          "pts": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pts"
+          },
+          "reb": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reb"
+          },
+          "stl": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Stl"
+          },
+          "tov": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tov"
+          },
+          "tp": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tp"
+          }
+        },
+        "required": [
+          "gp",
+          "min",
+          "pts",
+          "reb",
+          "ast",
+          "stl",
+          "blk",
+          "fg",
+          "tp",
+          "ft",
+          "tov"
+        ],
+        "title": "StatLine",
+        "type": "object"
+      },
+      "TeamBrief": {
+        "additionalProperties": false,
+        "properties": {
+          "abbr": {
+            "title": "Abbr",
+            "type": "string"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "abbr"
+        ],
+        "title": "TeamBrief",
+        "type": "object"
+      },
+      "TeamLeaders": {
+        "additionalProperties": false,
+        "properties": {
+          "leaders": {
+            "items": {
+              "$ref": "#/components/schemas/GameLeader"
+            },
+            "title": "Leaders",
+            "type": "array"
+          },
+          "teamAbbr": {
+            "title": "Teamabbr",
+            "type": "string"
+          },
+          "teamId": {
+            "title": "Teamid",
+            "type": "string"
+          }
+        },
+        "required": [
+          "teamId",
+          "teamAbbr",
+          "leaders"
+        ],
+        "title": "TeamLeaders",
+        "type": "object"
+      },
+      "TeamRef": {
+        "additionalProperties": false,
+        "properties": {
+          "abbr": {
+            "description": "Sigla como a ESPN publica (ex.: GS, NY, SA).",
+            "title": "Abbr",
+            "type": "string"
+          },
+          "altColor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Altcolor"
+          },
+          "color": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Cor em hex sem `#`.",
+            "title": "Color"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "logo": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Logo"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "shortName": {
+            "title": "Shortname",
+            "type": "string"
+          },
+          "tbd": {
+            "description": "Vaga ainda sem time definido (ex.: mata-mata da NBA Cup).",
+            "title": "Tbd",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "abbr",
+          "name",
+          "shortName",
+          "logo",
+          "color",
+          "altColor",
+          "tbd"
+        ],
+        "title": "TeamRef",
+        "type": "object"
+      },
+      "TeamStanding": {
+        "additionalProperties": false,
+        "properties": {
+          "gamesBehind": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "0 para o líder da conferência.",
+            "title": "Gamesbehind"
+          },
+          "home": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Home"
+          },
+          "lastTen": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lastten"
+          },
+          "losses": {
+            "title": "Losses",
+            "type": "number"
+          },
+          "pct": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Aproveitamento de 0 a 1.",
+            "title": "Pct"
+          },
+          "pointDiff": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pointdiff"
+          },
+          "road": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Road"
+          },
+          "seed": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Seed"
+          },
+          "streak": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Streak"
+          },
+          "team": {
+            "$ref": "#/components/schemas/TeamRef"
+          },
+          "wins": {
+            "title": "Wins",
+            "type": "number"
+          }
+        },
+        "required": [
+          "team",
+          "seed",
+          "wins",
+          "losses",
+          "pct",
+          "gamesBehind",
+          "streak",
+          "lastTen",
+          "home",
+          "road",
+          "pointDiff"
+        ],
+        "title": "TeamStanding",
+        "type": "object"
+      }
+    },
+    "securitySchemes": {
+      "memberToken": {
+        "description": "Token do membro do grupo.",
+        "scheme": "bearer",
+        "type": "http"
+      }
+    }
+  },
+  "info": {
+    "description": "Dados da NBA a partir da ESPN: operações fechadas, normalizadas, com cache e último dado bom.",
+    "title": "Garrafão API",
+    "version": "2.0.0"
+  },
+  "openapi": "3.1.0",
+  "paths": {
+    "/api/v1/awards/{year}": {
+      "get": {
+        "operationId": "awards_api_v1_awards__year__get",
+        "parameters": [
+          {
+            "description": "Ano em que a temporada termina (2027 = 2026-27).",
+            "in": "path",
+            "name": "year",
+            "required": true,
+            "schema": {
+              "description": "Ano em que a temporada termina (2027 = 2026-27).",
+              "title": "Year",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SeasonAwards"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Prêmios e campeão da temporada"
+      }
+    },
+    "/api/v1/brazilians": {
+      "get": {
+        "description": "Jogadores nascidos no Brasil nos elencos dos 30 times (local de nascimento publicado pela ESPN).",
+        "operationId": "brazilians_api_v1_brazilians_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/Brazilian"
+                  },
+                  "title": "Response Brazilians Api V1 Brazilians Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Brasileiros na NBA"
+      }
+    },
+    "/api/v1/draft/{year}": {
+      "get": {
+        "operationId": "draft_api_v1_draft__year__get",
+        "parameters": [
+          {
+            "description": "Ano do draft.",
+            "in": "path",
+            "name": "year",
+            "required": true,
+            "schema": {
+              "description": "Ano do draft.",
+              "title": "Year",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DraftInfo"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Draft"
+      }
+    },
+    "/api/v1/events/{season}": {
+      "get": {
+        "operationId": "events_api_v1_events__season__get",
+        "parameters": [
+          {
+            "description": "Ano em que a temporada termina (2027 = 2026-27).",
+            "in": "path",
+            "name": "season",
+            "required": true,
+            "schema": {
+              "description": "Ano em que a temporada termina (2027 = 2026-27).",
+              "title": "Season",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SeasonEvents"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "NBA Cup e All-Star da temporada"
+      }
+    },
+    "/api/v1/games/{event}": {
+      "get": {
+        "operationId": "summary_api_v1_games__event__get",
+        "parameters": [
+          {
+            "description": "Id do jogo na ESPN.",
+            "in": "path",
+            "name": "event",
+            "required": true,
+            "schema": {
+              "description": "Id do jogo na ESPN.",
+              "title": "Event",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GameDetail"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Resumo do jogo"
+      }
+    },
+    "/api/v1/groups": {
+      "post": {
+        "description": "Entrada leve: nome do grupo e apelido, sem senha e sem e-mail. O token volta só nesta resposta.",
+        "operationId": "create_group_api_v1_groups_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateGroup"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GroupJoined"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Nome ou apelido inválido."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "summary": "Criar grupo de palpites"
+      }
+    },
+    "/api/v1/groups/{code}": {
+      "get": {
+        "description": "Só para membros (Bearer). Os palpites dos outros aparecem depois do início do jogo. `date` é opcional; o padrão é hoje no dia da liga (Nova York).",
+        "operationId": "view_group_api_v1_groups__code__get",
+        "parameters": [
+          {
+            "description": "Convite do grupo.",
+            "in": "path",
+            "name": "code",
+            "required": true,
+            "schema": {
+              "description": "Convite do grupo.",
+              "title": "Code",
+              "type": "string"
+            }
+          },
+          {
+            "description": "AAAAMMDD.",
+            "in": "query",
+            "name": "date",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GroupView"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Data inválida."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Grupo inexistente ou token que não é de membro."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "security": [
+          {
+            "memberToken": []
+          }
+        ],
+        "summary": "Grupo, ranking e jogos do dia"
+      }
+    },
+    "/api/v1/groups/{code}/join": {
+      "post": {
+        "operationId": "join_group_api_v1_groups__code__join_post",
+        "parameters": [
+          {
+            "description": "Convite do grupo.",
+            "in": "path",
+            "name": "code",
+            "required": true,
+            "schema": {
+              "description": "Convite do grupo.",
+              "title": "Code",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/JoinGroup"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GroupJoined"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Apelido inválido."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Convite inexistente."
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Apelido já usado no grupo ou grupo cheio (50 membros)."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "summary": "Entrar no grupo pelo convite"
+      }
+    },
+    "/api/v1/groups/{code}/members/me": {
+      "delete": {
+        "description": "Apaga o membro e os palpites dele; grupo que fica vazio é apagado.",
+        "operationId": "leave_group_api_v1_groups__code__members_me_delete",
+        "parameters": [
+          {
+            "description": "Convite do grupo.",
+            "in": "path",
+            "name": "code",
+            "required": true,
+            "schema": {
+              "description": "Convite do grupo.",
+              "title": "Code",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Grupo ou membro inexistente."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "security": [
+          {
+            "memberToken": []
+          }
+        ],
+        "summary": "Sair do grupo"
+      }
+    },
+    "/api/v1/groups/{code}/picks/{gameId}": {
+      "put": {
+        "description": "Só antes do início real do jogo, conferido na ESPN pelo servidor. 1 ponto por vencedor certo.",
+        "operationId": "make_pick_api_v1_groups__code__picks__gameId__put",
+        "parameters": [
+          {
+            "description": "Convite do grupo.",
+            "in": "path",
+            "name": "code",
+            "required": true,
+            "schema": {
+              "description": "Convite do grupo.",
+              "title": "Code",
+              "type": "string"
+            }
+          },
+          {
+            "description": "Id do jogo na ESPN.",
+            "in": "path",
+            "name": "gameId",
+            "required": true,
+            "schema": {
+              "description": "Id do jogo na ESPN.",
+              "title": "Gameid",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PickBody"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PickSaved"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id do jogo ou lado inválido."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Grupo, membro ou jogo inexistente."
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "O jogo já começou."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou ao confirmar o horário."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "security": [
+          {
+            "memberToken": []
+          }
+        ],
+        "summary": "Palpitar no vencedor"
+      }
+    },
+    "/api/v1/highlights": {
+      "get": {
+        "description": "Atuações dos jogos encerrados do dia: pontos + rebotes + assistências; empate por pontos.",
+        "operationId": "highlights_api_v1_highlights_get",
+        "parameters": [
+          {
+            "description": "Dia da rodada, AAAAMMDD.",
+            "in": "query",
+            "name": "date",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Highlights"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Destaques da noite"
+      }
+    },
+    "/api/v1/leaders/{season}": {
+      "get": {
+        "operationId": "leaders_api_v1_leaders__season__get",
+        "parameters": [
+          {
+            "description": "Ano em que a temporada termina (2027 = 2026-27).",
+            "in": "path",
+            "name": "season",
+            "required": true,
+            "schema": {
+              "description": "Ano em que a temporada termina (2027 = 2026-27).",
+              "title": "Season",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SeasonLeaders"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Líderes estatísticos"
+      }
+    },
+    "/api/v1/news": {
+      "get": {
+        "operationId": "news_api_v1_news_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/NewsItem"
+                  },
+                  "title": "Response News Api V1 News Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Notícias"
+      }
+    },
+    "/api/v1/players": {
+      "get": {
+        "operationId": "players_api_v1_players_get",
+        "parameters": [
+          {
+            "description": "Ids separados por vírgula.",
+            "in": "query",
+            "name": "ids",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlayersBatch"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Perfis e médias em lote"
+      }
+    },
+    "/api/v1/players/{id}": {
+      "get": {
+        "operationId": "athlete_api_v1_players__id__get",
+        "parameters": [
+          {
+            "description": "Id do jogador na ESPN.",
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "description": "Id do jogador na ESPN.",
+              "title": "Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Athlete"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Perfil do jogador"
+      }
+    },
+    "/api/v1/players/{id}/overview": {
+      "get": {
+        "operationId": "overview_api_v1_players__id__overview_get",
+        "parameters": [
+          {
+            "description": "Id do jogador na ESPN.",
+            "in": "path",
+            "name": "id",
+            "required": true,
+            "schema": {
+              "description": "Id do jogador na ESPN.",
+              "title": "Id",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AthleteStats"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Médias do jogador"
+      }
+    },
+    "/api/v1/polls/{gameId}": {
+      "get": {
+        "operationId": "poll_api_v1_polls__gameId__get",
+        "parameters": [
+          {
+            "description": "Id do jogo na ESPN.",
+            "in": "path",
+            "name": "gameId",
+            "required": true,
+            "schema": {
+              "description": "Id do jogo na ESPN.",
+              "title": "Gameid",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PollCounts"
+                }
+              }
+            },
+            "description": "Contagem atual; zeros quando não há banco."
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id do jogo ou voto inválido."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "summary": "Enquete do jogo"
+      },
+      "post": {
+        "description": "Um voto por dispositivo; votar de novo troca o lado. Só antes de o jogo começar. Exige Origin do próprio site e corpo JSON de até 1 KB. Limite: 1 voto por dispositivo a cada 2 s e 20 por cliente por minuto (429 com Retry-After).",
+        "operationId": "vote_api_v1_polls__gameId__post",
+        "parameters": [
+          {
+            "description": "Id do jogo na ESPN.",
+            "in": "path",
+            "name": "gameId",
+            "required": true,
+            "schema": {
+              "description": "Id do jogo na ESPN.",
+              "title": "Gameid",
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PollVote"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PollCounts"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id do jogo ou voto inválido."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Jogo inexistente na origem."
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "O jogo já começou: votação encerrada."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de votos estourado (ver Retry-After)."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou ao confirmar se o jogo já começou."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "summary": "Votar na enquete do jogo"
+      }
+    },
+    "/api/v1/push/key": {
+      "get": {
+        "operationId": "push_key_api_v1_push_key_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PushKey"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "VAPID não configurado."
+          }
+        },
+        "summary": "Chave pública VAPID"
+      }
+    },
+    "/api/v1/push/subscribe": {
+      "delete": {
+        "operationId": "push_unsubscribe_api_v1_push_subscribe_delete",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PushUnsubscribe"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Endpoint inválido."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "summary": "Parar os avisos"
+      },
+      "post": {
+        "description": "Endpoint só de serviços de push conhecidos (FCM, Mozilla, Windows, Apple). No máximo um aviso por dia, quando algum dos times joga.",
+        "operationId": "push_subscribe_api_v1_push_subscribe_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PushSubscribe"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Inscrição ou times inválidos."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "summary": "Receber aviso dos jogos dos times"
+      }
+    },
+    "/api/v1/scoreboard": {
+      "get": {
+        "operationId": "scoreboard_api_v1_scoreboard_get",
+        "parameters": [
+          {
+            "description": "Dia da rodada, AAAAMMDD.",
+            "in": "query",
+            "name": "date",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Scoreboard"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Placar do dia"
+      }
+    },
+    "/api/v1/search": {
+      "get": {
+        "operationId": "search_api_v1_search_get",
+        "parameters": [
+          {
+            "description": "De 2 a 40 caracteres.",
+            "in": "query",
+            "name": "q",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/SearchHit"
+                  },
+                  "title": "Response Search Api V1 Search Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Busca de jogadores"
+      }
+    },
+    "/api/v1/seasons/{year}": {
+      "get": {
+        "operationId": "season_api_v1_seasons__year__get",
+        "parameters": [
+          {
+            "description": "Ano em que a temporada termina (2027 = 2026-27).",
+            "in": "path",
+            "name": "year",
+            "required": true,
+            "schema": {
+              "description": "Ano em que a temporada termina (2027 = 2026-27).",
+              "title": "Year",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SeasonInfo"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Temporada e fases"
+      }
+    },
+    "/api/v1/standings": {
+      "get": {
+        "operationId": "standings_api_v1_standings_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Standings"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Classificação por conferência"
+      }
+    },
+    "/api/v1/teams": {
+      "get": {
+        "operationId": "teams_api_v1_teams_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/TeamRef"
+                  },
+                  "title": "Response Teams Api V1 Teams Get",
+                  "type": "array"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Times"
+      }
+    },
+    "/api/v1/teams/{team}/roster": {
+      "get": {
+        "operationId": "roster_api_v1_teams__team__roster_get",
+        "parameters": [
+          {
+            "description": "Id do time na ESPN.",
+            "in": "path",
+            "name": "team",
+            "required": true,
+            "schema": {
+              "description": "Id do time na ESPN.",
+              "title": "Team",
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Roster"
+                }
+              }
+            },
+            "description": "Successful Response",
+            "headers": {
+              "Cache-Control": {
+                "description": "Política de CDN da operação (s-maxage e stale-while-revalidate).",
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Garrafao-Stale": {
+                "description": "Presente só quando a ESPN falhou e a resposta é o último dado bom; data ISO da cópia.",
+                "schema": {
+                  "format": "date-time",
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Parâmetro inválido ou não aceito."
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Id inexistente na origem."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou e não há último dado bom."
+          }
+        },
+        "summary": "Elenco do time"
+      }
+    }
+  }
+}

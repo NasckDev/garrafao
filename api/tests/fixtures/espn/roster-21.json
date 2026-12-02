@@ -1,0 +1,300 @@
+{
+ "team": {
+  "id": "21",
+  "abbreviation": "PHX",
+  "displayName": "Phoenix Suns",
+  "name": "Suns",
+  "color": "29127a",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png"
+ },
+ "athletes": [
+  {
+   "id": "3136193",
+   "displayName": "Devin Booker",
+   "fullName": "Devin Booker",
+   "jersey": "15",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3136193.png"
+   },
+   "birthPlace": {
+    "city": "Grand Rapids",
+    "state": "MI",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4280245",
+   "displayName": "Jamaree Bouyea",
+   "fullName": "Jamaree Bouyea",
+   "jersey": "17",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4280245.png"
+   },
+   "birthPlace": {
+    "city": "Seaside",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4066383",
+   "displayName": "Miles Bridges",
+   "fullName": "Miles Bridges",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066383.png"
+   },
+   "birthPlace": {
+    "city": "Flint",
+    "state": "MI",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3155526",
+   "displayName": "Dillon Brooks",
+   "fullName": "Dillon Brooks",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3155526.png"
+   },
+   "birthPlace": {
+    "city": "Mississauga",
+    "state": "ON",
+    "country": "Canada"
+   }
+  },
+  {
+   "id": "4888725",
+   "displayName": "Ryan Dunn",
+   "fullName": "Ryan Dunn",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4888725.png"
+   },
+   "birthPlace": {
+    "city": "Freeport",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5105977",
+   "displayName": "Rasheer Fleming",
+   "fullName": "Rasheer Fleming",
+   "jersey": "20",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105977.png"
+   },
+   "birthPlace": {
+    "city": "Camden",
+    "state": "NJ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4278585",
+   "displayName": "Collin Gillespie",
+   "fullName": "Collin Gillespie",
+   "jersey": "12",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278585.png"
+   },
+   "birthPlace": {
+    "city": "Huntingdon Valley",
+    "state": "PA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4278402",
+   "displayName": "Jordan Goodwin",
+   "fullName": "Jordan Goodwin",
+   "jersey": "23",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278402.png"
+   },
+   "birthPlace": {
+    "city": "Centreville",
+    "state": "IL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4437244",
+   "displayName": "Jalen Green",
+   "fullName": "Jalen Green",
+   "jersey": "4",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4437244.png"
+   },
+   "birthPlace": {
+    "city": "Merced",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4601023",
+   "displayName": "Oso Ighodaro",
+   "fullName": "Oso Ighodaro",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4601023.png"
+   },
+   "birthPlace": {
+    "city": "Chandler",
+    "state": "AZ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3913174",
+   "displayName": "Luke Kennard",
+   "fullName": "Luke Kennard",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3913174.png"
+   },
+   "birthPlace": {
+    "city": "Middletown",
+    "state": "OH",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5203685",
+   "displayName": "Khaman Maluach",
+   "fullName": "Khaman Maluach",
+   "jersey": "10",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5203685.png"
+   },
+   "birthPlace": {
+    "city": "Rumbek",
+    "country": "South Sudan"
+   }
+  },
+  {
+   "id": "5041953",
+   "displayName": "Koa Peat",
+   "fullName": "Koa Peat",
+   "jersey": "18",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5041953.png"
+   },
+   "birthPlace": {
+    "city": "Chandler",
+    "state": "AZ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4066268",
+   "displayName": "Duop Reath",
+   "fullName": "Duop Reath",
+   "jersey": "26",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066268.png"
+   },
+   "birthPlace": {
+    "city": "Perth",
+    "state": "WAS",
+    "country": "Australia"
+   }
+  },
+  {
+   "id": "4592714",
+   "displayName": "Pat Spencer",
+   "fullName": "Pat Spencer",
+   "jersey": "61",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4592714.png"
+   },
+   "birthPlace": {
+    "city": "Davidsonville",
+    "state": "MD",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4431695",
+   "displayName": "Drew Timme",
+   "fullName": "Drew Timme",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431695.png"
+   },
+   "birthPlace": {
+    "city": "Richardson",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4701232",
+   "displayName": "Mark Williams",
+   "fullName": "Mark Williams",
+   "jersey": "25",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4701232.png"
+   },
+   "birthPlace": {
+    "city": "Virginia Beach",
+    "state": "VA",
+    "country": "USA"
+   }
+  }
+ ]
+}

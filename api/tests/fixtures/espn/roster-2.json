@@ -1,0 +1,298 @@
+{
+ "team": {
+  "id": "2",
+  "abbreviation": "BOS",
+  "displayName": "Boston Celtics",
+  "name": "Celtics",
+  "color": "008348",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png"
+ },
+ "athletes": [
+  {
+   "id": "4433188",
+   "displayName": "Devin Carter",
+   "fullName": "Devin Carter",
+   "jersey": "99",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433188.png"
+   },
+   "birthPlace": {
+    "city": "Miami",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5142621",
+   "displayName": "Chris Cenac Jr.",
+   "fullName": "Chris Cenac Jr.",
+   "jersey": "12",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5142621.png"
+   },
+   "birthPlace": {
+    "city": "New Orleans",
+    "state": "LA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3195",
+   "displayName": "Mike Conley",
+   "fullName": "Mike Conley",
+   "jersey": "45",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3195.png"
+   },
+   "birthPlace": {
+    "city": "Indianapolis",
+    "state": "IN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4277951",
+   "displayName": "Luka Garza",
+   "fullName": "Luka Garza",
+   "jersey": "52",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4277951.png"
+   },
+   "birthPlace": {
+    "city": "Washington",
+    "state": "DC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4251",
+   "displayName": "Paul George",
+   "fullName": "Paul George",
+   "jersey": "13",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4251.png"
+   },
+   "birthPlace": {
+    "city": "Palmdale",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5175647",
+   "displayName": "Hugo Gonzalez",
+   "fullName": "Hugo Gonzalez",
+   "jersey": "28",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5175647.png"
+   },
+   "birthPlace": {
+    "city": "Madrid",
+    "country": "Spain"
+   }
+  },
+  {
+   "id": "4397251",
+   "displayName": "Ron Harper Jr.",
+   "fullName": "Ron Harper Jr.",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397251.png"
+   },
+   "birthPlace": {
+    "city": "Franklin Lakes",
+    "state": "NJ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4065804",
+   "displayName": "Sam Hauser",
+   "fullName": "Sam Hauser",
+   "jersey": "30",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4065804.png"
+   },
+   "birthPlace": {
+    "city": "Stevens Point",
+    "state": "WI",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5106283",
+   "displayName": "Dillon Mitchell",
+   "fullName": "Dillon Mitchell",
+   "jersey": "20",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5106283.png"
+   },
+   "birthPlace": {
+    "city": "Tampa",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4066354",
+   "displayName": "Payton Pritchard",
+   "fullName": "Payton Pritchard",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066354.png"
+   },
+   "birthPlace": {
+    "city": "West Linn",
+    "state": "OR",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4397424",
+   "displayName": "Neemias Queta",
+   "fullName": "Neemias Queta",
+   "jersey": "88",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397424.png"
+   },
+   "birthPlace": {
+    "city": "Barreiro",
+    "country": "Portugal"
+   }
+  },
+  {
+   "id": "4351852",
+   "displayName": "Mitchell Robinson",
+   "fullName": "Mitchell Robinson",
+   "jersey": "4",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4351852.png"
+   },
+   "birthPlace": {
+    "city": "Pensacola",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4593841",
+   "displayName": "Baylor Scheierman",
+   "fullName": "Baylor Scheierman",
+   "jersey": "55",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4593841.png"
+   },
+   "birthPlace": {
+    "city": "Aurora",
+    "state": "NE",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4065648",
+   "displayName": "Jayson Tatum",
+   "fullName": "Jayson Tatum",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png"
+   },
+   "birthPlace": {
+    "city": "Saint Louis",
+    "state": "MO",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4683689",
+   "displayName": "Jordan Walsh",
+   "fullName": "Jordan Walsh",
+   "jersey": "27",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683689.png"
+   },
+   "birthPlace": {
+    "city": "Desoto",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3078576",
+   "displayName": "Derrick White",
+   "fullName": "Derrick White",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3078576.png"
+   },
+   "birthPlace": {
+    "city": "Parker",
+    "state": "CO",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4702745",
+   "displayName": "Amari Williams",
+   "fullName": "Amari Williams",
+   "jersey": "77",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4702745.png"
+   },
+   "birthPlace": {
+    "city": "Nottingham",
+    "country": "England"
+   }
+  }
+ ]
+}

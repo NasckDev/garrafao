@@ -1,0 +1,291 @@
+{
+ "team": {
+  "id": "20",
+  "abbreviation": "PHI",
+  "displayName": "Philadelphia 76ers",
+  "name": "76ers",
+  "color": "1d428a",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
+ },
+ "athletes": [
+  {
+   "id": "4870562",
+   "displayName": "Dominick Barlow",
+   "fullName": "Dominick Barlow",
+   "jersey": "25",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4870562.png"
+   },
+   "birthPlace": {}
+  },
+  {
+   "id": "5105637",
+   "displayName": "Adem Bona",
+   "fullName": "Adem Bona",
+   "jersey": "30",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105637.png"
+   },
+   "birthPlace": {
+    "city": "Ebonyi State",
+    "country": "Nigeria"
+   }
+  },
+  {
+   "id": "3917376",
+   "displayName": "Jaylen Brown",
+   "fullName": "Jaylen Brown",
+   "jersey": "7",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3917376.png"
+   },
+   "birthPlace": {
+    "city": "Marietta",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "2581018",
+   "displayName": "Kentavious Caldwell-Pope",
+   "fullName": "Kentavious Caldwell-Pope",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2581018.png"
+   },
+   "birthPlace": {
+    "city": "Thomaston",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5124612",
+   "displayName": "VJ Edgecombe",
+   "fullName": "VJ Edgecombe",
+   "jersey": "77",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5124612.png"
+   },
+   "birthPlace": {
+    "city": "Bimini",
+    "country": "Bahamas"
+   }
+  },
+  {
+   "id": "4711297",
+   "displayName": "Justin Edwards",
+   "fullName": "Justin Edwards",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4711297.png"
+   },
+   "birthPlace": {
+    "city": "Philadelphia",
+    "state": "PA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3059318",
+   "displayName": "Joel Embiid",
+   "fullName": "Joel Embiid",
+   "jersey": "21",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png"
+   },
+   "birthPlace": {
+    "city": "Yaounde",
+    "country": "Cameroon"
+   }
+  },
+  {
+   "id": "3904625",
+   "displayName": "Tacko Fall",
+   "fullName": "Tacko Fall",
+   "jersey": "99",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3904625.png"
+   },
+   "birthPlace": {
+    "city": "Dakar",
+    "country": "Senegal"
+   }
+  },
+  {
+   "id": "4871141",
+   "displayName": "Ariel Hukporti",
+   "fullName": "Ariel Hukporti",
+   "jersey": "55",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4871141.png"
+   },
+   "birthPlace": {
+    "city": "Frankfurt",
+    "country": "Germany"
+   }
+  },
+  {
+   "id": "1966",
+   "displayName": "LeBron James",
+   "fullName": "LeBron James",
+   "jersey": "23",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/1966.png"
+   },
+   "birthPlace": {
+    "city": "Akron",
+    "state": "OH",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433144",
+   "displayName": "Caleb Love",
+   "fullName": "Caleb Love",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433144.png"
+   },
+   "birthPlace": {
+    "city": "Saint Louis",
+    "state": "MO",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4431678",
+   "displayName": "Tyrese Maxey",
+   "fullName": "Tyrese Maxey",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431678.png"
+   },
+   "birthPlace": {
+    "city": "Garland",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4873090",
+   "displayName": "Labaron Philon Jr.",
+   "fullName": "Labaron Philon Jr.",
+   "jersey": "00",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4873090.png"
+   },
+   "birthPlace": {
+    "city": "Mobile",
+    "state": "AL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5099752",
+   "displayName": "Rayan Rupert",
+   "fullName": "Rayan Rupert",
+   "jersey": "12",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5099752.png"
+   },
+   "birthPlace": {
+    "city": "Paris",
+    "country": "France"
+   }
+  },
+  {
+   "id": "4351851",
+   "displayName": "Anfernee Simons",
+   "fullName": "Anfernee Simons",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4351851.png"
+   },
+   "birthPlace": {
+    "city": "Altamonte Springs",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3912848",
+   "displayName": "Dean Wade",
+   "fullName": "Dean Wade",
+   "jersey": "45",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3912848.png"
+   },
+   "birthPlace": {
+    "city": "Wichita",
+    "state": "KS",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432446",
+   "displayName": "Jabari Walker",
+   "fullName": "Jabari Walker",
+   "jersey": "33",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432446.png"
+   },
+   "birthPlace": {
+    "city": "Inglewood",
+    "state": "CA",
+    "country": "USA"
+   }
+  }
+ ]
+}

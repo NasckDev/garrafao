@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "web": {
+      "root": "web"
+    },
+    "api": {
+      "root": "api",
+      "entrypoint": "main:app"
+    }
+  },
+  "crons": [{ "path": "/api/v1/cron/daily", "schedule": "0 15 * * *" }],
+  "rewrites": [
+    { "source": "/api/v1/(.*)", "destination": { "service": "api" } },
+    { "source": "/(.*)", "destination": { "service": "web" } }
+  ]
+}

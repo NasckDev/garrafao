@@ -1,0 +1,800 @@
+{
+ "header": {
+  "id": "401910069",
+  "timeValid": true,
+  "season": {
+   "year": 2027,
+   "current": true,
+   "type": 2
+  },
+  "competitions": [
+   {
+    "id": "401910069",
+    "date": "2026-12-02T00:00Z",
+    "status": {
+     "type": {
+      "name": "STATUS_FINAL",
+      "state": "post",
+      "detail": "Final",
+      "shortDetail": "Final"
+     }
+    },
+    "competitors": [
+     {
+      "id": "20",
+      "homeAway": "home",
+      "winner": true,
+      "score": "103",
+      "linescores": [
+       {
+        "displayValue": "30"
+       },
+       {
+        "displayValue": "22"
+       },
+       {
+        "displayValue": "28"
+       },
+       {
+        "displayValue": "23"
+       }
+      ],
+      "records": [],
+      "team": {
+       "id": "20",
+       "abbreviation": "PHI",
+       "displayName": "Philadelphia 76ers",
+       "name": "76ers",
+       "color": "1d428a",
+       "alternateColor": "e01234",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+         "rel": [
+          "full",
+          "default"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "29",
+      "homeAway": "away",
+      "winner": false,
+      "score": "97",
+      "linescores": [
+       {
+        "displayValue": "25"
+       },
+       {
+        "displayValue": "33"
+       },
+       {
+        "displayValue": "27"
+       },
+       {
+        "displayValue": "12"
+       }
+      ],
+      "records": [],
+      "team": {
+       "id": "29",
+       "abbreviation": "MEM",
+       "displayName": "Memphis Grizzlies",
+       "name": "Grizzlies",
+       "color": "5d76a9",
+       "alternateColor": "12173f",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+         "rel": [
+          "full",
+          "default"
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "boxscore": {
+  "players": [
+   {
+    "team": {
+     "id": "29",
+     "abbreviation": "MEM",
+     "displayName": "Memphis Grizzlies"
+    },
+    "statistics": [
+     {
+      "keys": [
+       "minutes",
+       "points",
+       "fieldGoalsMade-fieldGoalsAttempted",
+       "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
+       "freeThrowsMade-freeThrowsAttempted",
+       "rebounds",
+       "assists",
+       "turnovers",
+       "steals",
+       "blocks",
+       "offensiveRebounds",
+       "defensiveRebounds",
+       "fouls",
+       "plusMinus"
+      ],
+      "labels": [
+       "MIN",
+       "PTS",
+       "FG",
+       "3PT",
+       "FT",
+       "REB",
+       "AST",
+       "TO",
+       "STL",
+       "BLK",
+       "OREB",
+       "DREB",
+       "PF",
+       "+/-"
+      ],
+      "athletes": [
+       {
+        "didNotPlay": false,
+        "stats": [
+         "30",
+         "7",
+         "3-5",
+         "1-2",
+         "0-1",
+         "7",
+         "3",
+         "0",
+         "2",
+         "1",
+         "2",
+         "5",
+         "2",
+         "-2"
+        ],
+        "athlete": {
+         "id": "4594326",
+         "displayName": "Kris Murray",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4594326.png",
+          "alt": "Kris Murray"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "29",
+         "24",
+         "9-17",
+         "4-7",
+         "2-2",
+         "3",
+         "4",
+         "3",
+         "0",
+         "2",
+         "1",
+         "2",
+         "2",
+         "-15"
+        ],
+        "athlete": {
+         "id": "4903027",
+         "displayName": "Cedric Coward",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4903027.png",
+          "alt": "Cedric Coward"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "27",
+         "5",
+         "2-5",
+         "1-4",
+         "0-0",
+         "4",
+         "0",
+         "0",
+         "0",
+         "0",
+         "0",
+         "4",
+         "4",
+         "-14"
+        ],
+        "athlete": {
+         "id": "5112087",
+         "displayName": "Jaylen Wells",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/5112087.png",
+          "alt": "Jaylen Wells"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "23",
+         "9",
+         "4-11",
+         "1-4",
+         "0-0",
+         "7",
+         "0",
+         "1",
+         "0",
+         "0",
+         "3",
+         "4",
+         "3",
+         "-5"
+        ],
+        "athlete": {
+         "id": "4432810",
+         "displayName": "Isaiah Stewart",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432810.png",
+          "alt": "Isaiah Stewart"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "27",
+         "12",
+         "5-14",
+         "0-4",
+         "2-3",
+         "4",
+         "4",
+         "4",
+         "3",
+         "1",
+         "0",
+         "4",
+         "0",
+         "-10"
+        ],
+        "athlete": {
+         "id": "4065733",
+         "displayName": "Ty Jerome",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4065733.png",
+          "alt": "Ty Jerome"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "12",
+         "0",
+         "0-3",
+         "0-2",
+         "0-0",
+         "1",
+         "2",
+         "1",
+         "0",
+         "0",
+         "0",
+         "1",
+         "2",
+         "+3"
+        ],
+        "athlete": {
+         "id": "4595400",
+         "displayName": "Olivier-Maxence Prosper",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4595400.png",
+          "alt": "Olivier-Maxence Prosper"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "23",
+         "13",
+         "4-8",
+         "3-5",
+         "2-2",
+         "6",
+         "2",
+         "3",
+         "1",
+         "0",
+         "0",
+         "6",
+         "2",
+         "0"
+        ],
+        "athlete": {
+         "id": "4684806",
+         "displayName": "Taylor Hendricks",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4684806.png",
+          "alt": "Taylor Hendricks"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "14",
+         "2",
+         "1-4",
+         "0-0",
+         "0-0",
+         "3",
+         "1",
+         "1",
+         "0",
+         "0",
+         "2",
+         "1",
+         "3",
+         "-3"
+        ],
+        "athlete": {
+         "id": "4596528",
+         "displayName": "Lawson Lovering",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4596528.png",
+          "alt": "Lawson Lovering"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "27",
+         "21",
+         "8-13",
+         "1-5",
+         "4-4",
+         "0",
+         "7",
+         "2",
+         "0",
+         "0",
+         "0",
+         "0",
+         "3",
+         "+1"
+        ],
+        "athlete": {
+         "id": "4433083",
+         "displayName": "Cam Spencer",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433083.png",
+          "alt": "Cam Spencer"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "12",
+         "0",
+         "0-1",
+         "0-0",
+         "0-0",
+         "3",
+         "0",
+         "0",
+         "0",
+         "0",
+         "1",
+         "2",
+         "2",
+         "+4"
+        ],
+        "athlete": {
+         "id": "4683934",
+         "displayName": "Jahmai Mashack",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683934.png",
+          "alt": "Jahmai Mashack"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "15",
+         "4",
+         "2-6",
+         "0-2",
+         "0-0",
+         "5",
+         "4",
+         "0",
+         "1",
+         "1",
+         "1",
+         "4",
+         "0",
+         "+11"
+        ],
+        "athlete": {
+         "id": "4781746",
+         "displayName": "Javon Small",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4781746.png",
+          "alt": "Javon Small"
+         }
+        }
+       },
+       {
+        "didNotPlay": true,
+        "stats": [],
+        "athlete": {
+         "id": "4593016",
+         "displayName": "Quinten Post",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4593016.png",
+          "alt": "Quinten Post"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "team": {
+     "id": "20",
+     "abbreviation": "PHI",
+     "displayName": "Philadelphia 76ers"
+    },
+    "statistics": [
+     {
+      "keys": [
+       "minutes",
+       "points",
+       "fieldGoalsMade-fieldGoalsAttempted",
+       "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
+       "freeThrowsMade-freeThrowsAttempted",
+       "rebounds",
+       "assists",
+       "turnovers",
+       "steals",
+       "blocks",
+       "offensiveRebounds",
+       "defensiveRebounds",
+       "fouls",
+       "plusMinus"
+      ],
+      "labels": [
+       "MIN",
+       "PTS",
+       "FG",
+       "3PT",
+       "FT",
+       "REB",
+       "AST",
+       "TO",
+       "STL",
+       "BLK",
+       "OREB",
+       "DREB",
+       "PF",
+       "+/-"
+      ],
+      "athletes": [
+       {
+        "didNotPlay": false,
+        "stats": [
+         "38",
+         "20",
+         "9-12",
+         "2-3",
+         "0-1",
+         "7",
+         "7",
+         "4",
+         "1",
+         "0",
+         "3",
+         "4",
+         "2",
+         "+17"
+        ],
+        "athlete": {
+         "id": "1966",
+         "displayName": "LeBron James",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/1966.png",
+          "alt": "LeBron James"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "30",
+         "16",
+         "8-12",
+         "0-0",
+         "0-0",
+         "9",
+         "1",
+         "2",
+         "2",
+         "1",
+         "4",
+         "5",
+         "3",
+         "+10"
+        ],
+        "athlete": {
+         "id": "4870562",
+         "displayName": "Dominick Barlow",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4870562.png",
+          "alt": "Dominick Barlow"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "35",
+         "14",
+         "4-13",
+         "0-2",
+         "6-7",
+         "11",
+         "9",
+         "3",
+         "0",
+         "3",
+         "2",
+         "9",
+         "1",
+         "+7"
+        ],
+        "athlete": {
+         "id": "3059318",
+         "displayName": "Joel Embiid",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png",
+          "alt": "Joel Embiid"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "38",
+         "29",
+         "10-22",
+         "2-9",
+         "7-7",
+         "2",
+         "4",
+         "1",
+         "2",
+         "0",
+         "1",
+         "1",
+         "3",
+         "+9"
+        ],
+        "athlete": {
+         "id": "4431678",
+         "displayName": "Tyrese Maxey",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431678.png",
+          "alt": "Tyrese Maxey"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "34",
+         "11",
+         "4-12",
+         "1-5",
+         "2-2",
+         "6",
+         "6",
+         "1",
+         "2",
+         "1",
+         "2",
+         "4",
+         "3",
+         "+15"
+        ],
+        "athlete": {
+         "id": "5124612",
+         "displayName": "VJ Edgecombe",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/5124612.png",
+          "alt": "VJ Edgecombe"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "10",
+         "5",
+         "2-5",
+         "0-1",
+         "1-3",
+         "3",
+         "0",
+         "0",
+         "0",
+         "0",
+         "1",
+         "2",
+         "1",
+         "-7"
+        ],
+        "athlete": {
+         "id": "4432446",
+         "displayName": "Jabari Walker",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432446.png",
+          "alt": "Jabari Walker"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "10",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "4",
+         "0",
+         "0",
+         "0",
+         "1",
+         "0",
+         "4",
+         "2",
+         "-5"
+        ],
+        "athlete": {
+         "id": "5105637",
+         "displayName": "Adem Bona",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105637.png",
+          "alt": "Adem Bona"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "21",
+         "8",
+         "3-8",
+         "1-3",
+         "1-2",
+         "4",
+         "0",
+         "1",
+         "1",
+         "1",
+         "1",
+         "3",
+         "1",
+         "-4"
+        ],
+        "athlete": {
+         "id": "2581018",
+         "displayName": "Kentavious Caldwell-Pope",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/2581018.png",
+          "alt": "Kentavious Caldwell-Pope"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "20",
+         "0",
+         "0-2",
+         "0-2",
+         "0-0",
+         "1",
+         "1",
+         "1",
+         "0",
+         "0",
+         "0",
+         "1",
+         "1",
+         "-4"
+        ],
+        "athlete": {
+         "id": "4351851",
+         "displayName": "Anfernee Simons",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4351851.png",
+          "alt": "Anfernee Simons"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "4",
+         "0",
+         "0-1",
+         "0-1",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "0",
+         "1",
+         "0",
+         "0",
+         "0",
+         "-8"
+        ],
+        "athlete": {
+         "id": "4873090",
+         "displayName": "Labaron Philon Jr.",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4873090.png",
+          "alt": "Labaron Philon Jr."
+         }
+        }
+       },
+       {
+        "didNotPlay": true,
+        "stats": [],
+        "athlete": {
+         "id": "4433144",
+         "displayName": "Caleb Love",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433144.png",
+          "alt": "Caleb Love"
+         }
+        }
+       },
+       {
+        "didNotPlay": true,
+        "stats": [],
+        "athlete": {
+         "id": "5099752",
+         "displayName": "Rayan Rupert",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/5099752.png",
+          "alt": "Rayan Rupert"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

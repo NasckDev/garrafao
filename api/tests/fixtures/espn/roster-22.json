@@ -1,0 +1,292 @@
+{
+ "team": {
+  "id": "22",
+  "abbreviation": "POR",
+  "displayName": "Portland Trail Blazers",
+  "name": "Trail Blazers",
+  "color": "e03a3e",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png"
+ },
+ "athletes": [
+  {
+   "id": "4683021",
+   "displayName": "Deni Avdija",
+   "fullName": "Deni Avdija",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683021.png"
+   },
+   "birthPlace": {
+    "city": "Tel Aviv",
+    "country": "Israel"
+   }
+  },
+  {
+   "id": "4431736",
+   "displayName": "Toumani Camara",
+   "fullName": "Toumani Camara",
+   "jersey": "33",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431736.png"
+   },
+   "birthPlace": {
+    "city": "Brussels",
+    "country": "Belgium"
+   }
+  },
+  {
+   "id": "4592435",
+   "displayName": "Branden Carlson",
+   "fullName": "Branden Carlson",
+   "jersey": "10",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4592435.png"
+   },
+   "birthPlace": {
+    "city": "South Jordan",
+    "state": "UT",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5081727",
+   "displayName": "Sidy Cissoko",
+   "fullName": "Sidy Cissoko",
+   "jersey": "91",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5081727.png"
+   },
+   "birthPlace": {
+    "city": "Paris",
+    "country": "France"
+   }
+  },
+  {
+   "id": "5105565",
+   "displayName": "Donovan Clingan",
+   "fullName": "Donovan Clingan",
+   "jersey": "23",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105565.png"
+   },
+   "birthPlace": {
+    "city": "Bristol",
+    "state": "CT",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5217746",
+   "displayName": "Yang Hansen",
+   "fullName": "Yang Hansen",
+   "jersey": "16",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5217746.png"
+   },
+   "birthPlace": {}
+  },
+  {
+   "id": "4683678",
+   "displayName": "Scoot Henderson",
+   "fullName": "Scoot Henderson",
+   "jersey": "00",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683678.png"
+   },
+   "birthPlace": {
+    "city": "Marietta",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3995",
+   "displayName": "Jrue Holiday",
+   "fullName": "Jrue Holiday",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3995.png"
+   },
+   "birthPlace": {
+    "city": "Chatsworth",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4703889",
+   "displayName": "Jayson Kent",
+   "fullName": "Jayson Kent",
+   "jersey": "29",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4703889.png"
+   },
+   "birthPlace": {
+    "city": "Oak Forest",
+    "state": "IL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4578893",
+   "displayName": "Vit Krejci",
+   "fullName": "Vit Krejci",
+   "jersey": "27",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4578893.png"
+   },
+   "birthPlace": {
+    "country": "Czech Republic"
+   }
+  },
+  {
+   "id": "6606",
+   "displayName": "Damian Lillard",
+   "fullName": "Damian Lillard",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/6606.png"
+   },
+   "birthPlace": {
+    "city": "Oakland",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4279888",
+   "displayName": "Ja Morant",
+   "fullName": "Ja Morant",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png"
+   },
+   "birthPlace": {
+    "city": "Dalzell",
+    "state": "SC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4066399",
+   "displayName": "Micah Potter",
+   "fullName": "Micah Potter",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066399.png"
+   },
+   "birthPlace": {
+    "city": "Mentor",
+    "state": "OH",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4914336",
+   "displayName": "Shaedon Sharpe",
+   "fullName": "Shaedon Sharpe",
+   "jersey": "17",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4914336.png"
+   },
+   "birthPlace": {
+    "city": "London",
+    "state": "ON",
+    "country": "Canada"
+   }
+  },
+  {
+   "id": "4593043",
+   "displayName": "John Tonje",
+   "fullName": "John Tonje",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4593043.png"
+   },
+   "birthPlace": {
+    "city": "Omaha",
+    "state": "NE",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4066211",
+   "displayName": "Robert Williams III",
+   "fullName": "Robert Williams III",
+   "jersey": "35",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066211.png"
+   },
+   "birthPlace": {
+    "city": "Shreveport",
+    "state": "LA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4706557",
+   "displayName": "Chris Youngblood",
+   "fullName": "Chris Youngblood",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4706557.png"
+   },
+   "birthPlace": {
+    "city": "Tuscaloosa",
+    "state": "AL",
+    "country": "USA"
+   }
+  }
+ ]
+}

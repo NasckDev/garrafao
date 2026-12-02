@@ -1,0 +1,769 @@
+{
+ "header": {
+  "id": "401910068",
+  "timeValid": true,
+  "season": {
+   "year": 2027,
+   "current": true,
+   "type": 2
+  },
+  "competitions": [
+   {
+    "id": "401910068",
+    "date": "2026-12-02T00:00Z",
+    "status": {
+     "type": {
+      "name": "STATUS_FINAL",
+      "state": "post",
+      "detail": "Final",
+      "shortDetail": "Final"
+     }
+    },
+    "competitors": [
+     {
+      "id": "5",
+      "homeAway": "home",
+      "winner": false,
+      "score": "107",
+      "linescores": [
+       {
+        "displayValue": "31"
+       },
+       {
+        "displayValue": "32"
+       },
+       {
+        "displayValue": "28"
+       },
+       {
+        "displayValue": "16"
+       }
+      ],
+      "records": [],
+      "team": {
+       "id": "5",
+       "abbreviation": "CLE",
+       "displayName": "Cleveland Cavaliers",
+       "name": "Cavaliers",
+       "color": "860038",
+       "alternateColor": "bc945c",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+         "rel": [
+          "full",
+          "default"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "11",
+      "homeAway": "away",
+      "winner": true,
+      "score": "124",
+      "linescores": [
+       {
+        "displayValue": "20"
+       },
+       {
+        "displayValue": "35"
+       },
+       {
+        "displayValue": "38"
+       },
+       {
+        "displayValue": "31"
+       }
+      ],
+      "records": [],
+      "team": {
+       "id": "11",
+       "abbreviation": "IND",
+       "displayName": "Indiana Pacers",
+       "name": "Pacers",
+       "color": "0c2340",
+       "alternateColor": "ffd520",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+         "rel": [
+          "full",
+          "default"
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "boxscore": {
+  "players": [
+   {
+    "team": {
+     "id": "11",
+     "abbreviation": "IND",
+     "displayName": "Indiana Pacers"
+    },
+    "statistics": [
+     {
+      "keys": [
+       "minutes",
+       "points",
+       "fieldGoalsMade-fieldGoalsAttempted",
+       "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
+       "freeThrowsMade-freeThrowsAttempted",
+       "rebounds",
+       "assists",
+       "turnovers",
+       "steals",
+       "blocks",
+       "offensiveRebounds",
+       "defensiveRebounds",
+       "fouls",
+       "plusMinus"
+      ],
+      "labels": [
+       "MIN",
+       "PTS",
+       "FG",
+       "3PT",
+       "FT",
+       "REB",
+       "AST",
+       "TO",
+       "STL",
+       "BLK",
+       "OREB",
+       "DREB",
+       "PF",
+       "+/-"
+      ],
+      "athletes": [
+       {
+        "didNotPlay": false,
+        "stats": [
+         "33",
+         "38",
+         "17-23",
+         "3-6",
+         "1-1",
+         "2",
+         "4",
+         "1",
+         "1",
+         "0",
+         "1",
+         "1",
+         "1",
+         "+23"
+        ],
+        "athlete": {
+         "id": "3149673",
+         "displayName": "Pascal Siakam",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/3149673.png",
+          "alt": "Pascal Siakam"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "30",
+         "5",
+         "1-3",
+         "0-0",
+         "3-6",
+         "11",
+         "1",
+         "4",
+         "0",
+         "0",
+         "2",
+         "9",
+         "0",
+         "+10"
+        ],
+        "athlete": {
+         "id": "4017837",
+         "displayName": "Ivica Zubac",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4017837.png",
+          "alt": "Ivica Zubac"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "27",
+         "5",
+         "2-4",
+         "1-2",
+         "0-0",
+         "2",
+         "5",
+         "2",
+         "1",
+         "0",
+         "0",
+         "2",
+         "5",
+         "0"
+        ],
+        "athlete": {
+         "id": "4395712",
+         "displayName": "Andrew Nembhard",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4395712.png",
+          "alt": "Andrew Nembhard"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "34",
+         "6",
+         "2-6",
+         "1-5",
+         "1-4",
+         "5",
+         "1",
+         "1",
+         "2",
+         "0",
+         "2",
+         "3",
+         "3",
+         "+10"
+        ],
+        "athlete": {
+         "id": "4396909",
+         "displayName": "Aaron Nesmith",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4396909.png",
+          "alt": "Aaron Nesmith"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "16",
+         "12",
+         "3-7",
+         "2-4",
+         "4-5",
+         "2",
+         "6",
+         "0",
+         "0",
+         "0",
+         "0",
+         "2",
+         "2",
+         "+1"
+        ],
+        "athlete": {
+         "id": "4396993",
+         "displayName": "Tyrese Haliburton",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4396993.png",
+          "alt": "Tyrese Haliburton"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "15",
+         "11",
+         "4-7",
+         "1-4",
+         "2-2",
+         "6",
+         "0",
+         "0",
+         "0",
+         "0",
+         "0",
+         "6",
+         "0",
+         "+7"
+        ],
+        "athlete": {
+         "id": "2580365",
+         "displayName": "Larry Nance Jr.",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/2580365.png",
+          "alt": "Larry Nance Jr."
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "18",
+         "8",
+         "3-8",
+         "0-5",
+         "2-2",
+         "3",
+         "0",
+         "1",
+         "1",
+         "1",
+         "1",
+         "2",
+         "0",
+         "-6"
+        ],
+        "athlete": {
+         "id": "4278355",
+         "displayName": "Obi Toppin",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278355.png",
+          "alt": "Obi Toppin"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "18",
+         "14",
+         "7-12",
+         "0-0",
+         "0-0",
+         "3",
+         "6",
+         "0",
+         "2",
+         "1",
+         "1",
+         "2",
+         "1",
+         "-2"
+        ],
+        "athlete": {
+         "id": "2530530",
+         "displayName": "T.J. McConnell",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/2530530.png",
+          "alt": "T.J. McConnell"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "31",
+         "17",
+         "6-10",
+         "3-7",
+         "2-2",
+         "4",
+         "2",
+         "0",
+         "1",
+         "1",
+         "0",
+         "4",
+         "2",
+         "+29"
+        ],
+        "athlete": {
+         "id": "3133603",
+         "displayName": "Kelly Oubre Jr.",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/3133603.png",
+          "alt": "Kelly Oubre Jr."
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "17",
+         "8",
+         "4-8",
+         "0-4",
+         "0-0",
+         "1",
+         "0",
+         "0",
+         "1",
+         "1",
+         "0",
+         "1",
+         "3",
+         "+13"
+        ],
+        "athlete": {
+         "id": "4592829",
+         "displayName": "Quenton Jackson",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4592829.png",
+          "alt": "Quenton Jackson"
+         }
+        }
+       },
+       {
+        "didNotPlay": true,
+        "stats": [],
+        "athlete": {
+         "id": "5106060",
+         "displayName": "Jarace Walker",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/5106060.png",
+          "alt": "Jarace Walker"
+         }
+        }
+       },
+       {
+        "didNotPlay": true,
+        "stats": [],
+        "athlete": {
+         "id": "4065731",
+         "displayName": "Jay Huff",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4065731.png",
+          "alt": "Jay Huff"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "team": {
+     "id": "5",
+     "abbreviation": "CLE",
+     "displayName": "Cleveland Cavaliers"
+    },
+    "statistics": [
+     {
+      "keys": [
+       "minutes",
+       "points",
+       "fieldGoalsMade-fieldGoalsAttempted",
+       "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
+       "freeThrowsMade-freeThrowsAttempted",
+       "rebounds",
+       "assists",
+       "turnovers",
+       "steals",
+       "blocks",
+       "offensiveRebounds",
+       "defensiveRebounds",
+       "fouls",
+       "plusMinus"
+      ],
+      "labels": [
+       "MIN",
+       "PTS",
+       "FG",
+       "3PT",
+       "FT",
+       "REB",
+       "AST",
+       "TO",
+       "STL",
+       "BLK",
+       "OREB",
+       "DREB",
+       "PF",
+       "+/-"
+      ],
+      "athletes": [
+       {
+        "didNotPlay": false,
+        "stats": [
+         "32",
+         "9",
+         "3-6",
+         "0-0",
+         "3-6",
+         "12",
+         "3",
+         "2",
+         "1",
+         "1",
+         "5",
+         "7",
+         "2",
+         "-23"
+        ],
+        "athlete": {
+         "id": "4066328",
+         "displayName": "Jarrett Allen",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066328.png",
+          "alt": "Jarrett Allen"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "36",
+         "27",
+         "11-25",
+         "1-6",
+         "4-5",
+         "1",
+         "3",
+         "2",
+         "1",
+         "0",
+         "0",
+         "1",
+         "1",
+         "-23"
+        ],
+        "athlete": {
+         "id": "3908809",
+         "displayName": "Donovan Mitchell",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png",
+          "alt": "Donovan Mitchell"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "29",
+         "20",
+         "7-12",
+         "6-10",
+         "0-0",
+         "5",
+         "3",
+         "0",
+         "0",
+         "1",
+         "2",
+         "3",
+         "3",
+         "-10"
+        ],
+        "athlete": {
+         "id": "4066757",
+         "displayName": "Sam Merrill",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066757.png",
+          "alt": "Sam Merrill"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "28",
+         "17",
+         "7-10",
+         "1-3",
+         "2-4",
+         "2",
+         "3",
+         "2",
+         "0",
+         "0",
+         "0",
+         "2",
+         "1",
+         "-5"
+        ],
+        "athlete": {
+         "id": "4576087",
+         "displayName": "Peyton Watson",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4576087.png",
+          "alt": "Peyton Watson"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "31",
+         "10",
+         "4-8",
+         "2-5",
+         "0-0",
+         "6",
+         "2",
+         "2",
+         "1",
+         "0",
+         "2",
+         "4",
+         "5",
+         "-22"
+        ],
+        "athlete": {
+         "id": "4683747",
+         "displayName": "Jaylon Tyson",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683747.png",
+          "alt": "Jaylon Tyson"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "15",
+         "7",
+         "3-5",
+         "1-3",
+         "0-0",
+         "4",
+         "2",
+         "1",
+         "0",
+         "0",
+         "1",
+         "3",
+         "1",
+         "-5"
+        ],
+        "athlete": {
+         "id": "2995706",
+         "displayName": "Mario Hezonja",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/2995706.png",
+          "alt": "Mario Hezonja"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "16",
+         "4",
+         "1-6",
+         "0-5",
+         "2-4",
+         "7",
+         "0",
+         "0",
+         "1",
+         "0",
+         "2",
+         "5",
+         "1",
+         "+6"
+        ],
+        "athlete": {
+         "id": "3934723",
+         "displayName": "Thomas Bryant",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/3934723.png",
+          "alt": "Thomas Bryant"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "8",
+         "0",
+         "0-0",
+         "0-0",
+         "0-0",
+         "2",
+         "0",
+         "2",
+         "0",
+         "0",
+         "0",
+         "2",
+         "2",
+         "0"
+        ],
+        "athlete": {
+         "id": "4701233",
+         "displayName": "Craig Porter Jr.",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4701233.png",
+          "alt": "Craig Porter Jr."
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "19",
+         "2",
+         "1-8",
+         "0-2",
+         "0-0",
+         "1",
+         "3",
+         "1",
+         "0",
+         "1",
+         "0",
+         "1",
+         "4",
+         "-7"
+        ],
+        "athlete": {
+         "id": "5023693",
+         "displayName": "Tyrese Proctor",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/5023693.png",
+          "alt": "Tyrese Proctor"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "26",
+         "11",
+         "4-10",
+         "3-5",
+         "0-0",
+         "2",
+         "4",
+         "3",
+         "2",
+         "0",
+         "0",
+         "2",
+         "2",
+         "+4"
+        ],
+        "athlete": {
+         "id": "5041951",
+         "displayName": "Meleek Thomas",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/5041951.png",
+          "alt": "Meleek Thomas"
+         }
+        }
+       },
+       {
+        "didNotPlay": true,
+        "stats": [],
+        "athlete": {
+         "id": "4997530",
+         "displayName": "Khalifa Diop"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

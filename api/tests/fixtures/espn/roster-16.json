@@ -1,0 +1,293 @@
+{
+ "team": {
+  "id": "16",
+  "abbreviation": "MIN",
+  "displayName": "Minnesota Timberwolves",
+  "name": "Timberwolves",
+  "color": "266092",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png"
+ },
+ "athletes": [
+  {
+   "id": "4432816",
+   "displayName": "LaMelo Ball",
+   "fullName": "LaMelo Ball",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432816.png"
+   },
+   "birthPlace": {
+    "city": "Chino Hills",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5279133",
+   "displayName": "Joan Beringer",
+   "fullName": "Joan Beringer",
+   "jersey": "19",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5279133.png"
+   },
+   "birthPlace": {
+    "city": "Sélestat",
+    "country": "France"
+   }
+  },
+  {
+   "id": "4433569",
+   "displayName": "Johni Broome",
+   "fullName": "Johni Broome",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433569.png"
+   },
+   "birthPlace": {
+    "city": "Plant City",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432247",
+   "displayName": "Jaylen Clark",
+   "fullName": "Jaylen Clark",
+   "jersey": "7",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432247.png"
+   },
+   "birthPlace": {
+    "city": "Riverside",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3934673",
+   "displayName": "Donte DiVincenzo",
+   "fullName": "Donte DiVincenzo",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3934673.png"
+   },
+   "birthPlace": {
+    "city": "Newark",
+    "state": "DE",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4397002",
+   "displayName": "Ayo Dosunmu",
+   "fullName": "Ayo Dosunmu",
+   "jersey": "13",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397002.png"
+   },
+   "birthPlace": {
+    "city": "Chicago",
+    "state": "IL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4594268",
+   "displayName": "Anthony Edwards",
+   "fullName": "Anthony Edwards",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4594268.png"
+   },
+   "birthPlace": {
+    "city": "Atlanta",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5061585",
+   "displayName": "Isaiah Evans",
+   "fullName": "Isaiah Evans",
+   "jersey": "33",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5061585.png"
+   },
+   "birthPlace": {
+    "city": "Fayetteville",
+    "state": "NC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3032976",
+   "displayName": "Rudy Gobert",
+   "fullName": "Rudy Gobert",
+   "jersey": "27",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3032976.png"
+   },
+   "birthPlace": {
+    "country": "France"
+   }
+  },
+  {
+   "id": "4592492",
+   "displayName": "Bones Hyland",
+   "fullName": "Bones Hyland",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4592492.png"
+   },
+   "birthPlace": {
+    "city": "Wilmington",
+    "state": "DE",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433247",
+   "displayName": "Jonathan Kuminga",
+   "fullName": "Jonathan Kuminga",
+   "jersey": "24",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433247.png"
+   },
+   "birthPlace": {
+    "city": "Goma",
+    "country": "Democratic Republic of Congo"
+   }
+  },
+  {
+   "id": "3136196",
+   "displayName": "Trey Lyles",
+   "fullName": "Trey Lyles",
+   "jersey": "41",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3136196.png"
+   },
+   "birthPlace": {
+    "city": "Indianapolis",
+    "state": "IN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4431671",
+   "displayName": "Jaden McDaniels",
+   "fullName": "Jaden McDaniels",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431671.png"
+   },
+   "birthPlace": {
+    "city": "Seattle",
+    "state": "WA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4592979",
+   "displayName": "Zyon Pullin",
+   "fullName": "Zyon Pullin",
+   "jersey": "15",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4592979.png"
+   },
+   "birthPlace": {
+    "city": "Pleasant Hill",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432847",
+   "displayName": "Terrence Shannon Jr.",
+   "fullName": "Terrence Shannon Jr.",
+   "jersey": "4",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432847.png"
+   },
+   "birthPlace": {
+    "city": "Chicago",
+    "state": "IL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4895758",
+   "displayName": "Cody Williams",
+   "fullName": "Cody Williams",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4895758.png"
+   },
+   "birthPlace": {
+    "city": "Gilbert",
+    "state": "AZ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5157587",
+   "displayName": "Rocco Zikarsky",
+   "fullName": "Rocco Zikarsky",
+   "jersey": "44",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5157587.png"
+   },
+   "birthPlace": {}
+  }
+ ]
+}

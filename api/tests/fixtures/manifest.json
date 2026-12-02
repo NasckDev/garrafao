@@ -1,0 +1,165 @@
+{
+ "entries": {
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261201": {
+   "file": "scoreboard-20261201.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910068": {
+   "file": "summary-401910068.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910069": {
+   "file": "summary-401910069.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910070": {
+   "file": "summary-401910070.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910071": {
+   "file": "summary-401910071.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910072": {
+   "file": "summary-401910072.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910073": {
+   "file": "summary-401910073.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910074": {
+   "file": "summary-401910074.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910075": {
+   "file": "summary-401910075.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams": {
+   "file": "teams.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/1/roster": {
+   "file": "roster-1.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/10/roster": {
+   "file": "roster-10.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/11/roster": {
+   "file": "roster-11.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/12/roster": {
+   "file": "roster-12.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/13/roster": {
+   "file": "roster-13.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/14/roster": {
+   "file": "roster-14.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/15/roster": {
+   "file": "roster-15.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/16/roster": {
+   "file": "roster-16.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/17/roster": {
+   "file": "roster-17.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/18/roster": {
+   "file": "roster-18.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/19/roster": {
+   "file": "roster-19.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/2/roster": {
+   "file": "roster-2.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/20/roster": {
+   "file": "roster-20.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/21/roster": {
+   "file": "roster-21.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/22/roster": {
+   "file": "roster-22.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/23/roster": {
+   "file": "roster-23.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/24/roster": {
+   "file": "roster-24.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/25/roster": {
+   "file": "roster-25.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/26/roster": {
+   "file": "roster-26.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/27/roster": {
+   "file": "roster-27.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/28/roster": {
+   "file": "roster-28.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/29/roster": {
+   "file": "roster-29.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/3/roster": {
+   "file": "roster-3.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/30/roster": {
+   "file": "roster-30.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/4/roster": {
+   "file": "roster-4.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/5/roster": {
+   "file": "roster-5.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/6/roster": {
+   "file": "roster-6.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/7/roster": {
+   "file": "roster-7.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/8/roster": {
+   "file": "roster-8.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  },
+  "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/9/roster": {
+   "file": "roster-9.json",
+   "capturedAt": "2026-12-02T17:11:59+00:00"
+  }
+ },
+ "capturedAt": "2026-12-02T17:11:59+00:00"
+}

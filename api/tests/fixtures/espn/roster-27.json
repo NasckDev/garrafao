@@ -1,0 +1,312 @@
+{
+ "team": {
+  "id": "27",
+  "abbreviation": "WSH",
+  "displayName": "Washington Wizards",
+  "name": "Wizards",
+  "color": "e31837",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png"
+ },
+ "athletes": [
+  {
+   "id": "4278129",
+   "displayName": "Deandre Ayton",
+   "fullName": "Deandre Ayton",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278129.png"
+   },
+   "birthPlace": {
+    "city": "Nassau",
+    "country": "Bahamas"
+   }
+  },
+  {
+   "id": "4432187",
+   "displayName": "Reece Beekman",
+   "fullName": "Reece Beekman",
+   "jersey": "26",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432187.png"
+   },
+   "birthPlace": {
+    "city": "Milwaukee",
+    "state": "WI",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4845374",
+   "displayName": "Bub Carrington",
+   "fullName": "Bub Carrington",
+   "jersey": "7",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4845374.png"
+   },
+   "birthPlace": {
+    "city": "Baltimore",
+    "state": "MD",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432907",
+   "displayName": "Justin Champagnie",
+   "fullName": "Justin Champagnie",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432907.png"
+   },
+   "birthPlace": {
+    "city": "Brooklyn",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5104155",
+   "displayName": "Bilal Coulibaly",
+   "fullName": "Bilal Coulibaly",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5104155.png"
+   },
+   "birthPlace": {
+    "city": "Saint-Cloud",
+    "country": "France"
+   }
+  },
+  {
+   "id": "6583",
+   "displayName": "Anthony Davis",
+   "fullName": "Anthony Davis",
+   "jersey": "23",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/6583.png"
+   },
+   "birthPlace": {
+    "city": "Chicago",
+    "state": "IL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5142718",
+   "displayName": "AJ Dybantsa",
+   "fullName": "AJ Dybantsa",
+   "jersey": "4",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5142718.png"
+   },
+   "birthPlace": {
+    "city": "Brockton",
+    "state": "MA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5174563",
+   "displayName": "Kyshawn George",
+   "fullName": "Kyshawn George",
+   "jersey": "18",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5174563.png"
+   },
+   "birthPlace": {
+    "city": "Monthey",
+    "country": "Switzerland"
+   }
+  },
+  {
+   "id": "2581184",
+   "displayName": "Anthony Gill",
+   "fullName": "Anthony Gill",
+   "jersey": "16",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2581184.png"
+   },
+   "birthPlace": {
+    "city": "High Point",
+    "state": "NC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5238230",
+   "displayName": "Tre Johnson",
+   "fullName": "Tre Johnson",
+   "jersey": "12",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5238230.png"
+   },
+   "birthPlace": {
+    "city": "Garland",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432819",
+   "displayName": "Tre Mann",
+   "fullName": "Tre Mann",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432819.png"
+   },
+   "birthPlace": {
+    "city": "Gainesville",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "6609",
+   "displayName": "Khris Middleton",
+   "fullName": "Khris Middleton",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/6609.png"
+   },
+   "birthPlace": {
+    "city": "Charleston",
+    "state": "SC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5105841",
+   "displayName": "Felix Okpara",
+   "fullName": "Felix Okpara",
+   "jersey": "34",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105841.png"
+   },
+   "birthPlace": {
+    "city": "Lagos",
+    "country": "Nigeria"
+   }
+  },
+  {
+   "id": "5144126",
+   "displayName": "Will Riley",
+   "fullName": "Will Riley",
+   "jersey": "27",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5144126.png"
+   },
+   "birthPlace": {
+    "city": "Kitchener",
+    "state": "ON",
+    "country": "Canada"
+   }
+  },
+  {
+   "id": "5160992",
+   "displayName": "Alex Sarr",
+   "fullName": "Alex Sarr",
+   "jersey": "20",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5160992.png"
+   },
+   "birthPlace": {
+    "city": "Bordeaux",
+    "country": "France"
+   }
+  },
+  {
+   "id": "4997537",
+   "displayName": "Tristan Vukcevic",
+   "fullName": "Tristan Vukcevic",
+   "jersey": "00",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4997537.png"
+   },
+   "birthPlace": {
+    "city": "Siena",
+    "country": "Italy"
+   }
+  },
+  {
+   "id": "4606840",
+   "displayName": "Jamir Watkins",
+   "fullName": "Jamir Watkins",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4606840.png"
+   },
+   "birthPlace": {
+    "city": "Trenton",
+    "state": "NJ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4277905",
+   "displayName": "Trae Young",
+   "fullName": "Trae Young",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4277905.png"
+   },
+   "birthPlace": {
+    "city": "Lubbock",
+    "state": "TX",
+    "country": "USA"
+   }
+  }
+ ]
+}

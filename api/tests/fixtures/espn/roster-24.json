@@ -1,0 +1,299 @@
+{
+ "team": {
+  "id": "24",
+  "abbreviation": "SA",
+  "displayName": "San Antonio Spurs",
+  "name": "Spurs",
+  "color": "000000",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png"
+ },
+ "athletes": [
+  {
+   "id": "6578",
+   "displayName": "Harrison Barnes",
+   "fullName": "Harrison Barnes",
+   "jersey": "40",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/6578.png"
+   },
+   "birthPlace": {
+    "city": "Ames",
+    "state": "IA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5105337",
+   "displayName": "Maliq Brown",
+   "fullName": "Maliq Brown",
+   "jersey": "15",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105337.png"
+   },
+   "birthPlace": {
+    "city": "Culpeper",
+    "state": "VA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5061568",
+   "displayName": "Carter Bryant",
+   "fullName": "Carter Bryant",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5061568.png"
+   },
+   "birthPlace": {
+    "city": "Riverside",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4845367",
+   "displayName": "Stephon Castle",
+   "fullName": "Stephon Castle",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4845367.png"
+   },
+   "birthPlace": {
+    "city": "Covington",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4592479",
+   "displayName": "Julian Champagnie",
+   "fullName": "Julian Champagnie",
+   "jersey": "30",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4592479.png"
+   },
+   "birthPlace": {
+    "city": "Brooklyn",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4066259",
+   "displayName": "De'Aaron Fox",
+   "fullName": "De'Aaron Fox",
+   "jersey": "4",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066259.png"
+   },
+   "birthPlace": {
+    "city": "Houston",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5107968",
+   "displayName": "Ja'Kobi Gillespie",
+   "fullName": "Ja'Kobi Gillespie",
+   "jersey": "17",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5107968.png"
+   },
+   "birthPlace": {
+    "city": "Greeneville",
+    "state": "TN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5037871",
+   "displayName": "Dylan Harper",
+   "fullName": "Dylan Harper",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5037871.png"
+   },
+   "birthPlace": {
+    "city": "Franklin Lakes",
+    "state": "NJ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "6440",
+   "displayName": "Tobias Harris",
+   "fullName": "Tobias Harris",
+   "jersey": "23",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/6440.png"
+   },
+   "birthPlace": {
+    "city": "Dix Hills",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4395723",
+   "displayName": "Keldon Johnson",
+   "fullName": "Keldon Johnson",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4395723.png"
+   },
+   "birthPlace": {
+    "city": "South Hill",
+    "state": "VA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4713010",
+   "displayName": "David Jones Garcia",
+   "fullName": "David Jones Garcia",
+   "jersey": "25",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4713010.png"
+   },
+   "birthPlace": {
+    "city": "Santo Domingo",
+    "country": "Dominican Republic"
+   }
+  },
+  {
+   "id": "3064560",
+   "displayName": "Luke Kornet",
+   "fullName": "Luke Kornet",
+   "jersey": "7",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3064560.png"
+   },
+   "birthPlace": {
+    "city": "Lantana",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3134916",
+   "displayName": "Jordan McLaughlin",
+   "fullName": "Jordan McLaughlin",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3134916.png"
+   },
+   "birthPlace": {
+    "city": "Etiwanda",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5101845",
+   "displayName": "Jayden Quaintance",
+   "fullName": "Jayden Quaintance",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5101845.png"
+   },
+   "birthPlace": {
+    "city": "Cleveland",
+    "state": "OH",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5105809",
+   "displayName": "Tarris Reed Jr.",
+   "fullName": "Tarris Reed Jr.",
+   "jersey": "10",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105809.png"
+   },
+   "birthPlace": {
+    "city": "Saint Louis",
+    "state": "MO",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4395630",
+   "displayName": "Devin Vassell",
+   "fullName": "Devin Vassell",
+   "jersey": "24",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4395630.png"
+   },
+   "birthPlace": {
+    "city": "Suwanee",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5104157",
+   "displayName": "Victor Wembanyama",
+   "fullName": "Victor Wembanyama",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png"
+   },
+   "birthPlace": {
+    "city": "Paris",
+    "country": "France"
+   }
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "team": {
+  "id": "4",
+  "abbreviation": "CHI",
+  "displayName": "Chicago Bulls",
+  "name": "Bulls",
+  "color": "ce1141",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png"
+ },
+ "athletes": [
+  {
+   "id": "5105555",
+   "displayName": "Tobe Awaka",
+   "fullName": "Tobe Awaka",
+   "jersey": "19",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105555.png"
+   },
+   "birthPlace": {
+    "city": "Hyde Park",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4711294",
+   "displayName": "Matas Buzelis",
+   "fullName": "Matas Buzelis",
+   "jersey": "14",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4711294.png"
+   },
+   "birthPlace": {}
+  },
+  {
+   "id": "4278067",
+   "displayName": "Nic Claxton",
+   "fullName": "Nic Claxton",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278067.png"
+   },
+   "birthPlace": {
+    "city": "Greenville",
+    "state": "SC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4066650",
+   "displayName": "Zach Collins",
+   "fullName": "Zach Collins",
+   "jersey": "12",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066650.png"
+   },
+   "birthPlace": {
+    "city": "Las Vegas",
+    "state": "NV",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5242496",
+   "displayName": "Noa Essengue",
+   "fullName": "Noa Essengue",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5242496.png"
+   },
+   "birthPlace": {
+    "city": "Orleans",
+    "country": "France"
+   }
+  },
+  {
+   "id": "4871145",
+   "displayName": "Josh Giddey",
+   "fullName": "Josh Giddey",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4871145.png"
+   },
+   "birthPlace": {}
+  },
+  {
+   "id": "4683750",
+   "displayName": "Jordan Hawkins",
+   "fullName": "Jordan Hawkins",
+   "jersey": "15",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683750.png"
+   },
+   "birthPlace": {
+    "city": "Gaithersburg",
+    "state": "MD",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "2990984",
+   "displayName": "Buddy Hield",
+   "fullName": "Buddy Hield",
+   "jersey": "7",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2990984.png"
+   },
+   "birthPlace": {
+    "city": "Freeport",
+    "state": "GB",
+    "country": "Bahamas"
+   }
+  },
+  {
+   "id": "4395626",
+   "displayName": "Tre Jones",
+   "fullName": "Tre Jones",
+   "jersey": "30",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4395626.png"
+   },
+   "birthPlace": {
+    "city": "Apple Valley",
+    "state": "MN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5044385",
+   "displayName": "Leonard Miller",
+   "fullName": "Leonard Miller",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5044385.png"
+   },
+   "birthPlace": {
+    "city": "Thornhill",
+    "state": "ON",
+    "country": "Canada"
+   }
+  },
+  {
+   "id": "4432822",
+   "displayName": "Isaac Okoro",
+   "fullName": "Isaac Okoro",
+   "jersey": "35",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432822.png"
+   },
+   "birthPlace": {
+    "city": "Powder Springs",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "2595516",
+   "displayName": "Norman Powell",
+   "fullName": "Norman Powell",
+   "jersey": "24",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2595516.png"
+   },
+   "birthPlace": {
+    "city": "San Diego",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4593049",
+   "displayName": "Orlando Robinson",
+   "fullName": "Orlando Robinson",
+   "jersey": "00",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4593049.png"
+   },
+   "birthPlace": {
+    "city": "Las Vegas",
+    "state": "NV",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4898010",
+   "displayName": "Jaylin Sellers",
+   "fullName": "Jaylin Sellers",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4898010.png"
+   },
+   "birthPlace": {
+    "city": "Columbus",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4397189",
+   "displayName": "Jalen Smith",
+   "fullName": "Jalen Smith",
+   "jersey": "25",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397189.png"
+   },
+   "birthPlace": {
+    "city": "Baltimore",
+    "state": "MD",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4848625",
+   "displayName": "Dailyn Swain",
+   "fullName": "Dailyn Swain",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4848625.png"
+   },
+   "birthPlace": {
+    "city": "Columbus",
+    "state": "OH",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4431687",
+   "displayName": "Patrick Williams",
+   "fullName": "Patrick Williams",
+   "jersey": "44",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431687.png"
+   },
+   "birthPlace": {
+    "city": "Charlotte",
+    "state": "NC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5095151",
+   "displayName": "Caleb Wilson",
+   "fullName": "Caleb Wilson",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5095151.png"
+   },
+   "birthPlace": {
+    "city": "Atlanta",
+    "state": "GA",
+    "country": "USA"
+   }
+  }
+ ]
+}
