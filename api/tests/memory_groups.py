@@ -2,6 +2,7 @@
 
 from dataclasses import dataclass, field
 from datetime import datetime
+from uuid import UUID
 
 from app.groups.sql import (
     CodeTaken,
@@ -31,27 +32,31 @@ class MemoryGroups:
         self._next_id += 1
         return self._next_id
 
-    def _add_member(self, group: Group, nickname: str, token_hash: bytes) -> Member:
+    def _add_member(self, group: Group, nickname: str, token_hash: bytes, user_id: UUID | None = None) -> Member:
         if any(gid == group.id and m.nickname.lower() == nickname.lower() for gid, m in self.members.values()):
             raise NicknameTaken()
-        member = Member(self._id(), nickname, token_hash)
+        member = Member(self._id(), nickname, token_hash, user_id)
         self.members[member.id] = (group.id, member)
         return member
 
-    async def create_group(self, code: str, name: str, nickname: str, token_hash: bytes) -> tuple[Group, Member]:
+    async def create_group(
+        self, code: str, name: str, nickname: str, token_hash: bytes, user_id: UUID | None = None
+    ) -> tuple[Group, Member]:
         if code in self.groups or code in self.taken_codes:
             raise CodeTaken()
         group = Group(self._id(), code, name)
         self.groups[code] = group
-        return group, self._add_member(group, nickname, token_hash)
+        return group, self._add_member(group, nickname, token_hash, user_id)
 
-    async def join_group(self, code: str, nickname: str, token_hash: bytes, max_members: int) -> tuple[Group, Member]:
+    async def join_group(
+        self, code: str, nickname: str, token_hash: bytes, max_members: int, user_id: UUID | None = None
+    ) -> tuple[Group, Member]:
         group = self.groups.get(code)
         if group is None:
             raise GroupNotFound()
         if sum(1 for gid, _ in self.members.values() if gid == group.id) >= max_members:
             raise GroupFull()
-        return group, self._add_member(group, nickname, token_hash)
+        return group, self._add_member(group, nickname, token_hash, user_id)
 
     async def group_members(self, code: str) -> tuple[Group, list[Member]] | None:
         group = self.groups.get(code)

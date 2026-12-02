@@ -23,10 +23,10 @@ jobs:
       - uses: astral-sh/setup-uv@v6
         with:
           python-version: "3.12"
-      - run: uv sync --locked
+      - run: uv sync --locked --group integration
       - run: uv run ruff check .
       - run: uv run ruff format --check .
-      - run: uv run pytest -q
+      - run: uv run --group integration pytest -q
       - name: OpenAPI em dia
         run: PYTHONPATH=. uv run python scripts/export_openapi.py && git diff --exit-code openapi.json
 

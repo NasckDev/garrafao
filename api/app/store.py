@@ -11,6 +11,8 @@ from typing import Any, Protocol
 
 from psycopg.types.json import Jsonb
 
+from app.accounts.sql import AccountSql, AccountStore
+from app.challenge.sql import ChallengeSql, ChallengeStore
 from app.groups.sql import GroupSql, GroupStore
 from app.push.sql import PushSql, PushStore
 
@@ -55,11 +57,11 @@ class RateStore(Protocol):
     async def rate_hit(self, bucket: str, window_start: datetime) -> int: ...
 
 
-class Database(LastGoodStore, PollStore, RateStore, GroupStore, PushStore, Protocol):
+class Database(LastGoodStore, PollStore, RateStore, GroupStore, PushStore, AccountStore, ChallengeStore, Protocol):
     pass
 
 
-class PostgresStore(GroupSql, PushSql):
+class PostgresStore(GroupSql, PushSql, AccountSql, ChallengeSql):
     """Uma conexão curta por chamada (serverless). O esquema é garantido uma vez por processo, no primeiro uso."""
 
     def __init__(self, url: str) -> None:

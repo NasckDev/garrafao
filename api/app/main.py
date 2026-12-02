@@ -8,10 +8,14 @@ from typing import Annotated, Any
 import httpx
 from fastapi import APIRouter, FastAPI, Path, Request
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import JSONResponse, Response
+from fastapi.responses import JSONResponse, RedirectResponse, Response
 from starlette.exceptions import HTTPException as StarletteHTTPException
 
 from app import cron, models
+from app.accounts import google, passkeys, recovery
+from app.accounts import groups as account_groups_service
+from app.accounts import service as accounts
+from app.challenge import service as challenge
 from app.espn.client import create_client
 from app.groups import service as groups
 from app.polls import POLL_MESSAGES, cast_vote, poll_counts
@@ -62,7 +66,13 @@ WRITE_ERRORS: dict[int | str, dict[str, Any]] = {
     429: {"model": models.ApiError, "description": "Limite de taxa estourado (ver Retry-After)."},
     503: {"model": models.ApiError, "description": "Sem banco configurado ou banco indisponível."},
 }
-BEARER = {"security": [{"memberToken": []}]}
+BEARER = {"security": [{"memberToken": []}, {"session": []}]}
+SESSION = {"security": [{"session": []}]}
+SESSION_ERRORS: dict[int | str, dict[str, Any]] = {
+    401: {"model": models.ApiError, "description": "Sem sessão (cookie gsid ausente, forjado ou expirado)."},
+    503: {"model": models.ApiError, "description": "Sem banco configurado ou banco indisponível."},
+}
+SESSION_WRITE = {**WRITE_ERRORS, 401: SESSION_ERRORS[401]}
 DATE_QUERY = {
     "name": "date",
     "in": "query",
@@ -306,6 +316,215 @@ def _routes() -> APIRouter:
     async def push_unsubscribe(request: Request, body: models.PushUnsubscribe) -> Response:
         return await push.unsubscribe(request, body.endpoint)
 
+    @v1.post(
+        "/me",
+        response_model=models.Profile,
+        status_code=201,
+        summary="Criar conta anônima (primeiro uso)",
+        description="Sem corpo. Cria a conta com apelido de basquete e abre a sessão (cookie `gsid`). "
+        "Com sessão válida, só devolve o perfil (200).",
+        responses={200: {"model": models.Profile, "description": "Já tinha sessão."}, **WRITE_ERRORS},
+    )
+    async def account_start(request: Request) -> JSONResponse:
+        return await accounts.start(request)
+
+    @v1.get(
+        "/me", response_model=models.Profile, summary="Perfil da conta", responses=SESSION_ERRORS, openapi_extra=SESSION
+    )
+    async def account_me(request: Request) -> JSONResponse:
+        return await accounts.me(request)
+
+    @v1.patch(
+        "/me",
+        response_model=models.Profile,
+        summary="Trocar o apelido",
+        description="Mantém a tag se der; se o par apelido+tag existe, sorteia outra tag livre. Até 5 trocas por dia.",
+        responses={400: _error("Apelido inválido ou ofensivo."), 409: _error("Apelido esgotado."), **SESSION_WRITE},
+        openapi_extra=SESSION,
+    )
+    async def account_rename(request: Request, body: models.RenameBody) -> JSONResponse:
+        return await accounts.rename(request, body.nickname)
+
+    @v1.delete("/me/session", status_code=204, summary="Sair (encerra esta sessão)", responses=WRITE_ERRORS)
+    async def account_logout(request: Request) -> Response:
+        return await accounts.logout(request)
+
+    @v1.get("/nicknames/suggest", response_model=models.NicknameSuggestions, summary="Sugestões de apelido")
+    async def nickname_suggest(request: Request) -> JSONResponse:
+        return await accounts.suggest(request)
+
+    @v1.get("/auth/providers", response_model=models.Providers, summary="Formas de entrar disponíveis")
+    async def auth_providers(request: Request) -> JSONResponse:
+        return accounts.providers(request)
+
+    @v1.post(
+        "/me/passkeys/options",
+        response_model=dict[str, Any],
+        summary="Começar o cadastro de passkey",
+        description="Opções WebAuthn (PublicKeyCredentialCreationOptions em JSON) para navigator.credentials.create.",
+        responses={400: _error("Origem sem suporte a passkey."), **SESSION_WRITE},
+        openapi_extra=SESSION,
+    )
+    async def passkey_register_options(request: Request) -> JSONResponse:
+        return await passkeys.register_options(request)
+
+    @v1.post(
+        "/me/passkeys/verify",
+        response_model=models.Profile,
+        summary="Concluir o cadastro de passkey",
+        responses={
+            400: _error("Credencial inválida ou pedido expirado."),
+            409: _error("Passkey já cadastrada."),
+            **SESSION_WRITE,
+        },
+        openapi_extra=SESSION,
+    )
+    async def passkey_register_verify(request: Request, credential: models.WebAuthnCredential) -> JSONResponse:
+        return await passkeys.register_verify(request, credential.model_dump())
+
+    @v1.post(
+        "/auth/passkey/options",
+        response_model=dict[str, Any],
+        summary="Começar a entrada com passkey",
+        responses={400: _error("Origem sem suporte a passkey."), **WRITE_ERRORS},
+    )
+    async def passkey_login_options(request: Request) -> JSONResponse:
+        return await passkeys.login_options(request)
+
+    @v1.post(
+        "/auth/passkey/verify",
+        response_model=models.Profile,
+        summary="Entrar com passkey",
+        responses={400: _error("Passkey não reconhecida, de outro site ou pedido expirado."), **WRITE_ERRORS},
+    )
+    async def passkey_login_verify(request: Request, credential: models.WebAuthnCredential) -> JSONResponse:
+        return await passkeys.login_verify(request, credential.model_dump())
+
+    @v1.post(
+        "/me/recovery",
+        response_model=models.RecoveryCode,
+        status_code=201,
+        summary="Gerar código de recuperação",
+        description="Mostrado uma vez; substitui o anterior. Até 5 por dia.",
+        responses=SESSION_WRITE,
+        openapi_extra=SESSION,
+    )
+    async def recovery_create(request: Request) -> JSONResponse:
+        return await recovery.create(request)
+
+    @v1.post(
+        "/auth/recovery",
+        response_model=models.Profile,
+        summary="Entrar com o código de recuperação",
+        description="O código vale uma entrada. Limite forte de tentativas por cliente e por código (429).",
+        responses={400: _error("Código inválido."), **WRITE_ERRORS},
+    )
+    async def recovery_login(request: Request, body: models.RecoveryLogin) -> JSONResponse:
+        return await recovery.login(request, body.code)
+
+    @v1.get(
+        "/auth/google/start",
+        status_code=302,
+        summary="Entrar com Google",
+        description="Redireciona ao Google (OAuth com PKCE, só escopo openid). Sem Google configurado, "
+        "volta para /perfil?erro=google-indisponivel. `return` é um caminho do site (padrão /perfil).",
+        response_class=RedirectResponse,
+        openapi_extra={
+            "parameters": [{"name": "return", "in": "query", "required": False, "schema": {"type": "string"}}]
+        },
+    )
+    async def google_start(request: Request) -> RedirectResponse:
+        return await google.start(request)
+
+    @v1.get("/auth/google/callback", include_in_schema=False)
+    async def google_callback(request: Request) -> RedirectResponse:
+        return await google.callback(request)
+
+    @v1.get(
+        "/me/groups",
+        response_model=models.MyGroups,
+        summary="Grupos de palpites da conta",
+        responses=SESSION_ERRORS,
+        openapi_extra=SESSION,
+    )
+    async def account_groups(request: Request) -> JSONResponse:
+        return await account_groups_service.my_groups(request)
+
+    @v1.post(
+        "/me/groups/claim",
+        response_model=models.ClaimResult,
+        summary="Vincular à conta os grupos deste aparelho",
+        description="Recebe os pares convite+token guardados no aparelho; só vincula membro sem outra conta.",
+        responses=SESSION_WRITE,
+        openapi_extra=SESSION,
+    )
+    async def account_claim(request: Request, body: models.ClaimBody) -> JSONResponse:
+        return await account_groups_service.claim(request, [(item.code, item.token) for item in body.items])
+
+    @v1.get(
+        "/challenge/today",
+        response_model=models.ChallengeToday,
+        summary="Quem é o cara? (desafio do dia)",
+        description="Nunca revela a resposta antes do fim da partida. Com sessão, traz a partida da conta.",
+        responses={502: _error("A ESPN falhou.")},
+    )
+    async def challenge_today(request: Request) -> JSONResponse:
+        return await challenge.today_view(request)
+
+    @v1.post(
+        "/challenge/guess",
+        response_model=models.GuessResult,
+        summary="Palpitar no desafio do dia",
+        description="Uma partida por dia por conta, até 8 palpites. Ao acertar ou esgotar, revela e grava o resultado.",
+        responses={
+            400: _error("Jogador fora do desafio."),
+            409: _error("Partida do dia encerrada ou jogador repetido."),
+            502: _error("A ESPN falhou."),
+            **SESSION_WRITE,
+        },
+        openapi_extra=SESSION,
+    )
+    async def challenge_guess(request: Request, body: models.GuessBody) -> JSONResponse:
+        return await challenge.guess(request, body.playerId)
+
+    @v1.post(
+        "/challenge/hint",
+        response_model=models.HintResult,
+        summary="Abrir mais uma dica",
+        responses={409: _error("Partida do dia encerrada."), **SESSION_WRITE},
+        openapi_extra=SESSION,
+    )
+    async def challenge_hint(request: Request) -> JSONResponse:
+        return await challenge.hint(request)
+
+    @v1.get(
+        "/challenge/leaderboard",
+        response_model=models.DayLeaderboard | models.SeasonLeaderboard,
+        summary="Ranking do desafio",
+        description="`scope=day` (padrão): resolvidos do dia por menos tentativas e menor tempo, top 50. "
+        "`scope=season`: pontos (9 - tentativas por acerto), sequência atual e recorde. Mostra só Apelido#tag.",
+        responses={400: _error("Dia ou escopo inválido."), 503: WRITE_ERRORS[503]},
+        openapi_extra={
+            "parameters": [
+                {
+                    "name": "scope",
+                    "in": "query",
+                    "required": False,
+                    "schema": {"type": "string", "enum": ["day", "season"]},
+                },
+                {
+                    "name": "day",
+                    "in": "query",
+                    "required": False,
+                    "schema": {"type": "string"},
+                    "description": "AAAA-MM-DD.",
+                },
+            ]
+        },
+    )
+    async def challenge_leaderboard(request: Request) -> JSONResponse:
+        return await challenge.leaderboard(request)
+
     @v1.get("/cron/daily", response_model=models.CronReport, include_in_schema=False)
     async def cron_daily(request: Request) -> JSONResponse:
         return await cron.daily(request)
@@ -324,6 +543,7 @@ def _utc_now() -> datetime:
 def create_app(
     transport: httpx.AsyncBaseTransport | None = None,
     push_transport: httpx.AsyncBaseTransport | None = None,
+    google_transport: httpx.AsyncBaseTransport | None = None,
     now: Callable[[], datetime] = _utc_now,
     log: Callable[[str], None] = _default_log,
     database: Callable[[], Database | None] = store_from_env,
@@ -338,6 +558,7 @@ def create_app(
             database=db,
             limiter=RateLimiter(),
             push_transport=push_transport,
+            google_transport=google_transport,
         )
 
     holder = DepsHolder(build)
@@ -396,7 +617,8 @@ def _without_validation_errors(app: FastAPI) -> Callable[[], dict[str, Any]]:
             for name in ("HTTPValidationError", "ValidationError"):
                 schema["components"]["schemas"].pop(name, None)
             schema["components"]["securitySchemes"] = {
-                "memberToken": {"type": "http", "scheme": "bearer", "description": "Token do membro do grupo."}
+                "memberToken": {"type": "http", "scheme": "bearer", "description": "Token do membro do grupo."},
+                "session": {"type": "apiKey", "in": "cookie", "name": "gsid", "description": "Sessão da conta."},
             }
         return app.openapi_schema
 

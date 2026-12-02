@@ -6,10 +6,12 @@ Membro autenticado por `Authorization: Bearer <token>`; grupo de outro membro re
 
 import asyncio
 from typing import Any
+from uuid import UUID
 
 from fastapi import Request
 from fastapi.responses import JSONResponse, Response
 
+from app.accounts.sessions import current_user
 from app.espn import origin
 from app.espn.client import OriginError, fetch_json
 from app.groups.settle import game_row, settle_pending, winner_of
@@ -95,10 +97,11 @@ async def create_group(request: Request, name: str, nickname: str) -> JSONRespon
     db = deps.database
     if limited := await rate_limited(deps, db, [(f"group-create:{client_of(request)}", CREATE_PER_CLIENT)]):
         return limited
+    owner = await _owner(request, deps)
     token, token_hash = new_token()
     for _ in range(CODE_ATTEMPTS):
         try:
-            group, member = await _db_call(db.create_group(new_code(), clean_name, clean_nick, token_hash))
+            group, member = await _db_call(db.create_group(new_code(), clean_name, clean_nick, token_hash, owner))
         except CodeTaken:
             continue
         except Exception as error:
@@ -123,9 +126,10 @@ async def join_group(request: Request, code: str, nickname: str) -> JSONResponse
     db = deps.database
     if limited := await rate_limited(deps, db, [(f"group-join:{client_of(request)}", JOIN_PER_CLIENT)]):
         return limited
+    owner = await _owner(request, deps)
     token, token_hash = new_token()
     try:
-        group, member = await _db_call(db.join_group(code, clean_nick, token_hash, MAX_MEMBERS))
+        group, member = await _db_call(db.join_group(code, clean_nick, token_hash, MAX_MEMBERS, owner))
     except GroupNotFound:
         return _not_found()
     except NicknameTaken:
@@ -138,21 +142,43 @@ async def join_group(request: Request, code: str, nickname: str) -> JSONResponse
     return _joined(group, member, token)
 
 
+async def _owner(request: Request, deps: Deps) -> UUID | None:
+    """Conta da sessão, se houver: criar ou entrar num grupo logado já vincula o membro a ela."""
+    user = await current_user(request, deps)
+    return None if user is None else user.id
+
+
+def member_with_token(members: list[Member], token_hash: bytes) -> Member | None:
+    """Comparação em tempo constante contra cada membro do grupo do convite."""
+    found = None
+    for member in members:
+        if same_hash(member.token_hash, token_hash):
+            found = member
+    return found
+
+
 async def _authenticate(
     request: Request, deps: Deps, db: Database, code: str
 ) -> tuple[Group, Member, list[Member]] | None:
-    """Membro dono do token, procurado só dentro do grupo do convite e comparado em tempo constante."""
-    token_hash = bearer_hash(request.headers.get("authorization"))
-    if token_hash is None or not valid_code(code):
+    """Membro pelo token Bearer do aparelho ou, sem ele, pela sessão da conta vinculada ao membro."""
+    if not valid_code(code):
         return None
+    token_hash = bearer_hash(request.headers.get("authorization"))
+    user_id = None
+    if token_hash is None:
+        if "authorization" in request.headers:
+            return None
+        user_id = await _owner(request, deps)
+        if user_id is None:
+            return None
     found = await _db_call(db.group_members(code))
     if found is None:
         return None
     group, members = found
-    me = None
-    for member in members:
-        if same_hash(member.token_hash, token_hash):
-            me = member
+    if token_hash is not None:
+        me = member_with_token(members, token_hash)
+    else:
+        me = next((member for member in members if member.user_id == user_id), None)
     return None if me is None else (group, me, members)
 
 

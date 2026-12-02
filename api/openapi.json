@@ -1,6 +1,30 @@
 {
   "components": {
     "schemas": {
+      "AccountStats": {
+        "additionalProperties": false,
+        "properties": {
+          "challengesPlayed": {
+            "title": "Challengesplayed",
+            "type": "integer"
+          },
+          "challengesSolved": {
+            "title": "Challengessolved",
+            "type": "integer"
+          },
+          "groups": {
+            "title": "Groups",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "challengesPlayed",
+          "challengesSolved",
+          "groups"
+        ],
+        "title": "AccountStats",
+        "type": "object"
+      },
       "ApiError": {
         "additionalProperties": false,
         "properties": {
@@ -484,6 +508,283 @@
         "title": "Brazilian",
         "type": "object"
       },
+      "ChallengeGuess": {
+        "additionalProperties": false,
+        "properties": {
+          "clues": {
+            "items": {
+              "$ref": "#/components/schemas/Clue"
+            },
+            "title": "Clues",
+            "type": "array"
+          },
+          "player": {
+            "$ref": "#/components/schemas/ChallengePlayer"
+          }
+        },
+        "required": [
+          "player",
+          "clues"
+        ],
+        "title": "ChallengeGuess",
+        "type": "object"
+      },
+      "ChallengePlayer": {
+        "additionalProperties": false,
+        "properties": {
+          "headshot": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Headshot"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "headshot"
+        ],
+        "title": "ChallengePlayer",
+        "type": "object"
+      },
+      "ChallengeStatus": {
+        "additionalProperties": false,
+        "properties": {
+          "answer": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ChallengePlayer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Só depois do fim da partida."
+          },
+          "guesses": {
+            "items": {
+              "$ref": "#/components/schemas/ChallengeGuess"
+            },
+            "title": "Guesses",
+            "type": "array"
+          },
+          "hints": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Hints",
+            "type": "array"
+          },
+          "hintsUsed": {
+            "title": "Hintsused",
+            "type": "integer"
+          },
+          "left": {
+            "title": "Left",
+            "type": "integer"
+          },
+          "ms": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ms"
+          },
+          "over": {
+            "title": "Over",
+            "type": "boolean"
+          },
+          "solved": {
+            "title": "Solved",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "guesses",
+          "hints",
+          "hintsUsed",
+          "solved",
+          "over",
+          "left",
+          "ms",
+          "answer"
+        ],
+        "title": "ChallengeStatus",
+        "type": "object"
+      },
+      "ChallengeToday": {
+        "additionalProperties": false,
+        "properties": {
+          "day": {
+            "description": "AAAA-MM-DD no horário de Brasília.",
+            "title": "Day",
+            "type": "string"
+          },
+          "hints": {
+            "description": "A primeira dica do dia.",
+            "items": {
+              "type": "string"
+            },
+            "title": "Hints",
+            "type": "array"
+          },
+          "hintsAvailable": {
+            "title": "Hintsavailable",
+            "type": "integer"
+          },
+          "maxGuesses": {
+            "title": "Maxguesses",
+            "type": "integer"
+          },
+          "playerIds": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Playerids",
+            "type": "array"
+          },
+          "status": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ChallengeStatus"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Partida da conta; `null` sem sessão."
+          }
+        },
+        "required": [
+          "day",
+          "maxGuesses",
+          "playerIds",
+          "hints",
+          "hintsAvailable",
+          "status"
+        ],
+        "title": "ChallengeToday",
+        "type": "object"
+      },
+      "ClaimBody": {
+        "additionalProperties": false,
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/ClaimItem"
+            },
+            "maxItems": 20,
+            "minItems": 1,
+            "title": "Items",
+            "type": "array"
+          }
+        },
+        "required": [
+          "items"
+        ],
+        "title": "ClaimBody",
+        "type": "object"
+      },
+      "ClaimItem": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "maxLength": 32,
+            "title": "Code",
+            "type": "string"
+          },
+          "token": {
+            "maxLength": 64,
+            "title": "Token",
+            "type": "string"
+          }
+        },
+        "required": [
+          "code",
+          "token"
+        ],
+        "title": "ClaimItem",
+        "type": "object"
+      },
+      "ClaimResult": {
+        "additionalProperties": false,
+        "properties": {
+          "claimed": {
+            "description": "Convites cujos membros passaram para a conta.",
+            "items": {
+              "type": "string"
+            },
+            "title": "Claimed",
+            "type": "array"
+          },
+          "skipped": {
+            "title": "Skipped",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "claimed",
+          "skipped"
+        ],
+        "title": "ClaimResult",
+        "type": "object"
+      },
+      "Clue": {
+        "additionalProperties": false,
+        "properties": {
+          "arrow": {
+            "enum": [
+              "",
+              "↑",
+              "↓"
+            ],
+            "title": "Arrow",
+            "type": "string"
+          },
+          "label": {
+            "title": "Label",
+            "type": "string"
+          },
+          "mark": {
+            "enum": [
+              "hit",
+              "near",
+              "miss"
+            ],
+            "title": "Mark",
+            "type": "string"
+          },
+          "value": {
+            "title": "Value",
+            "type": "string"
+          }
+        },
+        "required": [
+          "label",
+          "value",
+          "mark",
+          "arrow"
+        ],
+        "title": "Clue",
+        "type": "object"
+      },
       "ConferenceStandings": {
         "additionalProperties": false,
         "properties": {
@@ -612,6 +913,74 @@
           "knockout"
         ],
         "title": "CupInfo",
+        "type": "object"
+      },
+      "DayLeaderboard": {
+        "additionalProperties": false,
+        "properties": {
+          "day": {
+            "title": "Day",
+            "type": "string"
+          },
+          "entries": {
+            "items": {
+              "$ref": "#/components/schemas/DayRank"
+            },
+            "title": "Entries",
+            "type": "array"
+          },
+          "me": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DayRank"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "scope": {
+            "const": "day",
+            "title": "Scope",
+            "type": "string"
+          }
+        },
+        "required": [
+          "scope",
+          "day",
+          "entries",
+          "me"
+        ],
+        "title": "DayLeaderboard",
+        "type": "object"
+      },
+      "DayRank": {
+        "additionalProperties": false,
+        "properties": {
+          "display": {
+            "title": "Display",
+            "type": "string"
+          },
+          "guesses": {
+            "title": "Guesses",
+            "type": "integer"
+          },
+          "ms": {
+            "title": "Ms",
+            "type": "integer"
+          },
+          "rank": {
+            "title": "Rank",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "rank",
+          "display",
+          "guesses",
+          "ms"
+        ],
+        "title": "DayRank",
         "type": "object"
       },
       "DraftAthlete": {
@@ -1306,6 +1675,51 @@
         "title": "GroupView",
         "type": "object"
       },
+      "GuessBody": {
+        "additionalProperties": false,
+        "properties": {
+          "playerId": {
+            "maxLength": 12,
+            "title": "Playerid",
+            "type": "string"
+          }
+        },
+        "required": [
+          "playerId"
+        ],
+        "title": "GuessBody",
+        "type": "object"
+      },
+      "GuessResult": {
+        "additionalProperties": false,
+        "properties": {
+          "clues": {
+            "items": {
+              "$ref": "#/components/schemas/Clue"
+            },
+            "title": "Clues",
+            "type": "array"
+          },
+          "day": {
+            "title": "Day",
+            "type": "string"
+          },
+          "player": {
+            "$ref": "#/components/schemas/ChallengePlayer"
+          },
+          "status": {
+            "$ref": "#/components/schemas/ChallengeStatus"
+          }
+        },
+        "required": [
+          "day",
+          "player",
+          "clues",
+          "status"
+        ],
+        "title": "GuessResult",
+        "type": "object"
+      },
       "Highlight": {
         "additionalProperties": false,
         "properties": {
@@ -1448,6 +1862,24 @@
         "title": "Highlights",
         "type": "object"
       },
+      "HintResult": {
+        "additionalProperties": false,
+        "properties": {
+          "day": {
+            "title": "Day",
+            "type": "string"
+          },
+          "status": {
+            "$ref": "#/components/schemas/ChallengeStatus"
+          }
+        },
+        "required": [
+          "day",
+          "status"
+        ],
+        "title": "HintResult",
+        "type": "object"
+      },
       "JoinGroup": {
         "additionalProperties": false,
         "properties": {
@@ -1535,6 +1967,31 @@
         "title": "LeaderEntry",
         "type": "object"
       },
+      "Linked": {
+        "additionalProperties": false,
+        "properties": {
+          "google": {
+            "title": "Google",
+            "type": "boolean"
+          },
+          "passkeys": {
+            "title": "Passkeys",
+            "type": "integer"
+          },
+          "recovery": {
+            "description": "Há um código de recuperação ativo (vale uma entrada).",
+            "title": "Recovery",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "google",
+          "passkeys",
+          "recovery"
+        ],
+        "title": "Linked",
+        "type": "object"
+      },
       "MemberInfo": {
         "additionalProperties": false,
         "properties": {
@@ -1605,6 +2062,40 @@
           "failed"
         ],
         "title": "MonthsScan",
+        "type": "object"
+      },
+      "MyGroup": {
+        "additionalProperties": false,
+        "properties": {
+          "group": {
+            "$ref": "#/components/schemas/GroupInfo"
+          },
+          "member": {
+            "$ref": "#/components/schemas/MemberInfo"
+          }
+        },
+        "required": [
+          "group",
+          "member"
+        ],
+        "title": "MyGroup",
+        "type": "object"
+      },
+      "MyGroups": {
+        "additionalProperties": false,
+        "properties": {
+          "groups": {
+            "items": {
+              "$ref": "#/components/schemas/MyGroup"
+            },
+            "title": "Groups",
+            "type": "array"
+          }
+        },
+        "required": [
+          "groups"
+        ],
+        "title": "MyGroups",
         "type": "object"
       },
       "NewsImage": {
@@ -1695,6 +2186,23 @@
           "byline"
         ],
         "title": "NewsItem",
+        "type": "object"
+      },
+      "NicknameSuggestions": {
+        "additionalProperties": false,
+        "properties": {
+          "suggestions": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Suggestions",
+            "type": "array"
+          }
+        },
+        "required": [
+          "suggestions"
+        ],
+        "title": "NicknameSuggestions",
         "type": "object"
       },
       "PickBody": {
@@ -1861,6 +2369,69 @@
         "title": "Position",
         "type": "object"
       },
+      "Profile": {
+        "additionalProperties": false,
+        "properties": {
+          "display": {
+            "description": "Apelido com a tag, ex.: MãoQuente#0042.",
+            "title": "Display",
+            "type": "string"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "linked": {
+            "$ref": "#/components/schemas/Linked"
+          },
+          "nickname": {
+            "title": "Nickname",
+            "type": "string"
+          },
+          "stats": {
+            "$ref": "#/components/schemas/AccountStats"
+          },
+          "tag": {
+            "description": "0 a 9999; exibido com 4 dígitos.",
+            "title": "Tag",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "nickname",
+          "tag",
+          "display",
+          "linked",
+          "stats"
+        ],
+        "title": "Profile",
+        "type": "object"
+      },
+      "Providers": {
+        "additionalProperties": false,
+        "properties": {
+          "google": {
+            "title": "Google",
+            "type": "boolean"
+          },
+          "passkey": {
+            "title": "Passkey",
+            "type": "boolean"
+          },
+          "recovery": {
+            "title": "Recovery",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "google",
+          "passkey",
+          "recovery"
+        ],
+        "title": "Providers",
+        "type": "object"
+      },
       "PushKey": {
         "additionalProperties": false,
         "properties": {
@@ -1988,6 +2559,52 @@
           "picks"
         ],
         "title": "RankEntry",
+        "type": "object"
+      },
+      "RecoveryCode": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "description": "Mostrado só agora: XXXXX-XXXXX-XXXXX-XXXXX. Vale uma entrada.",
+            "title": "Code",
+            "type": "string"
+          }
+        },
+        "required": [
+          "code"
+        ],
+        "title": "RecoveryCode",
+        "type": "object"
+      },
+      "RecoveryLogin": {
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "maxLength": 64,
+            "title": "Code",
+            "type": "string"
+          }
+        },
+        "required": [
+          "code"
+        ],
+        "title": "RecoveryLogin",
+        "type": "object"
+      },
+      "RenameBody": {
+        "additionalProperties": false,
+        "properties": {
+          "nickname": {
+            "description": "3 a 20 letras, números ou _; sem palavrão.",
+            "maxLength": 64,
+            "title": "Nickname",
+            "type": "string"
+          }
+        },
+        "required": [
+          "nickname"
+        ],
+        "title": "RenameBody",
         "type": "object"
       },
       "Roster": {
@@ -2327,6 +2944,45 @@
         "title": "SeasonInfo",
         "type": "object"
       },
+      "SeasonLeaderboard": {
+        "additionalProperties": false,
+        "properties": {
+          "entries": {
+            "items": {
+              "$ref": "#/components/schemas/SeasonRank"
+            },
+            "title": "Entries",
+            "type": "array"
+          },
+          "me": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/SeasonRank"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "scope": {
+            "const": "season",
+            "title": "Scope",
+            "type": "string"
+          },
+          "season": {
+            "title": "Season",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "scope",
+          "season",
+          "entries",
+          "me"
+        ],
+        "title": "SeasonLeaderboard",
+        "type": "object"
+      },
       "SeasonLeaders": {
         "additionalProperties": false,
         "properties": {
@@ -2408,6 +3064,46 @@
           "end"
         ],
         "title": "SeasonPhase",
+        "type": "object"
+      },
+      "SeasonRank": {
+        "additionalProperties": false,
+        "properties": {
+          "best": {
+            "title": "Best",
+            "type": "integer"
+          },
+          "display": {
+            "title": "Display",
+            "type": "string"
+          },
+          "points": {
+            "description": "9 menos as tentativas, por desafio resolvido.",
+            "title": "Points",
+            "type": "integer"
+          },
+          "rank": {
+            "title": "Rank",
+            "type": "integer"
+          },
+          "solved": {
+            "title": "Solved",
+            "type": "integer"
+          },
+          "streak": {
+            "title": "Streak",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "rank",
+          "display",
+          "points",
+          "solved",
+          "streak",
+          "best"
+        ],
+        "title": "SeasonRank",
         "type": "object"
       },
       "Standings": {
@@ -2819,6 +3515,40 @@
         ],
         "title": "TeamStanding",
         "type": "object"
+      },
+      "WebAuthnCredential": {
+        "additionalProperties": true,
+        "description": "Credencial do navegador serializada (PublicKeyCredential.toJSON()).",
+        "properties": {
+          "id": {
+            "maxLength": 1400,
+            "title": "Id",
+            "type": "string"
+          },
+          "rawId": {
+            "maxLength": 1400,
+            "title": "Rawid",
+            "type": "string"
+          },
+          "response": {
+            "additionalProperties": true,
+            "title": "Response",
+            "type": "object"
+          },
+          "type": {
+            "const": "public-key",
+            "title": "Type",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "rawId",
+          "type",
+          "response"
+        ],
+        "title": "WebAuthnCredential",
+        "type": "object"
       }
     },
     "securitySchemes": {
@@ -2826,6 +3556,12 @@
         "description": "Token do membro do grupo.",
         "scheme": "bearer",
         "type": "http"
+      },
+      "session": {
+        "description": "Sessão da conta.",
+        "in": "cookie",
+        "name": "gsid",
+        "type": "apiKey"
       }
     }
   },
@@ -2836,6 +3572,303 @@
   },
   "openapi": "3.1.0",
   "paths": {
+    "/api/v1/auth/google/start": {
+      "get": {
+        "description": "Redireciona ao Google (OAuth com PKCE, só escopo openid). Sem Google configurado, volta para /perfil?erro=google-indisponivel. `return` é um caminho do site (padrão /perfil).",
+        "operationId": "google_start_api_v1_auth_google_start_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "return",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "302": {
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Entrar com Google"
+      }
+    },
+    "/api/v1/auth/passkey/options": {
+      "post": {
+        "operationId": "passkey_login_options_api_v1_auth_passkey_options_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Passkey Login Options Api V1 Auth Passkey Options Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem sem suporte a passkey."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "summary": "Começar a entrada com passkey"
+      }
+    },
+    "/api/v1/auth/passkey/verify": {
+      "post": {
+        "operationId": "passkey_login_verify_api_v1_auth_passkey_verify_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WebAuthnCredential"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Profile"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Passkey não reconhecida, de outro site ou pedido expirado."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "summary": "Entrar com passkey"
+      }
+    },
+    "/api/v1/auth/providers": {
+      "get": {
+        "operationId": "auth_providers_api_v1_auth_providers_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Providers"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Formas de entrar disponíveis"
+      }
+    },
+    "/api/v1/auth/recovery": {
+      "post": {
+        "description": "O código vale uma entrada. Limite forte de tentativas por cliente e por código (429).",
+        "operationId": "recovery_login_api_v1_auth_recovery_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RecoveryLogin"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Profile"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Código inválido."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "summary": "Entrar com o código de recuperação"
+      }
+    },
     "/api/v1/awards/{year}": {
       "get": {
         "operationId": "awards_api_v1_awards__year__get",
@@ -2978,6 +4011,322 @@
           }
         },
         "summary": "Brasileiros na NBA"
+      }
+    },
+    "/api/v1/challenge/guess": {
+      "post": {
+        "description": "Uma partida por dia por conta, até 8 palpites. Ao acertar ou esgotar, revela e grava o resultado.",
+        "operationId": "challenge_guess_api_v1_challenge_guess_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GuessBody"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GuessResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Jogador fora do desafio."
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem sessão (cookie gsid ausente, forjado ou expirado)."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Partida do dia encerrada ou jogador repetido."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Palpitar no desafio do dia"
+      }
+    },
+    "/api/v1/challenge/hint": {
+      "post": {
+        "operationId": "challenge_hint_api_v1_challenge_hint_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HintResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem sessão (cookie gsid ausente, forjado ou expirado)."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Partida do dia encerrada."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Abrir mais uma dica"
+      }
+    },
+    "/api/v1/challenge/leaderboard": {
+      "get": {
+        "description": "`scope=day` (padrão): resolvidos do dia por menos tentativas e menor tempo, top 50. `scope=season`: pontos (9 - tentativas por acerto), sequência atual e recorde. Mostra só Apelido#tag.",
+        "operationId": "challenge_leaderboard_api_v1_challenge_leaderboard_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "scope",
+            "required": false,
+            "schema": {
+              "enum": [
+                "day",
+                "season"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "description": "AAAA-MM-DD.",
+            "in": "query",
+            "name": "day",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/DayLeaderboard"
+                    },
+                    {
+                      "$ref": "#/components/schemas/SeasonLeaderboard"
+                    }
+                  ],
+                  "title": "Response Challenge Leaderboard Api V1 Challenge Leaderboard Get"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Dia ou escopo inválido."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "summary": "Ranking do desafio"
+      }
+    },
+    "/api/v1/challenge/today": {
+      "get": {
+        "description": "Nunca revela a resposta antes do fim da partida. Com sessão, traz a partida da conta.",
+        "operationId": "challenge_today_api_v1_challenge_today_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ChallengeToday"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "502": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "A ESPN falhou."
+          }
+        },
+        "summary": "Quem é o cara? (desafio do dia)"
       }
     },
     "/api/v1/draft/{year}": {
@@ -3368,6 +4717,9 @@
         "security": [
           {
             "memberToken": []
+          },
+          {
+            "session": []
           }
         ],
         "summary": "Grupo, ranking e jogos do dia"
@@ -3579,6 +4931,9 @@
         "security": [
           {
             "memberToken": []
+          },
+          {
+            "session": []
           }
         ],
         "summary": "Sair do grupo"
@@ -3727,6 +5082,9 @@
         "security": [
           {
             "memberToken": []
+          },
+          {
+            "session": []
           }
         ],
         "summary": "Palpitar no vencedor"
@@ -3883,6 +5241,729 @@
         "summary": "Líderes estatísticos"
       }
     },
+    "/api/v1/me": {
+      "get": {
+        "operationId": "account_me_api_v1_me_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Profile"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem sessão (cookie gsid ausente, forjado ou expirado)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Perfil da conta"
+      },
+      "patch": {
+        "description": "Mantém a tag se der; se o par apelido+tag existe, sorteia outra tag livre. Até 5 trocas por dia.",
+        "operationId": "account_rename_api_v1_me_patch",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RenameBody"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Profile"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Apelido inválido ou ofensivo."
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem sessão (cookie gsid ausente, forjado ou expirado)."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Apelido esgotado."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Trocar o apelido"
+      },
+      "post": {
+        "description": "Sem corpo. Cria a conta com apelido de basquete e abre a sessão (cookie `gsid`). Com sessão válida, só devolve o perfil (200).",
+        "operationId": "account_start_api_v1_me_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Profile"
+                }
+              }
+            },
+            "description": "Já tinha sessão."
+          },
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Profile"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "summary": "Criar conta anônima (primeiro uso)"
+      }
+    },
+    "/api/v1/me/groups": {
+      "get": {
+        "operationId": "account_groups_api_v1_me_groups_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MyGroups"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem sessão (cookie gsid ausente, forjado ou expirado)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Grupos de palpites da conta"
+      }
+    },
+    "/api/v1/me/groups/claim": {
+      "post": {
+        "description": "Recebe os pares convite+token guardados no aparelho; só vincula membro sem outra conta.",
+        "operationId": "account_claim_api_v1_me_groups_claim_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ClaimBody"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClaimResult"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem sessão (cookie gsid ausente, forjado ou expirado)."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Vincular à conta os grupos deste aparelho"
+      }
+    },
+    "/api/v1/me/passkeys/options": {
+      "post": {
+        "description": "Opções WebAuthn (PublicKeyCredentialCreationOptions em JSON) para navigator.credentials.create.",
+        "operationId": "passkey_register_options_api_v1_me_passkeys_options_post",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "title": "Response Passkey Register Options Api V1 Me Passkeys Options Post",
+                  "type": "object"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem sem suporte a passkey."
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem sessão (cookie gsid ausente, forjado ou expirado)."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Começar o cadastro de passkey"
+      }
+    },
+    "/api/v1/me/passkeys/verify": {
+      "post": {
+        "operationId": "passkey_register_verify_api_v1_me_passkeys_verify_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WebAuthnCredential"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Profile"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Credencial inválida ou pedido expirado."
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem sessão (cookie gsid ausente, forjado ou expirado)."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "409": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Passkey já cadastrada."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Concluir o cadastro de passkey"
+      }
+    },
+    "/api/v1/me/recovery": {
+      "post": {
+        "description": "Mostrado uma vez; substitui o anterior. Até 5 por dia.",
+        "operationId": "recovery_create_api_v1_me_recovery_post",
+        "responses": {
+          "201": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RecoveryCode"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem sessão (cookie gsid ausente, forjado ou expirado)."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Gerar código de recuperação"
+      }
+    },
+    "/api/v1/me/session": {
+      "delete": {
+        "operationId": "account_logout_api_v1_me_session_delete",
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "summary": "Sair (encerra esta sessão)"
+      }
+    },
     "/api/v1/news": {
       "get": {
         "operationId": "news_api_v1_news_get",
@@ -3948,6 +6029,24 @@
           }
         },
         "summary": "Notícias"
+      }
+    },
+    "/api/v1/nicknames/suggest": {
+      "get": {
+        "operationId": "nickname_suggest_api_v1_nicknames_suggest_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NicknameSuggestions"
+                }
+              }
+            },
+            "description": "Successful Response"
+          }
+        },
+        "summary": "Sugestões de apelido"
       }
     },
     "/api/v1/players": {

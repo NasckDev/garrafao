@@ -134,10 +134,12 @@ class Api:
 @contextmanager
 def open_api(
     override: Override | None = None,
-    store: MemoryStore | None = None,
+    store: Any = None,
     transport: httpx.AsyncBaseTransport | None = None,
     now: datetime = FIXTURE_NOW,
     push_transport: httpx.AsyncBaseTransport | None = None,
+    google_transport: httpx.AsyncBaseTransport | None = None,
+    base_url: str = "http://testserver",
 ) -> Iterator[Api]:
     origin = FakeOrigin(override)
     logs: list[str] = []
@@ -148,6 +150,7 @@ def open_api(
         log=logs.append,
         database=lambda: store,
         push_transport=push_transport,
+        google_transport=google_transport,
     )
-    with TestClient(app, raise_server_exceptions=False) as http:
+    with TestClient(app, raise_server_exceptions=False, base_url=base_url) as http:
         yield Api(http, origin, logs, clock)

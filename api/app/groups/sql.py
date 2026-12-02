@@ -3,6 +3,7 @@
 from dataclasses import dataclass
 from datetime import datetime
 from typing import Any, Protocol
+from uuid import UUID
 
 import psycopg
 from psycopg.types.json import Jsonb
@@ -22,6 +23,7 @@ class Member:
     id: int
     nickname: str
     token_hash: bytes
+    user_id: UUID | None = None
 
 
 @dataclass(frozen=True)
@@ -68,10 +70,12 @@ class GroupNotFound(Exception):
 
 
 class GroupStore(Protocol):
-    async def create_group(self, code: str, name: str, nickname: str, token_hash: bytes) -> tuple[Group, Member]: ...
+    async def create_group(
+        self, code: str, name: str, nickname: str, token_hash: bytes, user_id: UUID | None = None
+    ) -> tuple[Group, Member]: ...
 
     async def join_group(
-        self, code: str, nickname: str, token_hash: bytes, max_members: int
+        self, code: str, nickname: str, token_hash: bytes, max_members: int, user_id: UUID | None = None
     ) -> tuple[Group, Member]: ...
 
     async def group_members(self, code: str) -> tuple[Group, list[Member]] | None: ...
@@ -131,7 +135,9 @@ def _game(row: tuple[Any, ...]) -> GameRow:
 class GroupSql(PgBase):
     """Métodos de palpites do PostgresStore."""
 
-    async def create_group(self, code: str, name: str, nickname: str, token_hash: bytes) -> tuple[Group, Member]:
+    async def create_group(
+        self, code: str, name: str, nickname: str, token_hash: bytes, user_id: UUID | None = None
+    ) -> tuple[Group, Member]:
         async with await self._open() as conn, conn.transaction():
             try:
                 cursor = await conn.execute(
@@ -141,13 +147,16 @@ class GroupSql(PgBase):
                 raise CodeTaken() from None
             group_id = (await cursor.fetchone())[0]
             cursor = await conn.execute(
-                "insert into garrafao.members (group_id, nickname, token_hash) values (%s, %s, %s) returning id",
-                (group_id, nickname, token_hash),
+                """insert into garrafao.members (group_id, nickname, token_hash, user_id)
+                values (%s, %s, %s, %s) returning id""",
+                (group_id, nickname, token_hash, user_id),
             )
             member_id = (await cursor.fetchone())[0]
-        return Group(group_id, code, name), Member(member_id, nickname, token_hash)
+        return Group(group_id, code, name), Member(member_id, nickname, token_hash, user_id)
 
-    async def join_group(self, code: str, nickname: str, token_hash: bytes, max_members: int) -> tuple[Group, Member]:
+    async def join_group(
+        self, code: str, nickname: str, token_hash: bytes, max_members: int, user_id: UUID | None = None
+    ) -> tuple[Group, Member]:
         async with await self._open() as conn, conn.transaction():
             cursor = await conn.execute(
                 "select id, code, name from garrafao.groups where code = %s for update", (code,)
@@ -161,18 +170,19 @@ class GroupSql(PgBase):
                 raise GroupFull()
             try:
                 cursor = await conn.execute(
-                    "insert into garrafao.members (group_id, nickname, token_hash) values (%s, %s, %s) returning id",
-                    (group.id, nickname, token_hash),
+                    """insert into garrafao.members (group_id, nickname, token_hash, user_id)
+                    values (%s, %s, %s, %s) returning id""",
+                    (group.id, nickname, token_hash, user_id),
                 )
             except psycopg.errors.UniqueViolation:
                 raise NicknameTaken() from None
             member_id = (await cursor.fetchone())[0]
-        return group, Member(member_id, nickname, token_hash)
+        return group, Member(member_id, nickname, token_hash, user_id)
 
     async def group_members(self, code: str) -> tuple[Group, list[Member]] | None:
         async with await self._open() as conn:
             cursor = await conn.execute(
-                """select g.id, g.code, g.name, m.id, m.nickname, m.token_hash from garrafao.groups g
+                """select g.id, g.code, g.name, m.id, m.nickname, m.token_hash, m.user_id from garrafao.groups g
                 left join garrafao.members m on m.group_id = g.id where g.code = %s order by m.id""",
                 (code,),
             )
@@ -180,7 +190,7 @@ class GroupSql(PgBase):
         if not rows:
             return None
         group = Group(*rows[0][:3])
-        return group, [Member(row[3], row[4], bytes(row[5])) for row in rows if row[3] is not None]
+        return group, [Member(row[3], row[4], bytes(row[5]), row[6]) for row in rows if row[3] is not None]
 
     async def leave_group(self, group_id: int, member_id: int) -> None:
         async with await self._open() as conn, conn.transaction():

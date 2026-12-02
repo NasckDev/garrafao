@@ -12,6 +12,7 @@ dependencies = [
   "py-vapid>=1.9",
   "pydantic>=2.9",
   "tzdata>=2024.1",
+  "webauthn>=2.2",
 ]
 
 [dependency-groups]

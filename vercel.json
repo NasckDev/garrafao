@@ -9,6 +9,7 @@
       "entrypoint": "main:app"
     }
   },
+  "regions": ["gru1"],
   "crons": [{ "path": "/api/v1/cron/daily", "schedule": "0 15 * * *" }],
   "rewrites": [
     { "source": "/api/v1/(.*)", "destination": { "service": "api" } },

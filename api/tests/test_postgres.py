@@ -5,11 +5,7 @@ Sem o pgserver instalado, estes testes são pulados. Nunca toca no banco de prod
 """
 
 import asyncio
-import sys
-import tempfile
-from collections.abc import Iterator
 from datetime import UTC, datetime, timedelta
-from typing import Any
 
 import psycopg
 import pytest
@@ -17,34 +13,11 @@ import pytest
 from app.groups.sql import CodeTaken, GameRow, GroupFull, GroupNotFound, NicknameTaken
 from app.store import PostgresStore
 
-pgserver = pytest.importorskip("pgserver")
+pytest.importorskip("pgserver")
 
 NOW = datetime(2026, 11, 25, 20, 0, tzinfo=UTC)
 HOME = {"id": "20", "abbr": "PHI"}
 AWAY = {"id": "14", "abbr": "MIA"}
-
-
-@pytest.fixture(scope="module")
-def event_loop_policy() -> Any:
-    if sys.platform == "win32":
-        return asyncio.WindowsSelectorEventLoopPolicy()
-    return asyncio.DefaultEventLoopPolicy()
-
-
-@pytest.fixture(scope="module")
-def database_url() -> Iterator[str]:
-    server = pgserver.get_server(tempfile.mkdtemp(prefix="garrafao-pg-"), cleanup_mode="delete")
-    try:
-        yield server.get_uri()
-    finally:
-        server.cleanup()
-
-
-@pytest.fixture
-def store(database_url: str) -> PostgresStore:
-    with psycopg.connect(database_url, autocommit=True) as conn:
-        conn.execute("drop schema if exists garrafao cascade")
-    return PostgresStore(database_url)
 
 
 def game(game_id: str, start: datetime) -> GameRow:
@@ -59,7 +32,22 @@ async def test_schema_is_created_lazily_and_twice_is_harmless(store: PostgresSto
             row[0]
             for row in conn.execute("select table_name from information_schema.tables where table_schema = 'garrafao'")
         }
-    assert tables == {"last_good", "poll_votes", "rate_limits", "groups", "members", "games", "picks", "push_subs"}
+    assert tables == {
+        "last_good",
+        "poll_votes",
+        "rate_limits",
+        "groups",
+        "members",
+        "games",
+        "picks",
+        "push_subs",
+        "users",
+        "sessions",
+        "passkeys",
+        "auth_flows",
+        "challenge_attempts",
+        "challenge_results",
+    }
 
 
 async def test_last_good_is_written_at_most_every_10_minutes(store: PostgresStore) -> None:
