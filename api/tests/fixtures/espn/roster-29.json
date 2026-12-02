@@ -1,0 +1,333 @@
+{
+ "team": {
+  "id": "29",
+  "abbreviation": "MEM",
+  "displayName": "Memphis Grizzlies",
+  "name": "Grizzlies",
+  "color": "5d76a9",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png"
+ },
+ "athletes": [
+  {
+   "id": "5041935",
+   "displayName": "Cameron Boozer",
+   "fullName": "Cameron Boozer",
+   "jersey": "27",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5041935.png"
+   },
+   "birthPlace": {
+    "city": "Miami",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4903027",
+   "displayName": "Cedric Coward",
+   "fullName": "Cedric Coward",
+   "jersey": "23",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4903027.png"
+   },
+   "birthPlace": {
+    "city": "Fresno",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4600663",
+   "displayName": "Zach Edey",
+   "fullName": "Zach Edey",
+   "jersey": "14",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4600663.png"
+   },
+   "birthPlace": {
+    "city": "Toronto",
+    "state": "ON",
+    "country": "Canada"
+   }
+  },
+  {
+   "id": "2991070",
+   "displayName": "Jerami Grant",
+   "fullName": "Jerami Grant",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2991070.png"
+   },
+   "birthPlace": {
+    "city": "Portland",
+    "state": "OR",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4684806",
+   "displayName": "Taylor Hendricks",
+   "fullName": "Taylor Hendricks",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4684806.png"
+   },
+   "birthPlace": {
+    "city": "Fort Lauderdale",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5105550",
+   "displayName": "GG Jackson",
+   "fullName": "GG Jackson",
+   "jersey": "45",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105550.png"
+   },
+   "birthPlace": {
+    "city": "Columbia",
+    "state": "SC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4065733",
+   "displayName": "Ty Jerome",
+   "fullName": "Ty Jerome",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4065733.png"
+   },
+   "birthPlace": {
+    "city": "New Rochelle",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5231919",
+   "displayName": "Karim Lopez",
+   "fullName": "Karim Lopez",
+   "jersey": "35",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5231919.png"
+   },
+   "birthPlace": {
+    "city": "Sonora",
+    "country": "Mexico"
+   }
+  },
+  {
+   "id": "4596528",
+   "displayName": "Lawson Lovering",
+   "fullName": "Lawson Lovering",
+   "jersey": "34",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4596528.png"
+   },
+   "birthPlace": {
+    "city": "Cheyenne",
+    "state": "WY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4683934",
+   "displayName": "Jahmai Mashack",
+   "fullName": "Jahmai Mashack",
+   "jersey": "21",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683934.png"
+   },
+   "birthPlace": {
+    "city": "Fontana",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4594326",
+   "displayName": "Kris Murray",
+   "fullName": "Kris Murray",
+   "jersey": "17",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4594326.png"
+   },
+   "birthPlace": {
+    "city": "Cedar Rapids",
+    "state": "IA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4431785",
+   "displayName": "Scotty Pippen Jr.",
+   "fullName": "Scotty Pippen Jr.",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431785.png"
+   },
+   "birthPlace": {
+    "city": "Los Angeles",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4593016",
+   "displayName": "Quinten Post",
+   "fullName": "Quinten Post",
+   "jersey": "41",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4593016.png"
+   },
+   "birthPlace": {
+    "city": "Amsterdam",
+    "country": "Netherlands"
+   }
+  },
+  {
+   "id": "4595400",
+   "displayName": "Olivier-Maxence Prosper",
+   "fullName": "Olivier-Maxence Prosper",
+   "jersey": "18",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4595400.png"
+   },
+   "birthPlace": {
+    "city": "Montreal",
+    "state": "PQ",
+    "country": "Canada"
+   }
+  },
+  {
+   "id": "5105462",
+   "displayName": "Richie Saunders",
+   "fullName": "Richie Saunders",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105462.png"
+   },
+   "birthPlace": {
+    "city": "Riverton",
+    "state": "UT",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4781746",
+   "displayName": "Javon Small",
+   "fullName": "Javon Small",
+   "jersey": "10",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4781746.png"
+   },
+   "birthPlace": {
+    "city": "South Bend",
+    "state": "IN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433083",
+   "displayName": "Cam Spencer",
+   "fullName": "Cam Spencer",
+   "jersey": "24",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433083.png"
+   },
+   "birthPlace": {
+    "city": "Davidsonville",
+    "state": "MD",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432810",
+   "displayName": "Isaiah Stewart",
+   "fullName": "Isaiah Stewart",
+   "jersey": "28",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432810.png"
+   },
+   "birthPlace": {
+    "city": "Rochester",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5112087",
+   "displayName": "Jaylen Wells",
+   "fullName": "Jaylen Wells",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5112087.png"
+   },
+   "birthPlace": {
+    "city": "Sacramento",
+    "state": "CA",
+    "country": "USA"
+   }
+  }
+ ]
+}

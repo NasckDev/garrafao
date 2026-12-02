@@ -1,0 +1,812 @@
+{
+ "header": {
+  "id": "401910075",
+  "timeValid": true,
+  "season": {
+   "year": 2027,
+   "current": true,
+   "type": 2
+  },
+  "competitions": [
+   {
+    "id": "401910075",
+    "date": "2026-12-02T03:00Z",
+    "status": {
+     "type": {
+      "name": "STATUS_FINAL",
+      "state": "post",
+      "detail": "Final",
+      "shortDetail": "Final"
+     }
+    },
+    "competitors": [
+     {
+      "id": "9",
+      "homeAway": "home",
+      "winner": false,
+      "score": "110",
+      "linescores": [
+       {
+        "displayValue": "34"
+       },
+       {
+        "displayValue": "26"
+       },
+       {
+        "displayValue": "14"
+       },
+       {
+        "displayValue": "36"
+       }
+      ],
+      "records": [],
+      "team": {
+       "id": "9",
+       "abbreviation": "GS",
+       "displayName": "Golden State Warriors",
+       "name": "Warriors",
+       "color": "fdb927",
+       "alternateColor": "1d428a",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+         "rel": [
+          "full",
+          "default"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "26",
+      "homeAway": "away",
+      "winner": true,
+      "score": "114",
+      "linescores": [
+       {
+        "displayValue": "18"
+       },
+       {
+        "displayValue": "29"
+       },
+       {
+        "displayValue": "27"
+       },
+       {
+        "displayValue": "40"
+       }
+      ],
+      "records": [],
+      "team": {
+       "id": "26",
+       "abbreviation": "UTAH",
+       "displayName": "Utah Jazz",
+       "name": "Jazz",
+       "color": "4e008e",
+       "alternateColor": "79a3dc",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+         "rel": [
+          "full",
+          "default"
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "boxscore": {
+  "players": [
+   {
+    "team": {
+     "id": "26",
+     "abbreviation": "UTAH",
+     "displayName": "Utah Jazz"
+    },
+    "statistics": [
+     {
+      "keys": [
+       "minutes",
+       "points",
+       "fieldGoalsMade-fieldGoalsAttempted",
+       "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
+       "freeThrowsMade-freeThrowsAttempted",
+       "rebounds",
+       "assists",
+       "turnovers",
+       "steals",
+       "blocks",
+       "offensiveRebounds",
+       "defensiveRebounds",
+       "fouls",
+       "plusMinus"
+      ],
+      "labels": [
+       "MIN",
+       "PTS",
+       "FG",
+       "3PT",
+       "FT",
+       "REB",
+       "AST",
+       "TO",
+       "STL",
+       "BLK",
+       "OREB",
+       "DREB",
+       "PF",
+       "+/-"
+      ],
+      "athletes": [
+       {
+        "didNotPlay": false,
+        "stats": [
+         "20",
+         "9",
+         "4-6",
+         "1-2",
+         "0-0",
+         "7",
+         "9",
+         "4",
+         "0",
+         "0",
+         "0",
+         "7",
+         "5",
+         "+9"
+        ],
+        "athlete": {
+         "id": "3102530",
+         "displayName": "Jusuf Nurkic",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/3102530.png",
+          "alt": "Jusuf Nurkic"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "3",
+         "2",
+         "1-1",
+         "0-0",
+         "0-0",
+         "0",
+         "1",
+         "0",
+         "0",
+         "0",
+         "0",
+         "0",
+         "0",
+         "-6"
+        ],
+        "athlete": {
+         "id": "4432811",
+         "displayName": "Josh Green",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432811.png",
+          "alt": "Josh Green"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "40",
+         "18",
+         "6-13",
+         "2-5",
+         "4-5",
+         "4",
+         "5",
+         "6",
+         "4",
+         "0",
+         "1",
+         "3",
+         "2",
+         "+5"
+        ],
+        "athlete": {
+         "id": "4433627",
+         "displayName": "Keyonte George",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433627.png",
+          "alt": "Keyonte George"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "34",
+         "26",
+         "9-15",
+         "3-8",
+         "5-6",
+         "6",
+         "0",
+         "4",
+         "3",
+         "1",
+         "2",
+         "4",
+         "4",
+         "+7"
+        ],
+        "athlete": {
+         "id": "4873138",
+         "displayName": "Ace Bailey",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png",
+          "alt": "Ace Bailey"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "40",
+         "19",
+         "5-8",
+         "2-4",
+         "7-9",
+         "5",
+         "4",
+         "2",
+         "2",
+         "2",
+         "0",
+         "5",
+         "1",
+         "+8"
+        ],
+        "athlete": {
+         "id": "5041955",
+         "displayName": "Darryn Peterson",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/5041955.png",
+          "alt": "Darryn Peterson"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "9",
+         "8",
+         "3-6",
+         "1-4",
+         "1-2",
+         "5",
+         "0",
+         "1",
+         "0",
+         "0",
+         "2",
+         "3",
+         "0",
+         "-7"
+        ],
+        "athlete": {
+         "id": "4684793",
+         "displayName": "Kyle Filipowski",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4684793.png",
+          "alt": "Kyle Filipowski"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "34",
+         "18",
+         "6-15",
+         "4-10",
+         "2-2",
+         "4",
+         "6",
+         "2",
+         "0",
+         "0",
+         "0",
+         "4",
+         "3",
+         "+7"
+        ],
+        "athlete": {
+         "id": "5105839",
+         "displayName": "Brice Sensabaugh",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105839.png",
+          "alt": "Brice Sensabaugh"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "28",
+         "6",
+         "2-4",
+         "0-0",
+         "2-2",
+         "10",
+         "3",
+         "1",
+         "1",
+         "1",
+         "3",
+         "7",
+         "2",
+         "-5"
+        ],
+        "athlete": {
+         "id": "4397077",
+         "displayName": "Jaxson Hayes",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397077.png",
+          "alt": "Jaxson Hayes"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "16",
+         "3",
+         "1-3",
+         "1-2",
+         "0-0",
+         "2",
+         "1",
+         "2",
+         "0",
+         "0",
+         "0",
+         "2",
+         "2",
+         "-9"
+        ],
+        "athlete": {
+         "id": "4065663",
+         "displayName": "Josh Okogie",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4065663.png",
+          "alt": "Josh Okogie"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "16",
+         "5",
+         "2-7",
+         "1-3",
+         "0-0",
+         "1",
+         "2",
+         "1",
+         "1",
+         "0",
+         "0",
+         "1",
+         "2",
+         "+11"
+        ],
+        "athlete": {
+         "id": "4432174",
+         "displayName": "Cam Thomas",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432174.png",
+          "alt": "Cam Thomas"
+         }
+        }
+       },
+       {
+        "didNotPlay": true,
+        "stats": [],
+        "athlete": {
+         "id": "4277919",
+         "displayName": "Mo Bamba",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4277919.png",
+          "alt": "Mo Bamba"
+         }
+        }
+       },
+       {
+        "didNotPlay": true,
+        "stats": [],
+        "athlete": {
+         "id": "4683766",
+         "displayName": "Isaiah Collier",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683766.png",
+          "alt": "Isaiah Collier"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "team": {
+     "id": "9",
+     "abbreviation": "GS",
+     "displayName": "Golden State Warriors"
+    },
+    "statistics": [
+     {
+      "keys": [
+       "minutes",
+       "points",
+       "fieldGoalsMade-fieldGoalsAttempted",
+       "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
+       "freeThrowsMade-freeThrowsAttempted",
+       "rebounds",
+       "assists",
+       "turnovers",
+       "steals",
+       "blocks",
+       "offensiveRebounds",
+       "defensiveRebounds",
+       "fouls",
+       "plusMinus"
+      ],
+      "labels": [
+       "MIN",
+       "PTS",
+       "FG",
+       "3PT",
+       "FT",
+       "REB",
+       "AST",
+       "TO",
+       "STL",
+       "BLK",
+       "OREB",
+       "DREB",
+       "PF",
+       "+/-"
+      ],
+      "athletes": [
+       {
+        "didNotPlay": false,
+        "stats": [
+         "24",
+         "7",
+         "1-4",
+         "1-4",
+         "4-4",
+         "0",
+         "1",
+         "1",
+         "4",
+         "1",
+         "0",
+         "0",
+         "0",
+         "-12"
+        ],
+        "athlete": {
+         "id": "6589",
+         "displayName": "Draymond Green",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/6589.png",
+          "alt": "Draymond Green"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "34",
+         "22",
+         "7-15",
+         "4-9",
+         "4-7",
+         "8",
+         "3",
+         "6",
+         "2",
+         "0",
+         "5",
+         "3",
+         "2",
+         "+1"
+        ],
+        "athlete": {
+         "id": "5175737",
+         "displayName": "Yaxel Lendeborg",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/5175737.png",
+          "alt": "Yaxel Lendeborg"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "22",
+         "7",
+         "3-5",
+         "0-0",
+         "1-2",
+         "6",
+         "3",
+         "1",
+         "1",
+         "0",
+         "0",
+         "6",
+         "4",
+         "-9"
+        ],
+        "athlete": {
+         "id": "4397886",
+         "displayName": "Charles Bassey",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397886.png",
+          "alt": "Charles Bassey"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "24",
+         "13",
+         "4-9",
+         "1-5",
+         "4-5",
+         "1",
+         "3",
+         "2",
+         "2",
+         "1",
+         "1",
+         "0",
+         "5",
+         "+2"
+        ],
+        "athlete": {
+         "id": "4066436",
+         "displayName": "De'Anthony Melton",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066436.png",
+          "alt": "De'Anthony Melton"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "36",
+         "21",
+         "7-14",
+         "3-8",
+         "4-5",
+         "3",
+         "5",
+         "2",
+         "2",
+         "0",
+         "0",
+         "3",
+         "2",
+         "-10"
+        ],
+        "athlete": {
+         "id": "4709138",
+         "displayName": "Brandin Podziemski",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png",
+          "alt": "Brandin Podziemski"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "14",
+         "5",
+         "2-7",
+         "1-6",
+         "0-0",
+         "0",
+         "0",
+         "0",
+         "1",
+         "0",
+         "0",
+         "0",
+         "1",
+         "+3"
+        ],
+        "athlete": {
+         "id": "2990969",
+         "displayName": "Georges Niang",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/2990969.png",
+          "alt": "Georges Niang"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "25",
+         "9",
+         "3-6",
+         "1-3",
+         "2-2",
+         "5",
+         "3",
+         "1",
+         "3",
+         "1",
+         "0",
+         "5",
+         "2",
+         "-10"
+        ],
+        "athlete": {
+         "id": "4997536",
+         "displayName": "Gui Santos",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4997536.png",
+          "alt": "Gui Santos"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "16",
+         "5",
+         "2-7",
+         "1-6",
+         "0-0",
+         "5",
+         "3",
+         "0",
+         "0",
+         "1",
+         "0",
+         "5",
+         "1",
+         "+2"
+        ],
+        "athlete": {
+         "id": "3213",
+         "displayName": "Al Horford",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/3213.png",
+          "alt": "Al Horford"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "14",
+         "6",
+         "3-7",
+         "0-3",
+         "0-0",
+         "2",
+         "0",
+         "2",
+         "0",
+         "1",
+         "1",
+         "1",
+         "1",
+         "-6"
+        ],
+        "athlete": {
+         "id": "3134903",
+         "displayName": "Gary Payton II",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/3134903.png",
+          "alt": "Gary Payton II"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "18",
+         "15",
+         "5-12",
+         "1-6",
+         "4-6",
+         "4",
+         "2",
+         "2",
+         "0",
+         "0",
+         "1",
+         "3",
+         "3",
+         "+4"
+        ],
+        "athlete": {
+         "id": "4397040",
+         "displayName": "Brandon Williams",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397040.png",
+          "alt": "Brandon Williams"
+         }
+        }
+       },
+       {
+        "didNotPlay": false,
+        "stats": [
+         "12",
+         "0",
+         "0-2",
+         "0-1",
+         "0-0",
+         "4",
+         "2",
+         "0",
+         "1",
+         "0",
+         "3",
+         "1",
+         "1",
+         "+15"
+        ],
+        "athlete": {
+         "id": "4897262",
+         "displayName": "Will Richard",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4897262.png",
+          "alt": "Will Richard"
+         }
+        }
+       },
+       {
+        "didNotPlay": true,
+        "stats": [],
+        "athlete": {
+         "id": "4897449",
+         "displayName": "Malevy Leons",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4897449.png",
+          "alt": "Malevy Leons"
+         }
+        }
+       },
+       {
+        "didNotPlay": true,
+        "stats": [],
+        "athlete": {
+         "id": "4433149",
+         "displayName": "LJ Cryer",
+         "headshot": {
+          "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433149.png",
+          "alt": "LJ Cryer"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

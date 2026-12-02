@@ -1,0 +1,292 @@
+{
+ "team": {
+  "id": "14",
+  "abbreviation": "MIA",
+  "displayName": "Miami Heat",
+  "name": "Heat",
+  "color": "98002e",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
+ },
+ "athletes": [
+  {
+   "id": "4066261",
+   "displayName": "Bam Adebayo",
+   "fullName": "Bam Adebayo",
+   "jersey": "13",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066261.png"
+   },
+   "birthPlace": {
+    "city": "Newark",
+    "state": "NJ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3032977",
+   "displayName": "Giannis Antetokounmpo",
+   "fullName": "Giannis Antetokounmpo",
+   "jersey": "7",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3032977.png"
+   },
+   "birthPlace": {
+    "city": "Athens",
+    "country": "Greece"
+   }
+  },
+  {
+   "id": "5107157",
+   "displayName": "Ryan Conwell",
+   "fullName": "Ryan Conwell",
+   "jersey": "4",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5107157.png"
+   },
+   "birthPlace": {
+    "city": "Indianapolis",
+    "state": "IN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4837356",
+   "displayName": "Tre Donaldson",
+   "fullName": "Tre Donaldson",
+   "jersey": "24",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4837356.png"
+   },
+   "birthPlace": {
+    "city": "Tallahassee",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3899664",
+   "displayName": "Simone Fontecchio",
+   "fullName": "Simone Fontecchio",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3899664.png"
+   },
+   "birthPlace": {
+    "city": "L'aquila",
+    "country": "Italy"
+   }
+  },
+  {
+   "id": "4431772",
+   "displayName": "Myron Gardner",
+   "fullName": "Myron Gardner",
+   "jersey": "15",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431772.png"
+   },
+   "birthPlace": {
+    "city": "Detroit",
+    "state": "MI",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4700818",
+   "displayName": "Vladislav Goldin",
+   "fullName": "Vladislav Goldin",
+   "jersey": "50",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4700818.png"
+   },
+   "birthPlace": {
+    "city": "Nalchick",
+    "country": "Russia"
+   }
+  },
+  {
+   "id": "2528210",
+   "displayName": "Tim Hardaway Jr.",
+   "fullName": "Tim Hardaway Jr.",
+   "jersey": "10",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2528210.png"
+   },
+   "birthPlace": {
+    "city": "Alameda",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4431786",
+   "displayName": "Keshad Johnson",
+   "fullName": "Keshad Johnson",
+   "jersey": "16",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431786.png"
+   },
+   "birthPlace": {
+    "city": "Oakland",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4997528",
+   "displayName": "Nikola Jovic",
+   "fullName": "Nikola Jovic",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4997528.png"
+   },
+   "birthPlace": {}
+  },
+  {
+   "id": "4601025",
+   "displayName": "Pelle Larsson",
+   "fullName": "Pelle Larsson",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4601025.png"
+   },
+   "birthPlace": {
+    "city": "Nacka",
+    "country": "Sweden"
+   }
+  },
+  {
+   "id": "4278053",
+   "displayName": "Davion Mitchell",
+   "fullName": "Davion Mitchell",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278053.png"
+   },
+   "birthPlace": {
+    "city": "Hinesville",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3064482",
+   "displayName": "Bobby Portis",
+   "fullName": "Bobby Portis",
+   "jersey": "95",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3064482.png"
+   },
+   "birthPlace": {
+    "city": "Little Rock",
+    "state": "AR",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4278076",
+   "displayName": "Nick Richards",
+   "fullName": "Nick Richards",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278076.png"
+   },
+   "birthPlace": {
+    "city": "Kingston",
+    "country": "Jamaica"
+   }
+  },
+  {
+   "id": "4066993",
+   "displayName": "Dru Smith",
+   "fullName": "Dru Smith",
+   "jersey": "12",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066993.png"
+   },
+   "birthPlace": {
+    "city": "Evansville",
+    "state": "IN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "6475",
+   "displayName": "Klay Thompson",
+   "fullName": "Klay Thompson",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/6475.png"
+   },
+   "birthPlace": {
+    "city": "Los Angeles",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3059319",
+   "displayName": "Andrew Wiggins",
+   "fullName": "Andrew Wiggins",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3059319.png"
+   },
+   "birthPlace": {
+    "city": "Thornhill",
+    "state": "ON",
+    "country": "Canada"
+   }
+  }
+ ]
+}

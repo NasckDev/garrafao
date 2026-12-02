@@ -1,0 +1,15 @@
+/src
+/server
+/tests
+/e2e
+/dist
+/public
+/scripts
+/test-results
+/playwright-report
+/coverage
+/docs
+web/.next
+web/node_modules
+api/.venv
+**/__pycache__

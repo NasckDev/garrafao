@@ -1,0 +1,311 @@
+{
+ "team": {
+  "id": "25",
+  "abbreviation": "OKC",
+  "displayName": "Oklahoma City Thunder",
+  "name": "Thunder",
+  "color": "007ac1",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
+ },
+ "athletes": [
+  {
+   "id": "4684208",
+   "displayName": "Brooks Barnhizer",
+   "fullName": "Brooks Barnhizer",
+   "jersey": "23",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4684208.png"
+   },
+   "birthPlace": {
+    "city": "Lafayette",
+    "state": "IN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "2991350",
+   "displayName": "Alex Caruso",
+   "fullName": "Alex Caruso",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2991350.png"
+   },
+   "birthPlace": {
+    "city": "College Station",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4702384",
+   "displayName": "Nique Clifford",
+   "fullName": "Nique Clifford",
+   "jersey": "18",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4702384.png"
+   },
+   "birthPlace": {
+    "city": "Colorado Springs",
+    "state": "CO",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5105800",
+   "displayName": "Josh Dix",
+   "fullName": "Josh Dix",
+   "jersey": "21",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105800.png"
+   },
+   "birthPlace": {
+    "city": "Council Bluffs",
+    "state": "IA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4278073",
+   "displayName": "Shai Gilgeous-Alexander",
+   "fullName": "Shai Gilgeous-Alexander",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png"
+   },
+   "birthPlace": {
+    "city": "Toronto",
+    "state": "ON",
+    "country": "Canada"
+   }
+  },
+  {
+   "id": "4222252",
+   "displayName": "Isaiah Hartenstein",
+   "fullName": "Isaiah Hartenstein",
+   "jersey": "55",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4222252.png"
+   },
+   "birthPlace": {
+    "city": "Eugene",
+    "state": "OR",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433255",
+   "displayName": "Chet Holmgren",
+   "fullName": "Chet Holmgren",
+   "jersey": "7",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433255.png"
+   },
+   "birthPlace": {
+    "city": "Minneapolis",
+    "state": "MN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5174983",
+   "displayName": "Aday Mara",
+   "fullName": "Aday Mara",
+   "jersey": "15",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5174983.png"
+   },
+   "birthPlace": {
+    "city": "Zaragoza",
+    "country": "Spain"
+   }
+  },
+  {
+   "id": "4683778",
+   "displayName": "Jared McCain",
+   "fullName": "Jared McCain",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683778.png"
+   },
+   "birthPlace": {
+    "city": "Sacramento",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4900671",
+   "displayName": "Ajay Mitchell",
+   "fullName": "Ajay Mitchell",
+   "jersey": "25",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4900671.png"
+   },
+   "birthPlace": {
+    "city": "Liege",
+    "country": "Belgium"
+   }
+  },
+  {
+   "id": "4432185",
+   "displayName": "Micah Peavy",
+   "fullName": "Micah Peavy",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432185.png"
+   },
+   "birthPlace": {
+    "city": "Cibolo",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5061603",
+   "displayName": "Thomas Sorber",
+   "fullName": "Thomas Sorber",
+   "jersey": "12",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5061603.png"
+   },
+   "birthPlace": {
+    "city": "Trenton",
+    "state": "NJ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5241364",
+   "displayName": "Bennett Stirtz",
+   "fullName": "Bennett Stirtz",
+   "jersey": "14",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5241364.png"
+   },
+   "birthPlace": {
+    "city": "Liberty",
+    "state": "MO",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5159925",
+   "displayName": "Nikola Topic",
+   "fullName": "Nikola Topic",
+   "jersey": "44",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5159925.png"
+   },
+   "birthPlace": {}
+  },
+  {
+   "id": "4683692",
+   "displayName": "Cason Wallace",
+   "fullName": "Cason Wallace",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683692.png"
+   },
+   "birthPlace": {
+    "city": "Dallas",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4593803",
+   "displayName": "Jalen Williams",
+   "fullName": "Jalen Williams",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4593803.png"
+   },
+   "birthPlace": {
+    "city": "Gilbert",
+    "state": "AZ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432823",
+   "displayName": "Jaylin Williams",
+   "fullName": "Jaylin Williams",
+   "jersey": "6",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432823.png"
+   },
+   "birthPlace": {
+    "city": "Fort Smith",
+    "state": "AR",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3133626",
+   "displayName": "Kenrich Williams",
+   "fullName": "Kenrich Williams",
+   "jersey": "34",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3133626.png"
+   },
+   "birthPlace": {
+    "city": "Waco",
+    "state": "TX",
+    "country": "USA"
+   }
+  }
+ ]
+}

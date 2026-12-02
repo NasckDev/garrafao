@@ -8,3 +8,12 @@ blob-report
 .env
 .env.*
 .scratch
+__pycache__/
+.venv/
+.next/
+.vercel
+.ruff_cache/
+.pytest_cache/
+
+.vercel
+.env*

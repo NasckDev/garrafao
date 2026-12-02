@@ -1,0 +1,317 @@
+{
+ "team": {
+  "id": "8",
+  "abbreviation": "DET",
+  "displayName": "Detroit Pistons",
+  "name": "Pistons",
+  "color": "1d428a",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png"
+ },
+ "athletes": [
+  {
+   "id": "3908845",
+   "displayName": "John Collins",
+   "fullName": "John Collins",
+   "jersey": "20",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3908845.png"
+   },
+   "birthPlace": {
+    "city": "West Palm Beach",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432166",
+   "displayName": "Cade Cunningham",
+   "fullName": "Cade Cunningham",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432166.png"
+   },
+   "birthPlace": {
+    "city": "Arlington",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433621",
+   "displayName": "Jalen Duren",
+   "fullName": "Jalen Duren",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433621.png"
+   },
+   "birthPlace": {
+    "city": "Sharon Hill",
+    "state": "PA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "2596112",
+   "displayName": "Javonte Green",
+   "fullName": "Javonte Green",
+   "jersey": "31",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2596112.png"
+   },
+   "birthPlace": {
+    "city": "Petersburg",
+    "state": "VA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4397449",
+   "displayName": "Elijah Harkless",
+   "fullName": "Elijah Harkless",
+   "jersey": "94",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397449.png"
+   },
+   "birthPlace": {
+    "city": "San Bernardino",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4683771",
+   "displayName": "Ronald Holland II",
+   "fullName": "Ronald Holland II",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683771.png"
+   },
+   "birthPlace": {
+    "city": "Duncanville",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4066372",
+   "displayName": "Kevin Huerter",
+   "fullName": "Kevin Huerter",
+   "jersey": "27",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066372.png"
+   },
+   "birthPlace": {
+    "city": "Albany",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5107199",
+   "displayName": "Daniss Jenkins",
+   "fullName": "Daniss Jenkins",
+   "jersey": "24",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5107199.png"
+   },
+   "birthPlace": {
+    "city": "Dallas",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4395702",
+   "displayName": "Isaiah Joe",
+   "fullName": "Isaiah Joe",
+   "jersey": "17",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4395702.png"
+   },
+   "birthPlace": {
+    "city": "Fort Smith",
+    "state": "AR",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5107818",
+   "displayName": "Isaac Jones",
+   "fullName": "Isaac Jones",
+   "jersey": "13",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5107818.png"
+   },
+   "birthPlace": {
+    "city": "Spanaway",
+    "state": "WA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4700852",
+   "displayName": "Chaz Lanier",
+   "fullName": "Chaz Lanier",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4700852.png"
+   },
+   "birthPlace": {
+    "city": "Nashville",
+    "state": "TN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5258459",
+   "displayName": "Ebuka Okorie",
+   "fullName": "Ebuka Okorie",
+   "jersey": "23",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5258459.png"
+   },
+   "birthPlace": {
+    "city": "Nashua",
+    "state": "NH",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5037878",
+   "displayName": "Ugonna Onyenso",
+   "fullName": "Ugonna Onyenso",
+   "jersey": "34",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5037878.png"
+   },
+   "birthPlace": {
+    "city": "Owerri",
+    "country": "Nigeria"
+   }
+  },
+  {
+   "id": "2990962",
+   "displayName": "Taurean Prince",
+   "fullName": "Taurean Prince",
+   "jersey": "12",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2990962.png"
+   },
+   "birthPlace": {
+    "city": "San Marcos",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4278562",
+   "displayName": "Paul Reed",
+   "fullName": "Paul Reed",
+   "jersey": "7",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278562.png"
+   },
+   "birthPlace": {
+    "city": "Orlando",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3157465",
+   "displayName": "Duncan Robinson",
+   "fullName": "Duncan Robinson",
+   "jersey": "55",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3157465.png"
+   },
+   "birthPlace": {
+    "city": "York",
+    "state": "ME",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4397882",
+   "displayName": "Tolu Smith",
+   "fullName": "Tolu Smith",
+   "jersey": "35",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397882.png"
+   },
+   "birthPlace": {
+    "city": "Bay Saint Louis",
+    "state": "MS",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4684742",
+   "displayName": "Ausar Thompson",
+   "fullName": "Ausar Thompson",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4684742.png"
+   },
+   "birthPlace": {
+    "city": "Oakland",
+    "state": "CA",
+    "country": "USA"
+   }
+  }
+ ]
+}

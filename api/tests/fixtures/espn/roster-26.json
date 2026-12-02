@@ -1,0 +1,314 @@
+{
+ "team": {
+  "id": "26",
+  "abbreviation": "UTAH",
+  "displayName": "Utah Jazz",
+  "name": "Jazz",
+  "color": "4e008e",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png"
+ },
+ "athletes": [
+  {
+   "id": "4684682",
+   "displayName": "Jonas Aidoo",
+   "fullName": "Jonas Aidoo",
+   "jersey": "13",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4684682.png"
+   },
+   "birthPlace": {
+    "city": "Durham",
+    "state": "NC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4873138",
+   "displayName": "Ace Bailey",
+   "fullName": "Ace Bailey",
+   "jersey": "19",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4873138.png"
+   },
+   "birthPlace": {
+    "city": "Chattanooga",
+    "state": "TN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4277919",
+   "displayName": "Mo Bamba",
+   "fullName": "Mo Bamba",
+   "jersey": "44",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4277919.png"
+   },
+   "birthPlace": {
+    "city": "Harlem",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4683736",
+   "displayName": "Kobe Bufkin",
+   "fullName": "Kobe Bufkin",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683736.png"
+   },
+   "birthPlace": {
+    "city": "Grand Rapids",
+    "state": "MI",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4683766",
+   "displayName": "Isaiah Collier",
+   "fullName": "Isaiah Collier",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683766.png"
+   },
+   "birthPlace": {
+    "city": "Atlanta",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4684793",
+   "displayName": "Kyle Filipowski",
+   "fullName": "Kyle Filipowski",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4684793.png"
+   },
+   "birthPlace": {
+    "city": "Westtown",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433627",
+   "displayName": "Keyonte George",
+   "fullName": "Keyonte George",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433627.png"
+   },
+   "birthPlace": {
+    "city": "Lewisville",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432811",
+   "displayName": "Josh Green",
+   "fullName": "Josh Green",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432811.png"
+   },
+   "birthPlace": {
+    "city": "Sydney",
+    "state": "NSW",
+    "country": "Australia"
+   }
+  },
+  {
+   "id": "4397077",
+   "displayName": "Jaxson Hayes",
+   "fullName": "Jaxson Hayes",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397077.png"
+   },
+   "birthPlace": {
+    "city": "Norman",
+    "state": "OK",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433618",
+   "displayName": "Harrison Ingram",
+   "fullName": "Harrison Ingram",
+   "jersey": "00",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433618.png"
+   },
+   "birthPlace": {
+    "city": "Dallas",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4277961",
+   "displayName": "Jaren Jackson Jr.",
+   "fullName": "Jaren Jackson Jr.",
+   "jersey": "20",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4277961.png"
+   },
+   "birthPlace": {
+    "city": "Plainfield",
+    "state": "NJ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4066336",
+   "displayName": "Lauri Markkanen",
+   "fullName": "Lauri Markkanen",
+   "jersey": "23",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066336.png"
+   },
+   "birthPlace": {
+    "city": "Jyvaskyla",
+    "country": "Finland"
+   }
+  },
+  {
+   "id": "3133602",
+   "displayName": "Svi Mykhailiuk",
+   "fullName": "Svi Mykhailiuk",
+   "jersey": "10",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3133602.png"
+   },
+   "birthPlace": {
+    "city": "Cherkasy",
+    "country": "Ukraine"
+   }
+  },
+  {
+   "id": "3102530",
+   "displayName": "Jusuf Nurkic",
+   "fullName": "Jusuf Nurkic",
+   "jersey": "30",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3102530.png"
+   },
+   "birthPlace": {
+    "city": "Tuzla",
+    "country": "Bosnia & Herzegovina"
+   }
+  },
+  {
+   "id": "4065663",
+   "displayName": "Josh Okogie",
+   "fullName": "Josh Okogie",
+   "jersey": "21",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4065663.png"
+   },
+   "birthPlace": {
+    "city": "Lagos",
+    "country": "Nigeria"
+   }
+  },
+  {
+   "id": "5041955",
+   "displayName": "Darryn Peterson",
+   "fullName": "Darryn Peterson",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5041955.png"
+   },
+   "birthPlace": {
+    "city": "Canton",
+    "state": "OH",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5105839",
+   "displayName": "Brice Sensabaugh",
+   "fullName": "Brice Sensabaugh",
+   "jersey": "28",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105839.png"
+   },
+   "birthPlace": {
+    "city": "Orlando",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432174",
+   "displayName": "Cam Thomas",
+   "fullName": "Cam Thomas",
+   "jersey": "24",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432174.png"
+   },
+   "birthPlace": {
+    "city": "Chesapeake",
+    "state": "VA",
+    "country": "USA"
+   }
+  }
+ ]
+}

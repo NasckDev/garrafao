@@ -1,0 +1,312 @@
+{
+ "team": {
+  "id": "6",
+  "abbreviation": "DAL",
+  "displayName": "Dallas Mavericks",
+  "name": "Mavericks",
+  "color": "0064b1",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png"
+ },
+ "athletes": [
+  {
+   "id": "4593125",
+   "displayName": "Santi Aldama",
+   "fullName": "Santi Aldama",
+   "jersey": "34",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4593125.png"
+   },
+   "birthPlace": {
+    "city": "Las Palmas De Gas",
+    "country": "Spain"
+   }
+  },
+  {
+   "id": "5148538",
+   "displayName": "Tarik Biberovic",
+   "fullName": "Tarik Biberovic",
+   "jersey": "13",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5148538.png"
+   },
+   "birthPlace": {
+    "city": "Zenica",
+    "country": "Bosnia & Herzegovina"
+   }
+  },
+  {
+   "id": "4432582",
+   "displayName": "Max Christie",
+   "fullName": "Max Christie",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432582.png"
+   },
+   "birthPlace": {
+    "city": "Arlington Heights",
+    "state": "IL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4701208",
+   "displayName": "Moussa Cisse",
+   "fullName": "Moussa Cisse",
+   "jersey": "30",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4701208.png"
+   },
+   "birthPlace": {
+    "city": "Conakry",
+    "country": "Guinea"
+   }
+  },
+  {
+   "id": "4896372",
+   "displayName": "Walter Clayton Jr.",
+   "fullName": "Walter Clayton Jr.",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4896372.png"
+   },
+   "birthPlace": {
+    "city": "Lake Wales",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5279129",
+   "displayName": "Sergio de Larrea",
+   "fullName": "Sergio de Larrea",
+   "jersey": "55",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5279129.png"
+   },
+   "birthPlace": {
+    "city": "Valladolid",
+    "country": "Spain"
+   }
+  },
+  {
+   "id": "5041939",
+   "displayName": "Cooper Flagg",
+   "fullName": "Cooper Flagg",
+   "jersey": "32",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png"
+   },
+   "birthPlace": {
+    "city": "Newport",
+    "state": "ME",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4278049",
+   "displayName": "Daniel Gafford",
+   "fullName": "Daniel Gafford",
+   "jersey": "21",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278049.png"
+   },
+   "birthPlace": {
+    "city": "El Dorado",
+    "state": "AR",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5105806",
+   "displayName": "Jett Howard",
+   "fullName": "Jett Howard",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105806.png"
+   },
+   "birthPlace": {
+    "city": "Miami",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "6442",
+   "displayName": "Kyrie Irving",
+   "fullName": "Kyrie Irving",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/6442.png"
+   },
+   "birthPlace": {
+    "city": "Melbourne",
+    "state": "VIC",
+    "country": "Australia"
+   }
+  },
+  {
+   "id": "4873153",
+   "displayName": "Morez Johnson Jr.",
+   "fullName": "Morez Johnson Jr.",
+   "jersey": "14",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4873153.png"
+   },
+   "birthPlace": {
+    "city": "Riverdale",
+    "state": "IL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5106040",
+   "displayName": "Tobi Lawal",
+   "fullName": "Tobi Lawal",
+   "jersey": "33",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5106040.png"
+   },
+   "birthPlace": {
+    "city": "London",
+    "country": "England"
+   }
+  },
+  {
+   "id": "4683688",
+   "displayName": "Dereck Lively II",
+   "fullName": "Dereck Lively II",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683688.png"
+   },
+   "birthPlace": {
+    "city": "Philadelphia",
+    "state": "PA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4278594",
+   "displayName": "Naji Marshall",
+   "fullName": "Naji Marshall",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278594.png"
+   },
+   "birthPlace": {
+    "city": "Atlantic City",
+    "state": "NJ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3138160",
+   "displayName": "Caleb Martin",
+   "fullName": "Caleb Martin",
+   "jersey": "16",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3138160.png"
+   },
+   "birthPlace": {
+    "city": "Mocksville",
+    "state": "NC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5211175",
+   "displayName": "Zaccharie Risacher",
+   "fullName": "Zaccharie Risacher",
+   "jersey": "10",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5211175.png"
+   },
+   "birthPlace": {
+    "city": "Malaga",
+    "country": "Spain"
+   }
+  },
+  {
+   "id": "4432107",
+   "displayName": "Marcus Sasser",
+   "fullName": "Marcus Sasser",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432107.png"
+   },
+   "birthPlace": {
+    "city": "Dallas",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4278078",
+   "displayName": "P.J. Washington",
+   "fullName": "P.J. Washington",
+   "jersey": "25",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278078.png"
+   },
+   "birthPlace": {
+    "city": "Louisville",
+    "state": "KY",
+    "country": "USA"
+   }
+  }
+ ]
+}

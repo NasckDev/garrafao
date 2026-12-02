@@ -1,0 +1,313 @@
+{
+ "team": {
+  "id": "3",
+  "abbreviation": "NO",
+  "displayName": "New Orleans Pelicans",
+  "name": "Pelicans",
+  "color": "0a2240",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png"
+ },
+ "athletes": [
+  {
+   "id": "4397136",
+   "displayName": "Saddiq Bey",
+   "fullName": "Saddiq Bey",
+   "jersey": "41",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397136.png"
+   },
+   "birthPlace": {
+    "city": "Largo",
+    "state": "MD",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4712862",
+   "displayName": "Malik Dia",
+   "fullName": "Malik Dia",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4712862.png"
+   },
+   "birthPlace": {
+    "city": "Murfreesboro",
+    "state": "TN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5144091",
+   "displayName": "Jeremiah Fears",
+   "fullName": "Jeremiah Fears",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5144091.png"
+   },
+   "birthPlace": {
+    "city": "Joliet",
+    "state": "IL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5170947",
+   "displayName": "AJ Johnson",
+   "fullName": "AJ Johnson",
+   "jersey": "14",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5170947.png"
+   },
+   "birthPlace": {
+    "city": "Fresno",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4277813",
+   "displayName": "Herbert Jones",
+   "fullName": "Herbert Jones",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4277813.png"
+   },
+   "birthPlace": {
+    "city": "Greensboro",
+    "state": "AL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3442",
+   "displayName": "DeAndre Jordan",
+   "fullName": "DeAndre Jordan",
+   "jersey": "6",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3442.png"
+   },
+   "birthPlace": {
+    "city": "Houston",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4683634",
+   "displayName": "Bennedict Mathurin",
+   "fullName": "Bennedict Mathurin",
+   "jersey": "24",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683634.png"
+   },
+   "birthPlace": {
+    "city": "Montreal",
+    "state": "PQ",
+    "country": "Canada"
+   }
+  },
+  {
+   "id": "4997538",
+   "displayName": "Karlo Matkovic",
+   "fullName": "Karlo Matkovic",
+   "jersey": "17",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4997538.png"
+   },
+   "birthPlace": {}
+  },
+  {
+   "id": "4576086",
+   "displayName": "Bryce McGowens",
+   "fullName": "Bryce McGowens",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4576086.png"
+   },
+   "birthPlace": {
+    "city": "Pendleton",
+    "state": "SC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5061589",
+   "displayName": "Yves Missi",
+   "fullName": "Yves Missi",
+   "jersey": "21",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5061589.png"
+   },
+   "birthPlace": {
+    "city": "Yaounde",
+    "country": "Cameroon"
+   }
+  },
+  {
+   "id": "4397688",
+   "displayName": "Trey Murphy III",
+   "fullName": "Trey Murphy III",
+   "jersey": "25",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397688.png"
+   },
+   "birthPlace": {
+    "city": "Durham",
+    "state": "NC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3907497",
+   "displayName": "Dejounte Murray",
+   "fullName": "Dejounte Murray",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3907497.png"
+   },
+   "birthPlace": {
+    "city": "Seattle",
+    "state": "WA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4703115",
+   "displayName": "Jaron Pierre Jr.",
+   "fullName": "Jaron Pierre Jr.",
+   "jersey": "10",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4703115.png"
+   },
+   "birthPlace": {
+    "city": "New Orleans",
+    "state": "LA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4277956",
+   "displayName": "Jordan Poole",
+   "fullName": "Jordan Poole",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4277956.png"
+   },
+   "birthPlace": {
+    "city": "Milwaukee",
+    "state": "WI",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4869780",
+   "displayName": "Derik Queen",
+   "fullName": "Derik Queen",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4869780.png"
+   },
+   "birthPlace": {
+    "city": "Baltimore",
+    "state": "MD",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4683742",
+   "displayName": "Julian Reese",
+   "fullName": "Julian Reese",
+   "jersey": "13",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683742.png"
+   },
+   "birthPlace": {
+    "city": "Baltimore",
+    "state": "MD",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4431675",
+   "displayName": "Trendon Watford",
+   "fullName": "Trendon Watford",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431675.png"
+   },
+   "birthPlace": {
+    "city": "Birmingham",
+    "state": "AL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4395628",
+   "displayName": "Zion Williamson",
+   "fullName": "Zion Williamson",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4395628.png"
+   },
+   "birthPlace": {
+    "city": "Salisbury",
+    "state": "NC",
+    "country": "USA"
+   }
+  }
+ ]
+}

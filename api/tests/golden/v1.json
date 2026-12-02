@@ -1,0 +1,7454 @@
+{
+ "/api/v1/scoreboard?date=20261124": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400",
+  "body": {
+   "date": "20261124",
+   "games": [
+    {
+     "id": "401909314",
+     "date": "2026-11-25T00:00Z",
+     "timeValid": true,
+     "state": "post",
+     "status": "final",
+     "period": 4,
+     "clock": null,
+     "detail": "Final",
+     "kind": "cup",
+     "note": "NBA Cup - Group Play",
+     "venue": "Kia Center",
+     "home": {
+      "team": {
+       "id": "19",
+       "abbr": "ORL",
+       "name": "Orlando Magic",
+       "shortName": "Magic",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+       "color": "0150b5",
+       "altColor": "9ca0a3",
+       "tbd": false
+      },
+      "homeAway": "home",
+      "score": 86,
+      "linescores": [
+       22,
+       14,
+       25,
+       25
+      ],
+      "winner": false,
+      "record": "7-10"
+     },
+     "away": {
+      "team": {
+       "id": "8",
+       "abbr": "DET",
+       "name": "Detroit Pistons",
+       "shortName": "Pistons",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+       "color": "1d428a",
+       "altColor": "c8102e",
+       "tbd": false
+      },
+      "homeAway": "away",
+      "score": 104,
+      "linescores": [
+       16,
+       32,
+       25,
+       31
+      ],
+      "winner": true,
+      "record": "11-6"
+     }
+    },
+    {
+     "id": "401909315",
+     "date": "2026-11-25T01:00Z",
+     "timeValid": true,
+     "state": "post",
+     "status": "final",
+     "period": 4,
+     "clock": null,
+     "detail": "Final",
+     "kind": "cup",
+     "note": "NBA Cup - Group Play",
+     "venue": "Capital One Arena",
+     "home": {
+      "team": {
+       "id": "27",
+       "abbr": "WSH",
+       "name": "Washington Wizards",
+       "shortName": "Wizards",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+       "color": "e31837",
+       "altColor": "002b5c",
+       "tbd": false
+      },
+      "homeAway": "home",
+      "score": 116,
+      "linescores": [
+       28,
+       21,
+       40,
+       27
+      ],
+      "winner": false,
+      "record": "7-12"
+     },
+     "away": {
+      "team": {
+       "id": "2",
+       "abbr": "BOS",
+       "name": "Boston Celtics",
+       "shortName": "Celtics",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+       "color": "008348",
+       "altColor": "ffffff",
+       "tbd": false
+      },
+      "homeAway": "away",
+      "score": 131,
+      "linescores": [
+       34,
+       46,
+       24,
+       27
+      ],
+      "winner": true,
+      "record": "12-6"
+     }
+    },
+    {
+     "id": "401909316",
+     "date": "2026-11-25T03:00Z",
+     "timeValid": true,
+     "state": "post",
+     "status": "final",
+     "period": 4,
+     "clock": null,
+     "detail": "Final",
+     "kind": "cup",
+     "note": "NBA Cup - Group Play",
+     "venue": "Ball Arena",
+     "home": {
+      "team": {
+       "id": "7",
+       "abbr": "DEN",
+       "name": "Denver Nuggets",
+       "shortName": "Nuggets",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+       "color": "0e2240",
+       "altColor": "fec524",
+       "tbd": false
+      },
+      "homeAway": "home",
+      "score": 101,
+      "linescores": [
+       17,
+       22,
+       38,
+       24
+      ],
+      "winner": false,
+      "record": "10-6"
+     },
+     "away": {
+      "team": {
+       "id": "6",
+       "abbr": "DAL",
+       "name": "Dallas Mavericks",
+       "shortName": "Mavericks",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+       "color": "0064b1",
+       "altColor": "bbc4ca",
+       "tbd": false
+      },
+      "homeAway": "away",
+      "score": 120,
+      "linescores": [
+       24,
+       34,
+       26,
+       36
+      ],
+      "winner": true,
+      "record": "11-7"
+     }
+    }
+   ],
+   "hasLive": false
+  }
+ },
+ "/api/v1/scoreboard?date=20261125": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=60, stale-while-revalidate=120",
+  "body": {
+   "date": "20261125",
+   "games": [
+    {
+     "id": "401909317",
+     "date": "2026-11-25T22:00Z",
+     "timeValid": true,
+     "state": "pre",
+     "status": "scheduled",
+     "period": 0,
+     "clock": null,
+     "detail": "11/25 - 5:00 PM EST",
+     "kind": "cup",
+     "note": "NBA Cup - Group Play",
+     "venue": "Xfinity Mobile Arena",
+     "home": {
+      "team": {
+       "id": "20",
+       "abbr": "PHI",
+       "name": "Philadelphia 76ers",
+       "shortName": "76ers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+       "color": "1d428a",
+       "altColor": "e01234",
+       "tbd": false
+      },
+      "homeAway": "home",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "14-4"
+     },
+     "away": {
+      "team": {
+       "id": "14",
+       "abbr": "MIA",
+       "name": "Miami Heat",
+       "shortName": "Heat",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+       "color": "98002e",
+       "altColor": "000000",
+       "tbd": false
+      },
+      "homeAway": "away",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "10-6"
+     }
+    },
+    {
+     "id": "401909318",
+     "date": "2026-11-26T00:00Z",
+     "timeValid": true,
+     "state": "pre",
+     "status": "scheduled",
+     "period": 0,
+     "clock": null,
+     "detail": "11/25 - 7:00 PM EST",
+     "kind": "cup",
+     "note": "NBA Cup - Group Play",
+     "venue": "Spectrum Center",
+     "home": {
+      "team": {
+       "id": "30",
+       "abbr": "CHA",
+       "name": "Charlotte Hornets",
+       "shortName": "Hornets",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+       "color": "008ca8",
+       "altColor": "1d1060",
+       "tbd": false
+      },
+      "homeAway": "home",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "4-12"
+     },
+     "away": {
+      "team": {
+       "id": "4",
+       "abbr": "CHI",
+       "name": "Chicago Bulls",
+       "shortName": "Bulls",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+       "color": "ce1141",
+       "altColor": "000000",
+       "tbd": false
+      },
+      "homeAway": "away",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "5-12"
+     }
+    },
+    {
+     "id": "401909319",
+     "date": "2026-11-26T00:30Z",
+     "timeValid": true,
+     "state": "pre",
+     "status": "scheduled",
+     "period": 0,
+     "clock": null,
+     "detail": "11/25 - 7:30 PM EST",
+     "kind": "cup",
+     "note": "NBA Cup - Group Play",
+     "venue": "Madison Square Garden",
+     "home": {
+      "team": {
+       "id": "18",
+       "abbr": "NY",
+       "name": "New York Knicks",
+       "shortName": "Knicks",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+       "color": "1d428a",
+       "altColor": "f58426",
+       "tbd": false
+      },
+      "homeAway": "home",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "11-6"
+     },
+     "away": {
+      "team": {
+       "id": "5",
+       "abbr": "CLE",
+       "name": "Cleveland Cavaliers",
+       "shortName": "Cavaliers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+       "color": "860038",
+       "altColor": "bc945c",
+       "tbd": false
+      },
+      "homeAway": "away",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "9-9"
+     }
+    },
+    {
+     "id": "401909320",
+     "date": "2026-11-26T00:30Z",
+     "timeValid": true,
+     "state": "pre",
+     "status": "scheduled",
+     "period": 0,
+     "clock": null,
+     "detail": "11/25 - 7:30 PM EST",
+     "kind": "cup",
+     "note": "NBA Cup - Group Play",
+     "venue": "Paycom Center",
+     "home": {
+      "team": {
+       "id": "25",
+       "abbr": "OKC",
+       "name": "Oklahoma City Thunder",
+       "shortName": "Thunder",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+       "color": "007ac1",
+       "altColor": "ef3b24",
+       "tbd": false
+      },
+      "homeAway": "home",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "10-8"
+     },
+     "away": {
+      "team": {
+       "id": "16",
+       "abbr": "MIN",
+       "name": "Minnesota Timberwolves",
+       "shortName": "Timberwolves",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+       "color": "266092",
+       "altColor": "79bc43",
+       "tbd": false
+      },
+      "homeAway": "away",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "13-5"
+     }
+    },
+    {
+     "id": "401909321",
+     "date": "2026-11-26T01:00Z",
+     "timeValid": true,
+     "state": "pre",
+     "status": "scheduled",
+     "period": 0,
+     "clock": null,
+     "detail": "11/25 - 8:00 PM EST",
+     "kind": "cup",
+     "note": "NBA Cup - Group Play",
+     "venue": "FedExForum",
+     "home": {
+      "team": {
+       "id": "29",
+       "abbr": "MEM",
+       "name": "Memphis Grizzlies",
+       "shortName": "Grizzlies",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+       "color": "5d76a9",
+       "altColor": "12173f",
+       "tbd": false
+      },
+      "homeAway": "home",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "13-5"
+     },
+     "away": {
+      "team": {
+       "id": "12",
+       "abbr": "LAC",
+       "name": "LA Clippers",
+       "shortName": "Clippers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+       "color": "12173f",
+       "altColor": "c8102e",
+       "tbd": false
+      },
+      "homeAway": "away",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "4-12"
+     }
+    },
+    {
+     "id": "401909322",
+     "date": "2026-11-26T01:00Z",
+     "timeValid": true,
+     "state": "pre",
+     "status": "scheduled",
+     "period": 0,
+     "clock": null,
+     "detail": "11/25 - 8:00 PM EST",
+     "kind": "cup",
+     "note": "NBA Cup - Group Play",
+     "venue": "Fiserv Forum",
+     "home": {
+      "team": {
+       "id": "15",
+       "abbr": "MIL",
+       "name": "Milwaukee Bucks",
+       "shortName": "Bucks",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+       "color": "00471b",
+       "altColor": "eee1c6",
+       "tbd": false
+      },
+      "homeAway": "home",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "2-16"
+     },
+     "away": {
+      "team": {
+       "id": "17",
+       "abbr": "BKN",
+       "name": "Brooklyn Nets",
+       "shortName": "Nets",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+       "color": "000000",
+       "altColor": "ffffff",
+       "tbd": false
+      },
+      "homeAway": "away",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "3-13"
+     }
+    },
+    {
+     "id": "401909323",
+     "date": "2026-11-26T01:30Z",
+     "timeValid": true,
+     "state": "pre",
+     "status": "scheduled",
+     "period": 0,
+     "clock": null,
+     "detail": "11/25 - 8:30 PM EST",
+     "kind": "cup",
+     "note": "NBA Cup - Group Play",
+     "venue": "Toyota Center (Houston)",
+     "home": {
+      "team": {
+       "id": "10",
+       "abbr": "HOU",
+       "name": "Houston Rockets",
+       "shortName": "Rockets",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+       "color": "ce0e2d",
+       "altColor": "000000",
+       "tbd": false
+      },
+      "homeAway": "home",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "13-5"
+     },
+     "away": {
+      "team": {
+       "id": "21",
+       "abbr": "PHX",
+       "name": "Phoenix Suns",
+       "shortName": "Suns",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+       "color": "29127a",
+       "altColor": "e56020",
+       "tbd": false
+      },
+      "homeAway": "away",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "9-7"
+     }
+    },
+    {
+     "id": "401909324",
+     "date": "2026-11-26T03:00Z",
+     "timeValid": true,
+     "state": "pre",
+     "status": "scheduled",
+     "period": 0,
+     "clock": null,
+     "detail": "11/25 - 10:00 PM EST",
+     "kind": "cup",
+     "note": "NBA Cup - Group Play",
+     "venue": "Chase Center",
+     "home": {
+      "team": {
+       "id": "9",
+       "abbr": "GS",
+       "name": "Golden State Warriors",
+       "shortName": "Warriors",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+       "color": "fdb927",
+       "altColor": "1d428a",
+       "tbd": false
+      },
+      "homeAway": "home",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "9-8"
+     },
+     "away": {
+      "team": {
+       "id": "23",
+       "abbr": "SAC",
+       "name": "Sacramento Kings",
+       "shortName": "Kings",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+       "color": "5a2d81",
+       "altColor": "6a7a82",
+       "tbd": false
+      },
+      "homeAway": "away",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "2-15"
+     }
+    },
+    {
+     "id": "401909325",
+     "date": "2026-11-26T03:00Z",
+     "timeValid": true,
+     "state": "pre",
+     "status": "scheduled",
+     "period": 0,
+     "clock": null,
+     "detail": "11/25 - 10:00 PM EST",
+     "kind": "cup",
+     "note": "NBA Cup - Group Play",
+     "venue": "Moda Center",
+     "home": {
+      "team": {
+       "id": "22",
+       "abbr": "POR",
+       "name": "Portland Trail Blazers",
+       "shortName": "Trail Blazers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+       "color": "e03a3e",
+       "altColor": "000000",
+       "tbd": false
+      },
+      "homeAway": "home",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "11-6"
+     },
+     "away": {
+      "team": {
+       "id": "24",
+       "abbr": "SA",
+       "name": "San Antonio Spurs",
+       "shortName": "Spurs",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+       "color": "000000",
+       "altColor": "c4ced4",
+       "tbd": false
+      },
+      "homeAway": "away",
+      "score": 0,
+      "linescores": [],
+      "winner": false,
+      "record": "15-3"
+     }
+    }
+   ],
+   "hasLive": false
+  }
+ },
+ "/api/v1/scoreboard?date=20261126": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+  "body": {
+   "date": "20261126",
+   "games": [],
+   "hasLive": false
+  }
+ },
+ "/api/v1/games/401909314": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400",
+  "body": {
+   "game": {
+    "id": "401909314",
+    "date": "2026-11-25T00:00Z",
+    "timeValid": true,
+    "state": "post",
+    "status": "final",
+    "period": 0,
+    "clock": null,
+    "detail": "Final",
+    "kind": "regular",
+    "note": null,
+    "venue": "Kia Center",
+    "home": {
+     "team": {
+      "id": "19",
+      "abbr": "ORL",
+      "name": "Orlando Magic",
+      "shortName": "Magic",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+      "color": "0150b5",
+      "altColor": "9ca0a3",
+      "tbd": false
+     },
+     "homeAway": "home",
+     "score": 86,
+     "linescores": [
+      22,
+      14,
+      25,
+      25
+     ],
+     "winner": false,
+     "record": "7-10"
+    },
+    "away": {
+     "team": {
+      "id": "8",
+      "abbr": "DET",
+      "name": "Detroit Pistons",
+      "shortName": "Pistons",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+      "color": "1d428a",
+      "altColor": "c8102e",
+      "tbd": false
+     },
+     "homeAway": "away",
+     "score": 104,
+     "linescores": [
+      16,
+      32,
+      25,
+      31
+     ],
+     "winner": true,
+     "record": "11-6"
+    }
+   },
+   "leaders": [
+    {
+     "teamId": "19",
+     "teamAbbr": "ORL",
+     "leaders": [
+      {
+       "category": "points",
+       "value": "21",
+       "athleteId": "4066320",
+       "name": "Desmond Bane",
+       "shortName": "D. Bane",
+       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png"
+      },
+      {
+       "category": "assists",
+       "value": "6",
+       "athleteId": "4566434",
+       "name": "Franz Wagner",
+       "shortName": "F. Wagner",
+       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4566434.png"
+      },
+      {
+       "category": "rebounds",
+       "value": "13",
+       "athleteId": "4277847",
+       "name": "Wendell Carter Jr.",
+       "shortName": "W. Carter Jr.",
+       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277847.png"
+      }
+     ]
+    },
+    {
+     "teamId": "8",
+     "teamAbbr": "DET",
+     "leaders": [
+      {
+       "category": "points",
+       "value": "21",
+       "athleteId": "4395702",
+       "name": "Isaiah Joe",
+       "shortName": "I. Joe",
+       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395702.png"
+      },
+      {
+       "category": "assists",
+       "value": "10",
+       "athleteId": "5107199",
+       "name": "Daniss Jenkins",
+       "shortName": "D. Jenkins",
+       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5107199.png"
+      },
+      {
+       "category": "rebounds",
+       "value": "10",
+       "athleteId": "4684742",
+       "name": "Ausar Thompson",
+       "shortName": "A. Thompson",
+       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4684742.png"
+      }
+     ]
+    }
+   ],
+   "attendance": 19352
+  }
+ },
+ "/api/v1/games/401909317": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+  "body": {
+   "game": {
+    "id": "401909317",
+    "date": "2026-11-25T22:00Z",
+    "timeValid": true,
+    "state": "pre",
+    "status": "scheduled",
+    "period": 0,
+    "clock": null,
+    "detail": "11/25 - 5:00 PM EST",
+    "kind": "regular",
+    "note": null,
+    "venue": "Xfinity Mobile Arena",
+    "home": {
+     "team": {
+      "id": "20",
+      "abbr": "PHI",
+      "name": "Philadelphia 76ers",
+      "shortName": "76ers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+      "color": "1d428a",
+      "altColor": "e01234",
+      "tbd": false
+     },
+     "homeAway": "home",
+     "score": null,
+     "linescores": [],
+     "winner": false,
+     "record": "14-4"
+    },
+    "away": {
+     "team": {
+      "id": "14",
+      "abbr": "MIA",
+      "name": "Miami Heat",
+      "shortName": "Heat",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+      "color": "98002e",
+      "altColor": "000000",
+      "tbd": false
+     },
+     "homeAway": "away",
+     "score": null,
+     "linescores": [],
+     "winner": false,
+     "record": "10-6"
+    }
+   },
+   "leaders": [
+    {
+     "teamId": "20",
+     "teamAbbr": "PHI",
+     "leaders": [
+      {
+       "category": "pointsPerGame",
+       "value": "25.7",
+       "athleteId": "4431678",
+       "name": "Tyrese Maxey",
+       "shortName": "T. Maxey",
+       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431678.png"
+      },
+      {
+       "category": "assistsPerGame",
+       "value": "6.5",
+       "athleteId": "1966",
+       "name": "LeBron James",
+       "shortName": "L. James",
+       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/1966.png"
+      },
+      {
+       "category": "reboundsPerGame",
+       "value": "8.9",
+       "athleteId": "3059318",
+       "name": "Joel Embiid",
+       "shortName": "J. Embiid",
+       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png"
+      }
+     ]
+    },
+    {
+     "teamId": "14",
+     "teamAbbr": "MIA",
+     "leaders": [
+      {
+       "category": "pointsPerGame",
+       "value": "28.2",
+       "athleteId": "3032977",
+       "name": "Giannis Antetokounmpo",
+       "shortName": "G. Antetokounmpo",
+       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3032977.png"
+      },
+      {
+       "category": "assistsPerGame",
+       "value": "8.6",
+       "athleteId": "4278053",
+       "name": "Davion Mitchell",
+       "shortName": "D. Mitchell",
+       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278053.png"
+      },
+      {
+       "category": "reboundsPerGame",
+       "value": "12.6",
+       "athleteId": "3032977",
+       "name": "Giannis Antetokounmpo",
+       "shortName": "G. Antetokounmpo",
+       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3032977.png"
+      }
+     ]
+    }
+   ],
+   "attendance": null
+  }
+ },
+ "/api/v1/standings": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=300, stale-while-revalidate=900",
+  "body": {
+   "season": "2026-27",
+   "conferences": [
+    {
+     "id": "east",
+     "name": "Conferência Leste",
+     "teams": [
+      {
+       "team": {
+        "id": "20",
+        "abbr": "PHI",
+        "name": "Philadelphia 76ers",
+        "shortName": "76ers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 1,
+       "wins": 14,
+       "losses": 4,
+       "pct": 0.7777778,
+       "gamesBehind": 0,
+       "streak": "L1",
+       "lastTen": "7-3",
+       "home": "7-3",
+       "road": "7-1",
+       "pointDiff": 33
+      },
+      {
+       "team": {
+        "id": "2",
+        "abbr": "BOS",
+        "name": "Boston Celtics",
+        "shortName": "Celtics",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 2,
+       "wins": 12,
+       "losses": 6,
+       "pct": 0.6666667,
+       "gamesBehind": 2,
+       "streak": "W1",
+       "lastTen": "6-4",
+       "home": "6-1",
+       "road": "6-5",
+       "pointDiff": 170
+      },
+      {
+       "team": {
+        "id": "1",
+        "abbr": "ATL",
+        "name": "Atlanta Hawks",
+        "shortName": "Hawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 3,
+       "wins": 11,
+       "losses": 6,
+       "pct": 0.64705884,
+       "gamesBehind": 2.5,
+       "streak": "W4",
+       "lastTen": "8-2",
+       "home": "5-3",
+       "road": "6-3",
+       "pointDiff": 53
+      },
+      {
+       "team": {
+        "id": "8",
+        "abbr": "DET",
+        "name": "Detroit Pistons",
+        "shortName": "Pistons",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 4,
+       "wins": 11,
+       "losses": 6,
+       "pct": 0.64705884,
+       "gamesBehind": 2.5,
+       "streak": "W1",
+       "lastTen": "5-5",
+       "home": "3-3",
+       "road": "8-3",
+       "pointDiff": 95
+      },
+      {
+       "team": {
+        "id": "18",
+        "abbr": "NY",
+        "name": "New York Knicks",
+        "shortName": "Knicks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 5,
+       "wins": 11,
+       "losses": 6,
+       "pct": 0.64705884,
+       "gamesBehind": 2.5,
+       "streak": "W5",
+       "lastTen": "8-2",
+       "home": "6-3",
+       "road": "5-3",
+       "pointDiff": 97
+      },
+      {
+       "team": {
+        "id": "14",
+        "abbr": "MIA",
+        "name": "Miami Heat",
+        "shortName": "Heat",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 6,
+       "wins": 10,
+       "losses": 6,
+       "pct": 0.625,
+       "gamesBehind": 3,
+       "streak": "W7",
+       "lastTen": "8-2",
+       "home": "6-3",
+       "road": "4-3",
+       "pointDiff": 20
+      },
+      {
+       "team": {
+        "id": "5",
+        "abbr": "CLE",
+        "name": "Cleveland Cavaliers",
+        "shortName": "Cavaliers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 7,
+       "wins": 9,
+       "losses": 9,
+       "pct": 0.5,
+       "gamesBehind": 5,
+       "streak": "L1",
+       "lastTen": "5-5",
+       "home": "7-3",
+       "road": "2-6",
+       "pointDiff": 26
+      },
+      {
+       "team": {
+        "id": "19",
+        "abbr": "ORL",
+        "name": "Orlando Magic",
+        "shortName": "Magic",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 8,
+       "wins": 7,
+       "losses": 10,
+       "pct": 0.4117647,
+       "gamesBehind": 6.5,
+       "streak": "L2",
+       "lastTen": "5-5",
+       "home": "1-6",
+       "road": "6-4",
+       "pointDiff": -84
+      },
+      {
+       "team": {
+        "id": "27",
+        "abbr": "WSH",
+        "name": "Washington Wizards",
+        "shortName": "Wizards",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 9,
+       "wins": 7,
+       "losses": 12,
+       "pct": 0.36842105,
+       "gamesBehind": 7.5,
+       "streak": "L1",
+       "lastTen": "3-7",
+       "home": "3-6",
+       "road": "4-6",
+       "pointDiff": -106
+      },
+      {
+       "team": {
+        "id": "28",
+        "abbr": "TOR",
+        "name": "Toronto Raptors",
+        "shortName": "Raptors",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 10,
+       "wins": 6,
+       "losses": 11,
+       "pct": 0.3529412,
+       "gamesBehind": 7.5,
+       "streak": "L1",
+       "lastTen": "2-8",
+       "home": "2-7",
+       "road": "4-4",
+       "pointDiff": -2
+      },
+      {
+       "team": {
+        "id": "11",
+        "abbr": "IND",
+        "name": "Indiana Pacers",
+        "shortName": "Pacers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 11,
+       "wins": 6,
+       "losses": 12,
+       "pct": 0.33333334,
+       "gamesBehind": 8,
+       "streak": "W1",
+       "lastTen": "4-6",
+       "home": "3-5",
+       "road": "3-6",
+       "pointDiff": -60
+      },
+      {
+       "team": {
+        "id": "4",
+        "abbr": "CHI",
+        "name": "Chicago Bulls",
+        "shortName": "Bulls",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 12,
+       "wins": 5,
+       "losses": 12,
+       "pct": 0.29411766,
+       "gamesBehind": 8.5,
+       "streak": "W1",
+       "lastTen": "4-6",
+       "home": "2-6",
+       "road": "3-6",
+       "pointDiff": -113
+      },
+      {
+       "team": {
+        "id": "30",
+        "abbr": "CHA",
+        "name": "Charlotte Hornets",
+        "shortName": "Hornets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 13,
+       "wins": 4,
+       "losses": 12,
+       "pct": 0.25,
+       "gamesBehind": 9,
+       "streak": "L5",
+       "lastTen": "1-9",
+       "home": "3-5",
+       "road": "1-7",
+       "pointDiff": -164
+      },
+      {
+       "team": {
+        "id": "17",
+        "abbr": "BKN",
+        "name": "Brooklyn Nets",
+        "shortName": "Nets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 14,
+       "wins": 3,
+       "losses": 13,
+       "pct": 0.1875,
+       "gamesBehind": 10,
+       "streak": "L5",
+       "lastTen": "2-8",
+       "home": "1-6",
+       "road": "2-7",
+       "pointDiff": -145
+      },
+      {
+       "team": {
+        "id": "15",
+        "abbr": "MIL",
+        "name": "Milwaukee Bucks",
+        "shortName": "Bucks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 15,
+       "wins": 2,
+       "losses": 16,
+       "pct": 0.11111111,
+       "gamesBehind": 12,
+       "streak": "W1",
+       "lastTen": "1-9",
+       "home": "1-8",
+       "road": "1-8",
+       "pointDiff": -205
+      }
+     ]
+    },
+    {
+     "id": "west",
+     "name": "Conferência Oeste",
+     "teams": [
+      {
+       "team": {
+        "id": "24",
+        "abbr": "SA",
+        "name": "San Antonio Spurs",
+        "shortName": "Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 1,
+       "wins": 15,
+       "losses": 3,
+       "pct": 0.8333333,
+       "gamesBehind": 0,
+       "streak": "W3",
+       "lastTen": "9-1",
+       "home": "7-3",
+       "road": "8-0",
+       "pointDiff": 219
+      },
+      {
+       "team": {
+        "id": "13",
+        "abbr": "LAL",
+        "name": "Los Angeles Lakers",
+        "shortName": "Lakers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 2,
+       "wins": 15,
+       "losses": 3,
+       "pct": 0.8333333,
+       "gamesBehind": 0,
+       "streak": "W2",
+       "lastTen": "9-1",
+       "home": "8-2",
+       "road": "7-1",
+       "pointDiff": 120
+      },
+      {
+       "team": {
+        "id": "16",
+        "abbr": "MIN",
+        "name": "Minnesota Timberwolves",
+        "shortName": "Timberwolves",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 3,
+       "wins": 13,
+       "losses": 5,
+       "pct": 0.7222222,
+       "gamesBehind": 2,
+       "streak": "W2",
+       "lastTen": "8-2",
+       "home": "9-3",
+       "road": "4-2",
+       "pointDiff": 191
+      },
+      {
+       "team": {
+        "id": "10",
+        "abbr": "HOU",
+        "name": "Houston Rockets",
+        "shortName": "Rockets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 4,
+       "wins": 13,
+       "losses": 5,
+       "pct": 0.7222222,
+       "gamesBehind": 2,
+       "streak": "W1",
+       "lastTen": "6-4",
+       "home": "8-1",
+       "road": "5-4",
+       "pointDiff": 142
+      },
+      {
+       "team": {
+        "id": "29",
+        "abbr": "MEM",
+        "name": "Memphis Grizzlies",
+        "shortName": "Grizzlies",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 5,
+       "wins": 13,
+       "losses": 5,
+       "pct": 0.7222222,
+       "gamesBehind": 2,
+       "streak": "W1",
+       "lastTen": "7-3",
+       "home": "4-4",
+       "road": "9-1",
+       "pointDiff": 160
+      },
+      {
+       "team": {
+        "id": "22",
+        "abbr": "POR",
+        "name": "Portland Trail Blazers",
+        "shortName": "Trail Blazers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 6,
+       "wins": 11,
+       "losses": 6,
+       "pct": 0.64705884,
+       "gamesBehind": 3.5,
+       "streak": "W1",
+       "lastTen": "5-5",
+       "home": "3-2",
+       "road": "8-4",
+       "pointDiff": 110
+      },
+      {
+       "team": {
+        "id": "7",
+        "abbr": "DEN",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 7,
+       "wins": 10,
+       "losses": 6,
+       "pct": 0.625,
+       "gamesBehind": 4,
+       "streak": "L1",
+       "lastTen": "7-3",
+       "home": "4-4",
+       "road": "5-2",
+       "pointDiff": 8
+      },
+      {
+       "team": {
+        "id": "6",
+        "abbr": "DAL",
+        "name": "Dallas Mavericks",
+        "shortName": "Mavericks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 8,
+       "wins": 11,
+       "losses": 7,
+       "pct": 0.6111111,
+       "gamesBehind": 4,
+       "streak": "W4",
+       "lastTen": "7-3",
+       "home": "7-2",
+       "road": "4-5",
+       "pointDiff": 18
+      },
+      {
+       "team": {
+        "id": "21",
+        "abbr": "PHX",
+        "name": "Phoenix Suns",
+        "shortName": "Suns",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 9,
+       "wins": 9,
+       "losses": 7,
+       "pct": 0.5625,
+       "gamesBehind": 5,
+       "streak": "W4",
+       "lastTen": "8-2",
+       "home": "5-4",
+       "road": "4-3",
+       "pointDiff": -9
+      },
+      {
+       "team": {
+        "id": "25",
+        "abbr": "OKC",
+        "name": "Oklahoma City Thunder",
+        "shortName": "Thunder",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 10,
+       "wins": 10,
+       "losses": 8,
+       "pct": 0.5555556,
+       "gamesBehind": 5,
+       "streak": "L2",
+       "lastTen": "4-6",
+       "home": "6-1",
+       "road": "4-7",
+       "pointDiff": 57
+      },
+      {
+       "team": {
+        "id": "9",
+        "abbr": "GS",
+        "name": "Golden State Warriors",
+        "shortName": "Warriors",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 11,
+       "wins": 9,
+       "losses": 8,
+       "pct": 0.5294118,
+       "gamesBehind": 5.5,
+       "streak": "W1",
+       "lastTen": "5-5",
+       "home": "7-1",
+       "road": "2-7",
+       "pointDiff": -14
+      },
+      {
+       "team": {
+        "id": "3",
+        "abbr": "NO",
+        "name": "New Orleans Pelicans",
+        "shortName": "Pelicans",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 12,
+       "wins": 5,
+       "losses": 14,
+       "pct": 0.2631579,
+       "gamesBehind": 10.5,
+       "streak": "L4",
+       "lastTen": "1-9",
+       "home": "4-8",
+       "road": "1-6",
+       "pointDiff": -152
+      },
+      {
+       "team": {
+        "id": "12",
+        "abbr": "LAC",
+        "name": "LA Clippers",
+        "shortName": "Clippers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 13,
+       "wins": 4,
+       "losses": 12,
+       "pct": 0.25,
+       "gamesBehind": 10,
+       "streak": "L4",
+       "lastTen": "3-7",
+       "home": "4-4",
+       "road": "0-8",
+       "pointDiff": -109
+      },
+      {
+       "team": {
+        "id": "26",
+        "abbr": "UTAH",
+        "name": "Utah Jazz",
+        "shortName": "Jazz",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 14,
+       "wins": 3,
+       "losses": 16,
+       "pct": 0.15789473,
+       "gamesBehind": 12.5,
+       "streak": "L3",
+       "lastTen": "2-8",
+       "home": "1-9",
+       "road": "2-7",
+       "pointDiff": -143
+      },
+      {
+       "team": {
+        "id": "23",
+        "abbr": "SAC",
+        "name": "Sacramento Kings",
+        "shortName": "Kings",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "seed": 15,
+       "wins": 2,
+       "losses": 15,
+       "pct": 0.11764706,
+       "gamesBehind": 12.5,
+       "streak": "L1",
+       "lastTen": "1-9",
+       "home": "1-10",
+       "road": "1-5",
+       "pointDiff": -213
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "/api/v1/news": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=600, stale-while-revalidate=1800",
+  "body": [
+   {
+    "id": "50595534",
+    "headline": "Ex-Bucks guard Kevin Porter Jr. finalizing 2-year deal to join Magic, agent says",
+    "description": "Free agent guard Kevin Porter Jr. is finalizing a two-year contract with the Magic, his agent told ESPN.",
+    "published": "2026-11-25T19:04:58Z",
+    "url": "https://www.espn.com/nba/story/_/id/50595534/agent-kevin-porter-jr-finalizing-2-year-deal-magic",
+    "image": {
+     "url": "https://a.espncdn.com/photo/2025/1023/r1564926_1296x729_16-9.jpg",
+     "alt": ""
+    },
+    "byline": "Shams Charania"
+   },
+   {
+    "id": "50593697",
+    "headline": "Fantasy adds, NBA bets to make for Wednesday: Scoring chances for Kuminga, Maxey",
+    "description": "Andre Snellings breaks down Wednesday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+    "published": "2026-11-25T18:05:53Z",
+    "url": "https://www.espn.com/fantasy/basketball/story/_/id/50593697/fantasy-basketball-tips-nba-betting-picks-today",
+    "image": {
+     "url": "https://a.espncdn.com/photo/2026/1125/r1751159_1296x729_16-9.jpg",
+     "alt": "Jonathan Kuminga of the Minnesota Timberwolves has scored in double figures in six straight games."
+    },
+    "byline": "Andre Snellings"
+   },
+   {
+    "id": "50028196",
+    "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+    "description": "The NBA is back. The buzz never left. Bookmark this page for the latest news, rumblings and analysis from ESPN's insiders.",
+    "published": "2026-11-25T14:54:15Z",
+    "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+    "image": {
+     "url": "https://a.espncdn.com/photo/2026/1124/r1750646_608x342_16-9.jpg",
+     "alt": "Nikola Topic of the Oklahoma City Thunder grabs a rebound from Brook Lopez of the LA Clippers with Isaiah Hartenstein during the first half at Intuit Dome on Nov. 13, 2026, in Inglewood, California."
+    },
+    "byline": "ESPN staff"
+   },
+   {
+    "id": "50592672",
+    "headline": "NBA reveals $11B arena initiative to boost efforts for Europe league",
+    "description": "The long-planned NBA-backed league in Europe took another step toward becoming reality with the unveiling of a plan that targets nearly $11 billion in funding for the development and renovation of arenas around the continent.",
+    "published": "2026-11-25T14:43:24Z",
+    "url": "https://www.espn.com/nba/story/_/id/50592672/nba-reveals-11b-initiative-arena-development-europe",
+    "image": {
+     "url": "https://a.espncdn.com/photo/2026/1025/r1736092_1296x729_16-9.jpg",
+     "alt": ""
+    },
+    "byline": null
+   },
+   {
+    "id": "50389727",
+    "headline": "Inside LeBron's first game in Philly -- more than two decades ago",
+    "description": "Nearly 25 years ago, LeBron won over Philly for the first time -- inside one of the most iconic basketball arenas in the world.",
+    "published": "2026-11-25T12:39:15Z",
+    "url": "https://www.espn.com/nba/story/_/id/50389727/lebron-james-palestra-maureece-rice-philadelphia",
+    "image": {
+     "url": "https://a.espncdn.com/photo/2026/1105/nba_james3_16x9.jpg",
+     "alt": "LeBon James"
+    },
+    "byline": "Dave McMenamin"
+   },
+   {
+    "id": "50587119",
+    "headline": "LaMelo Ball and the 'collective' carrying Minnesota without Anthony Edwards",
+    "description": "Through \"giddiness,\" an enhanced focus on defense and an ensemble cast, LaMelo Ball and the Timberwolves are thriving.",
+    "published": "2026-11-25T12:34:20Z",
+    "url": "https://www.espn.com/nba/story/_/id/50587119/lamelo-ball-minnesota-timberwolves-anthony-edwards",
+    "image": {
+     "url": "https://a.espncdn.com/photo/2026/1125/r1750870_608x342_16-9.jpg",
+     "alt": ""
+    },
+    "byline": "Jamal Collier"
+   },
+   {
+    "id": "50583781",
+    "headline": "NBA Power Rankings: Whom is each team most thankful for this year?",
+    "description": "Here's where all 30 teams rank this week -- and the one person each franchise should be thanking most.",
+    "published": "2026-11-25T17:23:35Z",
+    "url": "https://www.espn.com/nba/story/_/id/50583781/nba-power-rankings-one-player-coach-exec-thanksgiving",
+    "image": {
+     "url": "https://a.espncdn.com/photo/2026/1124/nba_power6_cr_16x9_576x324.jpg",
+     "alt": "Damian Lillard, AJ Dybantsa & Jonathan Kuminga"
+    },
+    "byline": "NBA Insiders"
+   },
+   {
+    "id": "50584790",
+    "headline": "Fantasy basketball: How to take advantage of the 76ers' rotations",
+    "description": "Andre Snellings looks at how the 76ers are handling rotations, resting players and dishing out minutes, and explains how to take advantage of it.",
+    "published": "2026-11-25T11:48:13Z",
+    "url": "https://www.espn.com/fantasy/basketball/story/_/id/50584790/fantasy-basketball-philadelphia-76ers-lebron-james",
+    "image": {
+     "url": "https://a.espncdn.com/photo/2026/1124/r1750731_1296x729_16-9.jpg",
+     "alt": "LeBron James #23 and Joel Embiid #21 of the Philadelphia 76ers confer against the Chicago Bulls during the first half at United Center on November 08, 2026 in Chicago, Illinois."
+    },
+    "byline": "Andre Snellings"
+   },
+   {
+    "id": "50590300",
+    "headline": "Cooper Flagg has 24 points and 12 assists as Mavericks beat Nuggets 120-101 in NBA Cup contest",
+    "description": "— Cooper Flagg scored 24 points and tied a career-high with 12 assists as the Dallas Mavericks beat the Denver Nuggets 120-101 on Tuesday night, moving into the driver's seat to win their NBA Cup group.",
+    "published": "2026-11-25T05:51:38Z",
+    "url": "https://www.espn.com/nba/recap?gameId=401909316",
+    "image": {
+     "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909316.png?templateId=espn.applewatch.awayhome.1",
+     "alt": ""
+    },
+    "byline": null
+   },
+   {
+    "id": "50590138",
+    "headline": "Dallas Mavericks vs. Denver Nuggets: Game Highlights",
+    "description": "Dallas Mavericks vs. Denver Nuggets: Game Highlights",
+    "published": "2026-11-25T05:34:13Z",
+    "url": "https://www.espn.com/video/clip/_/id/50590138/game-highlights",
+    "image": {
+     "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1125/14d56108-91ca-4566-9eaa-8ab344d3c031/14d56108-91ca-4566-9eaa-8ab344d3c031.jpg",
+     "alt": "Dallas Mavericks vs. Denver Nuggets: Game Highlights"
+    },
+    "byline": null
+   },
+   {
+    "id": "50589432",
+    "headline": "Tatum scores 41 to help Celtics snap 4-game skid with a 131-116 win over Wizards",
+    "description": "— Jayson Tatum scored 28 of his 41 points in the first half and the Boston Celtics snapped their four-game losing streak by beating the Washington Wizards 131-116 on Tuesday night.",
+    "published": "2026-11-25T03:48:34Z",
+    "url": "https://www.espn.com/nba/recap?gameId=401909315",
+    "image": {
+     "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909315.png?templateId=espn.applewatch.awayhome.1",
+     "alt": ""
+    },
+    "byline": null
+   },
+   {
+    "id": "50589424",
+    "headline": "Celtics snap losing streak with win at the Wizards",
+    "description": "Celtics snap losing streak with win at the Wizards",
+    "published": "2026-11-25T03:48:41Z",
+    "url": "https://www.espn.com/video/clip/_/id/50589424/celtics-snap-losing-streak-win-wizards",
+    "image": {
+     "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1124/82e68f66bd774da7979ef6a908ef11bd1368/82e68f66bd774da7979ef6a908ef11bd1368.jpg",
+     "alt": "Celtics snap losing streak with win at the Wizards"
+    },
+    "byline": null
+   },
+   {
+    "id": "50588896",
+    "headline": "Without Cade Cunningham, Pistons get 21 from Isaiah Joe to hand Magic their first NBA Cup loss",
+    "description": "— Isaiah Joe had 21 points and Daniss Jenkins added 15 to spur the Detroit Pistons past the Orlando Magic 104-86 in an NBA Cup game on Tuesday night.",
+    "published": "2026-11-25T02:46:32Z",
+    "url": "https://www.espn.com/nba/recap?gameId=401909314",
+    "image": {
+     "url": "https://s.espncdn.com/stitcher/sports/basketball/nba/events/401909314.png?templateId=espn.applewatch.awayhome.1",
+     "alt": ""
+    },
+    "byline": null
+   },
+   {
+    "id": "50588781",
+    "headline": "Detroit Pistons vs. Orlando Magic: Game Highlights",
+    "description": "Detroit Pistons vs. Orlando Magic: Game Highlights",
+    "published": "2026-11-25T02:36:40Z",
+    "url": "https://www.espn.com/video/clip/_/id/50588781/game-highlights",
+    "image": {
+     "url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1125/a403d30b-c1f3-4247-8911-984bf7f87d78/a403d30b-c1f3-4247-8911-984bf7f87d78.jpg",
+     "alt": "Detroit Pistons vs. Orlando Magic: Game Highlights"
+    },
+    "byline": null
+   },
+   {
+    "id": "50587249",
+    "headline": "Kawhi Leonard's return from knee swelling still at least week away",
+    "description": "The Raptors say Kawhi Leonard's status will be revisted in a week as he recovers from knee swelling.",
+    "published": "2026-11-25T12:40:12Z",
+    "url": "https://www.espn.com/nba/story/_/id/50587249/kawhi-leonard-return-knee-swelling-least-week-away",
+    "image": {
+     "url": "https://a.espncdn.com/photo/2026/1025/r1736163_600x400_3-2.jpg",
+     "alt": ""
+    },
+    "byline": "Anthony Gharib"
+   },
+   {
+    "id": "50586828",
+    "headline": "Tyrese, Jade Haliburton announce they are expecting their first child",
+    "description": "The couple wed in August after seven years of dating and announced the news that they're expecting on Instagram.",
+    "published": "2026-11-24T23:41:03Z",
+    "url": "https://www.espn.com/nba/story/_/id/50586828/tyrese-jade-haliburton-expecting-first-child",
+    "image": {
+     "url": "https://a.espncdn.com/photo/2026/1124/r1750843_580x327_16-9.png",
+     "alt": ""
+    },
+    "byline": "ESPN staff"
+   },
+   {
+    "id": "50586890",
+    "headline": "Jalen Duren to begin rehab assignment in next step to return from injury",
+    "description": "Pistons center Jalen Duren has taken a significant step toward returning from injury, practicing with the team Tuesday.",
+    "published": "2026-11-25T12:41:31Z",
+    "url": "https://www.espn.com/nba/story/_/id/50586890/jalen-duren-begin-rehab-assignment-next-step-return-injury",
+    "image": {
+     "url": "https://a.espncdn.com/photo/2026/1124/r1750855_600x400_3-2.jpg",
+     "alt": ""
+    },
+    "byline": null
+   },
+   {
+    "id": "50585929",
+    "headline": "Tracy Morgan reveals how he kept Knicks' title celebration ticking",
+    "description": "Morgan also discussed in an appearance on \"Live with Kelly and Mark\" his experience traveling to Knicks road playoff games -- seven private jets and all.",
+    "published": "2026-11-24T22:56:18Z",
+    "url": "https://www.espn.com/nba/story/_/id/50585929/tracy-morgan-new-york-knicks-rolexes",
+    "image": {
+     "url": "https://a.espncdn.com/photo/2026/1124/r1750781_608x342_16-9.jpg",
+     "alt": "Tracy Morgan celebrates during the New York Knicks Championship ticker tape parade and victory rally celebrating winning the 2026 NBA Finals on June 18, 2026 in New York City."
+    },
+    "byline": "J.J. Post"
+   },
+   {
+    "id": "50586638",
+    "headline": "Lakers latest in NBA to establish partnership with Kalshi",
+    "description": "The Lakers on Tuesday announced a partnership with Kalshi, following similar deals announced last month by the 76ers and the league itself.",
+    "published": "2026-11-25T12:41:13Z",
+    "url": "https://www.espn.com/nba/story/_/id/50586638/lakers-latest-nba-partnership-kalshi",
+    "image": {
+     "url": "https://a.espncdn.com/photo/2020/0621/r710816_600x600_1-1.jpg",
+     "alt": ""
+    },
+    "byline": "Dave McMenamin"
+   },
+   {
+    "id": "50584319",
+    "headline": "Fantasy notebook: Karabell on Paul George, Tyler Herro, De'Aaron Fox, more",
+    "description": "Eric Karabell empties out the notebook with all that he's noticing around the NBA and what it means for fantasy.",
+    "published": "2026-11-24T18:33:17Z",
+    "url": "https://www.espn.com/fantasy/basketball/story/_/id/50584319/fantasy-basketball-trends-nba-2026-2027",
+    "image": {
+     "url": "https://a.espncdn.com/photo/2026/1124/r1750690_1296x729_16-9.jpg",
+     "alt": "Paul George #13 of the Boston Celtics looks on during the game against the Orlando Magic on November 1, 2026 at Kia Center in Orlando, Florida."
+    },
+    "byline": "Eric Karabell"
+   }
+  ]
+ },
+ "/api/v1/teams": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800",
+  "body": [
+   {
+    "id": "1",
+    "abbr": "ATL",
+    "name": "Atlanta Hawks",
+    "shortName": "Hawks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+    "color": "c8102e",
+    "altColor": "fdb927",
+    "tbd": false
+   },
+   {
+    "id": "2",
+    "abbr": "BOS",
+    "name": "Boston Celtics",
+    "shortName": "Celtics",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+    "color": "008348",
+    "altColor": "ffffff",
+    "tbd": false
+   },
+   {
+    "id": "17",
+    "abbr": "BKN",
+    "name": "Brooklyn Nets",
+    "shortName": "Nets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
+    "color": "000000",
+    "altColor": "ffffff",
+    "tbd": false
+   },
+   {
+    "id": "30",
+    "abbr": "CHA",
+    "name": "Charlotte Hornets",
+    "shortName": "Hornets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+    "color": "008ca8",
+    "altColor": "1d1060",
+    "tbd": false
+   },
+   {
+    "id": "4",
+    "abbr": "CHI",
+    "name": "Chicago Bulls",
+    "shortName": "Bulls",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+    "color": "ce1141",
+    "altColor": "000000",
+    "tbd": false
+   },
+   {
+    "id": "5",
+    "abbr": "CLE",
+    "name": "Cleveland Cavaliers",
+    "shortName": "Cavaliers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+    "color": "860038",
+    "altColor": "bc945c",
+    "tbd": false
+   },
+   {
+    "id": "6",
+    "abbr": "DAL",
+    "name": "Dallas Mavericks",
+    "shortName": "Mavericks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+    "color": "0064b1",
+    "altColor": "bbc4ca",
+    "tbd": false
+   },
+   {
+    "id": "7",
+    "abbr": "DEN",
+    "name": "Denver Nuggets",
+    "shortName": "Nuggets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+    "color": "0e2240",
+    "altColor": "fec524",
+    "tbd": false
+   },
+   {
+    "id": "8",
+    "abbr": "DET",
+    "name": "Detroit Pistons",
+    "shortName": "Pistons",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+    "color": "1d428a",
+    "altColor": "c8102e",
+    "tbd": false
+   },
+   {
+    "id": "9",
+    "abbr": "GS",
+    "name": "Golden State Warriors",
+    "shortName": "Warriors",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+    "color": "fdb927",
+    "altColor": "1d428a",
+    "tbd": false
+   },
+   {
+    "id": "10",
+    "abbr": "HOU",
+    "name": "Houston Rockets",
+    "shortName": "Rockets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+    "color": "ce0e2d",
+    "altColor": "000000",
+    "tbd": false
+   },
+   {
+    "id": "11",
+    "abbr": "IND",
+    "name": "Indiana Pacers",
+    "shortName": "Pacers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+    "color": "0c2340",
+    "altColor": "ffd520",
+    "tbd": false
+   },
+   {
+    "id": "12",
+    "abbr": "LAC",
+    "name": "LA Clippers",
+    "shortName": "Clippers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
+    "color": "12173f",
+    "altColor": "c8102e",
+    "tbd": false
+   },
+   {
+    "id": "13",
+    "abbr": "LAL",
+    "name": "Los Angeles Lakers",
+    "shortName": "Lakers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+    "color": "552583",
+    "altColor": "fdb927",
+    "tbd": false
+   },
+   {
+    "id": "29",
+    "abbr": "MEM",
+    "name": "Memphis Grizzlies",
+    "shortName": "Grizzlies",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+    "color": "5d76a9",
+    "altColor": "12173f",
+    "tbd": false
+   },
+   {
+    "id": "14",
+    "abbr": "MIA",
+    "name": "Miami Heat",
+    "shortName": "Heat",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+    "color": "98002e",
+    "altColor": "000000",
+    "tbd": false
+   },
+   {
+    "id": "15",
+    "abbr": "MIL",
+    "name": "Milwaukee Bucks",
+    "shortName": "Bucks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+    "color": "00471b",
+    "altColor": "eee1c6",
+    "tbd": false
+   },
+   {
+    "id": "16",
+    "abbr": "MIN",
+    "name": "Minnesota Timberwolves",
+    "shortName": "Timberwolves",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+    "color": "266092",
+    "altColor": "79bc43",
+    "tbd": false
+   },
+   {
+    "id": "3",
+    "abbr": "NO",
+    "name": "New Orleans Pelicans",
+    "shortName": "Pelicans",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
+    "color": "0a2240",
+    "altColor": "b4975a",
+    "tbd": false
+   },
+   {
+    "id": "18",
+    "abbr": "NY",
+    "name": "New York Knicks",
+    "shortName": "Knicks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+    "color": "1d428a",
+    "altColor": "f58426",
+    "tbd": false
+   },
+   {
+    "id": "25",
+    "abbr": "OKC",
+    "name": "Oklahoma City Thunder",
+    "shortName": "Thunder",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+    "color": "007ac1",
+    "altColor": "ef3b24",
+    "tbd": false
+   },
+   {
+    "id": "19",
+    "abbr": "ORL",
+    "name": "Orlando Magic",
+    "shortName": "Magic",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+    "color": "0150b5",
+    "altColor": "9ca0a3",
+    "tbd": false
+   },
+   {
+    "id": "20",
+    "abbr": "PHI",
+    "name": "Philadelphia 76ers",
+    "shortName": "76ers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+    "color": "1d428a",
+    "altColor": "e01234",
+    "tbd": false
+   },
+   {
+    "id": "21",
+    "abbr": "PHX",
+    "name": "Phoenix Suns",
+    "shortName": "Suns",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+    "color": "29127a",
+    "altColor": "e56020",
+    "tbd": false
+   },
+   {
+    "id": "22",
+    "abbr": "POR",
+    "name": "Portland Trail Blazers",
+    "shortName": "Trail Blazers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+    "color": "e03a3e",
+    "altColor": "000000",
+    "tbd": false
+   },
+   {
+    "id": "23",
+    "abbr": "SAC",
+    "name": "Sacramento Kings",
+    "shortName": "Kings",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+    "color": "5a2d81",
+    "altColor": "6a7a82",
+    "tbd": false
+   },
+   {
+    "id": "24",
+    "abbr": "SA",
+    "name": "San Antonio Spurs",
+    "shortName": "Spurs",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+    "color": "000000",
+    "altColor": "c4ced4",
+    "tbd": false
+   },
+   {
+    "id": "28",
+    "abbr": "TOR",
+    "name": "Toronto Raptors",
+    "shortName": "Raptors",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+    "color": "d91244",
+    "altColor": "000000",
+    "tbd": false
+   },
+   {
+    "id": "26",
+    "abbr": "UTAH",
+    "name": "Utah Jazz",
+    "shortName": "Jazz",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+    "color": "4e008e",
+    "altColor": "79a3dc",
+    "tbd": false
+   },
+   {
+    "id": "27",
+    "abbr": "WSH",
+    "name": "Washington Wizards",
+    "shortName": "Wizards",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+    "color": "e31837",
+    "altColor": "002b5c",
+    "tbd": false
+   }
+  ]
+ },
+ "/api/v1/teams/25/roster": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400",
+  "body": {
+   "team": {
+    "id": "25",
+    "abbr": "OKC",
+    "name": "Oklahoma City Thunder",
+    "shortName": "Thunder",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+    "color": "007ac1",
+    "altColor": null,
+    "tbd": false
+   },
+   "players": [
+    {
+     "id": "4684208",
+     "name": "Brooks Barnhizer",
+     "jersey": "23",
+     "position": "F",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4684208.png"
+    },
+    {
+     "id": "2991350",
+     "name": "Alex Caruso",
+     "jersey": "9",
+     "position": "G",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2991350.png"
+    },
+    {
+     "id": "4702384",
+     "name": "Nique Clifford",
+     "jersey": "18",
+     "position": "G",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4702384.png"
+    },
+    {
+     "id": "5105800",
+     "name": "Josh Dix",
+     "jersey": "21",
+     "position": "G",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105800.png"
+    },
+    {
+     "id": "4278073",
+     "name": "Shai Gilgeous-Alexander",
+     "jersey": "2",
+     "position": "G",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png"
+    },
+    {
+     "id": "4222252",
+     "name": "Isaiah Hartenstein",
+     "jersey": "55",
+     "position": "C",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4222252.png"
+    },
+    {
+     "id": "4433255",
+     "name": "Chet Holmgren",
+     "jersey": "7",
+     "position": "C",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433255.png"
+    },
+    {
+     "id": "5174983",
+     "name": "Aday Mara",
+     "jersey": "15",
+     "position": "C",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5174983.png"
+    },
+    {
+     "id": "4683778",
+     "name": "Jared McCain",
+     "jersey": "3",
+     "position": "G",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683778.png"
+    },
+    {
+     "id": "4900671",
+     "name": "Ajay Mitchell",
+     "jersey": "25",
+     "position": "G",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4900671.png"
+    },
+    {
+     "id": "4432185",
+     "name": "Micah Peavy",
+     "jersey": null,
+     "position": "G",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432185.png"
+    },
+    {
+     "id": "5061603",
+     "name": "Thomas Sorber",
+     "jersey": "12",
+     "position": "C",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5061603.png"
+    },
+    {
+     "id": "5241364",
+     "name": "Bennett Stirtz",
+     "jersey": "14",
+     "position": "G",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5241364.png"
+    },
+    {
+     "id": "5159925",
+     "name": "Nikola Topic",
+     "jersey": "44",
+     "position": "G",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5159925.png"
+    },
+    {
+     "id": "4683692",
+     "name": "Cason Wallace",
+     "jersey": "22",
+     "position": "G",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683692.png"
+    },
+    {
+     "id": "4593803",
+     "name": "Jalen Williams",
+     "jersey": "8",
+     "position": "G",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593803.png"
+    },
+    {
+     "id": "4432823",
+     "name": "Jaylin Williams",
+     "jersey": "6",
+     "position": "F",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432823.png"
+    },
+    {
+     "id": "3133626",
+     "name": "Kenrich Williams",
+     "jersey": "34",
+     "position": "G",
+     "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3133626.png"
+    }
+   ]
+  }
+ },
+ "/api/v1/players/4278073": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400",
+  "body": {
+   "id": "4278073",
+   "name": "Shai Gilgeous-Alexander",
+   "first": "Shai",
+   "last": "Gilgeous-Alexander",
+   "jersey": "2",
+   "position": {
+    "abbr": "G",
+    "name": "Guard"
+   },
+   "team": {
+    "id": "25",
+    "abbr": "OKC",
+    "name": "Oklahoma City Thunder",
+    "shortName": "Thunder",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+    "color": "007ac1",
+    "altColor": "ef3b24",
+    "tbd": false
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png",
+   "heightIn": 78,
+   "weightLb": 195,
+   "age": 28,
+   "birthPlace": "Toronto, ON",
+   "college": "Kentucky",
+   "draft": {
+    "year": 2018,
+    "round": 1,
+    "pick": 11
+   },
+   "experience": "9th Season",
+   "active": true,
+   "summary": {
+    "label": "2026-27 regular season stats",
+    "pts": 32.058823,
+    "reb": 4.117647,
+    "ast": 4.647059,
+    "fg": 47.89099884033203
+   }
+  }
+ },
+ "/api/v1/players/1966": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400",
+  "body": {
+   "id": "1966",
+   "name": "LeBron James",
+   "first": "LeBron",
+   "last": "James",
+   "jersey": "23",
+   "position": {
+    "abbr": "F",
+    "name": "Forward"
+   },
+   "team": {
+    "id": "20",
+    "abbr": "PHI",
+    "name": "Philadelphia 76ers",
+    "shortName": "76ers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+    "color": "1d428a",
+    "altColor": "e01234",
+    "tbd": false
+   },
+   "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/1966.png",
+   "heightIn": 81,
+   "weightLb": 250,
+   "age": 41,
+   "birthPlace": "Akron, OH",
+   "college": null,
+   "draft": {
+    "year": 2003,
+    "round": 1,
+    "pick": 1
+   },
+   "experience": "24th Season",
+   "active": true,
+   "summary": {
+    "label": "2026-27 regular season stats",
+    "pts": 16.571428,
+    "reb": 6.714286,
+    "ast": 6.5,
+    "fg": 47.54100036621094
+   }
+  }
+ },
+ "/api/v1/players/4278073/overview": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=900, stale-while-revalidate=3600",
+  "body": {
+   "season": {
+    "gp": 17,
+    "min": 33.7,
+    "pts": 32.1,
+    "reb": 4.1,
+    "ast": 4.6,
+    "stl": 0.8,
+    "blk": 0.9,
+    "fg": 47.9,
+    "tp": 37.5,
+    "ft": 82.4,
+    "tov": 2.2
+   },
+   "career": {
+    "gp": 547,
+    "min": 33.1,
+    "pts": 25.5,
+    "reb": 4.7,
+    "ast": 5.3,
+    "stl": 1.4,
+    "blk": 0.8,
+    "fg": 50.7,
+    "tp": 36,
+    "ft": 86.3,
+    "tov": 2.3
+   }
+  }
+ },
+ "/api/v1/players?ids=4278073,3112335,3032977,3945274,3975,1966,5104157,4065648,4594268,3202,3934672,4432166,3136193,4432573,3908809,3136195,4277905,4432816,3059318,4279888,6450,4593803,4396993,4871144,4432158,123": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=300, stale-while-revalidate=600",
+  "body": {
+   "players": [
+    {
+     "athlete": {
+      "id": "4278073",
+      "name": "Shai Gilgeous-Alexander",
+      "first": "Shai",
+      "last": "Gilgeous-Alexander",
+      "jersey": "2",
+      "position": {
+       "abbr": "G",
+       "name": "Guard"
+      },
+      "team": {
+       "id": "25",
+       "abbr": "OKC",
+       "name": "Oklahoma City Thunder",
+       "shortName": "Thunder",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+       "color": "007ac1",
+       "altColor": "ef3b24",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png",
+      "heightIn": 78,
+      "weightLb": 195,
+      "age": 28,
+      "birthPlace": "Toronto, ON",
+      "college": "Kentucky",
+      "draft": {
+       "year": 2018,
+       "round": 1,
+       "pick": 11
+      },
+      "experience": "9th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 32.058823,
+       "reb": 4.117647,
+       "ast": 4.647059,
+       "fg": 47.89099884033203
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 17,
+       "min": 33.7,
+       "pts": 32.1,
+       "reb": 4.1,
+       "ast": 4.6,
+       "stl": 0.8,
+       "blk": 0.9,
+       "fg": 47.9,
+       "tp": 37.5,
+       "ft": 82.4,
+       "tov": 2.2
+      },
+      "career": {
+       "gp": 547,
+       "min": 33.1,
+       "pts": 25.5,
+       "reb": 4.7,
+       "ast": 5.3,
+       "stl": 1.4,
+       "blk": 0.8,
+       "fg": 50.7,
+       "tp": 36,
+       "ft": 86.3,
+       "tov": 2.3
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "3112335",
+      "name": "Nikola Jokic",
+      "first": "Nikola",
+      "last": "Jokic",
+      "jersey": "15",
+      "position": {
+       "abbr": "C",
+       "name": "Center"
+      },
+      "team": {
+       "id": "7",
+       "abbr": "DEN",
+       "name": "Denver Nuggets",
+       "shortName": "Nuggets",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+       "color": "0e2240",
+       "altColor": "fec524",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3112335.png",
+      "heightIn": 83,
+      "weightLb": 284,
+      "age": 31,
+      "birthPlace": "Sombor, Serbia",
+      "college": null,
+      "draft": {
+       "year": 2014,
+       "round": 2,
+       "pick": 41
+      },
+      "experience": "12th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 24.625,
+       "reb": 10.9375,
+       "ast": 8.9375,
+       "fg": 52.96200180053711
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 16,
+       "min": 36.8,
+       "pts": 24.6,
+       "reb": 10.9,
+       "ast": 8.9,
+       "stl": 1.5,
+       "blk": 0.9,
+       "fg": 53,
+       "tp": 29.9,
+       "ft": 89.7,
+       "tov": 3.4
+      },
+      "career": {
+       "gp": 826,
+       "min": 32.1,
+       "pts": 22.3,
+       "reb": 11.1,
+       "ast": 7.5,
+       "stl": 1.3,
+       "blk": 0.7,
+       "fg": 56,
+       "tp": 36,
+       "ft": 82.6,
+       "tov": 3
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "3032977",
+      "name": "Giannis Antetokounmpo",
+      "first": "Giannis",
+      "last": "Antetokounmpo",
+      "jersey": "7",
+      "position": {
+       "abbr": "F",
+       "name": "Forward"
+      },
+      "team": {
+       "id": "14",
+       "abbr": "MIA",
+       "name": "Miami Heat",
+       "shortName": "Heat",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+       "color": "98002e",
+       "altColor": "000000",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3032977.png",
+      "heightIn": 83,
+      "weightLb": 243,
+      "age": 31,
+      "birthPlace": "Athens, Greece",
+      "college": null,
+      "draft": {
+       "year": 2013,
+       "round": 1,
+       "pick": 15
+      },
+      "experience": "14th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 28.2,
+       "reb": 12.6,
+       "ast": 5.4666667,
+       "fg": 60.22299957275391
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 15,
+       "min": 32.1,
+       "pts": 28.2,
+       "reb": 12.6,
+       "ast": 5.5,
+       "stl": 0.9,
+       "blk": 1.3,
+       "fg": 60.2,
+       "tp": 24.2,
+       "ft": 64.5,
+       "tov": 3.1
+      },
+      "career": {
+       "gp": 910,
+       "min": 32.7,
+       "pts": 24.1,
+       "reb": 10,
+       "ast": 5,
+       "stl": 1.1,
+       "blk": 1.2,
+       "fg": 55.5,
+       "tp": 28.4,
+       "ft": 69,
+       "tov": 3
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "3945274",
+      "name": "Luka Doncic",
+      "first": "Luka",
+      "last": "Doncic",
+      "jersey": "77",
+      "position": {
+       "abbr": "G",
+       "name": "Guard"
+      },
+      "team": {
+       "id": "13",
+       "abbr": "LAL",
+       "name": "Los Angeles Lakers",
+       "shortName": "Lakers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+       "color": "552583",
+       "altColor": "fdb927",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3945274.png",
+      "heightIn": 80,
+      "weightLb": 230,
+      "age": 27,
+      "birthPlace": "Ljubljana, Slovenia",
+      "college": null,
+      "draft": {
+       "year": 2018,
+       "round": 1,
+       "pick": 3
+      },
+      "experience": "9th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 36.625,
+       "reb": 6.625,
+       "ast": 7.6875,
+       "fg": 46
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 16,
+       "min": 36.2,
+       "pts": 36.6,
+       "reb": 6.6,
+       "ast": 7.7,
+       "stl": 1.8,
+       "blk": 0.6,
+       "fg": 46,
+       "tp": 36.5,
+       "ft": 86.5,
+       "tov": 5.1
+      },
+      "career": {
+       "gp": 530,
+       "min": 35.1,
+       "pts": 29.4,
+       "reb": 8.5,
+       "ast": 8.2,
+       "stl": 1.3,
+       "blk": 0.5,
+       "fg": 46.8,
+       "tp": 35.3,
+       "ft": 75.9,
+       "tov": 4
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "3975",
+      "name": "Stephen Curry",
+      "first": "Stephen",
+      "last": "Curry",
+      "jersey": "30",
+      "position": {
+       "abbr": "G",
+       "name": "Guard"
+      },
+      "team": {
+       "id": "9",
+       "abbr": "GS",
+       "name": "Golden State Warriors",
+       "shortName": "Warriors",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+       "color": "fdb927",
+       "altColor": "1d428a",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png",
+      "heightIn": 74,
+      "weightLb": 185,
+      "age": 38,
+      "birthPlace": "Akron, OH",
+      "college": "Davidson",
+      "draft": {
+       "year": 2009,
+       "round": 1,
+       "pick": 7
+      },
+      "experience": "18th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 27.8,
+       "reb": 3.7,
+       "ast": 3.9,
+       "fg": 50
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 10,
+       "min": 26.3,
+       "pts": 27.8,
+       "reb": 3.7,
+       "ast": 3.9,
+       "stl": 0.9,
+       "blk": 0.1,
+       "fg": 50,
+       "tp": 45.7,
+       "ft": 98.7,
+       "tov": 1.7
+      },
+      "career": {
+       "gp": 1079,
+       "min": 33.9,
+       "pts": 24.8,
+       "reb": 4.6,
+       "ast": 6.3,
+       "stl": 1.5,
+       "blk": 0.3,
+       "fg": 47.1,
+       "tp": 42.2,
+       "ft": 91.3,
+       "tov": 3.1
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "1966",
+      "name": "LeBron James",
+      "first": "LeBron",
+      "last": "James",
+      "jersey": "23",
+      "position": {
+       "abbr": "F",
+       "name": "Forward"
+      },
+      "team": {
+       "id": "20",
+       "abbr": "PHI",
+       "name": "Philadelphia 76ers",
+       "shortName": "76ers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+       "color": "1d428a",
+       "altColor": "e01234",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/1966.png",
+      "heightIn": 81,
+      "weightLb": 250,
+      "age": 41,
+      "birthPlace": "Akron, OH",
+      "college": null,
+      "draft": {
+       "year": 2003,
+       "round": 1,
+       "pick": 1
+      },
+      "experience": "24th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 16.571428,
+       "reb": 6.714286,
+       "ast": 6.5,
+       "fg": 47.54100036621094
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 14,
+       "min": 32.5,
+       "pts": 16.6,
+       "reb": 6.7,
+       "ast": 6.5,
+       "stl": 1.1,
+       "blk": 0.6,
+       "fg": 47.5,
+       "tp": 27.5,
+       "ft": 74.6,
+       "tov": 2.3
+      },
+      "career": {
+       "gp": 1636,
+       "min": 37.6,
+       "pts": 26.7,
+       "reb": 7.5,
+       "ast": 7.4,
+       "stl": 1.5,
+       "blk": 0.7,
+       "fg": 50.6,
+       "tp": 34.8,
+       "ft": 73.7,
+       "tov": 3.5
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "5104157",
+      "name": "Victor Wembanyama",
+      "first": "Victor",
+      "last": "Wembanyama",
+      "jersey": "1",
+      "position": {
+       "abbr": "F",
+       "name": "Forward"
+      },
+      "team": {
+       "id": "24",
+       "abbr": "SA",
+       "name": "San Antonio Spurs",
+       "shortName": "Spurs",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+       "color": "000000",
+       "altColor": "c4ced4",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png",
+      "heightIn": 88,
+      "weightLb": 240,
+      "age": 22,
+      "birthPlace": "Paris, France",
+      "college": null,
+      "draft": {
+       "year": 2023,
+       "round": 1,
+       "pick": 1
+      },
+      "experience": "4th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 29.882353,
+       "reb": 12.294118,
+       "ast": 3.1764705,
+       "fg": 54.108001708984375
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 17,
+       "min": 30.3,
+       "pts": 29.9,
+       "reb": 12.3,
+       "ast": 3.2,
+       "stl": 1.3,
+       "blk": 3.9,
+       "fg": 54.1,
+       "tp": 31.5,
+       "ft": 78.4,
+       "tov": 2.2
+      },
+      "career": {
+       "gp": 198,
+       "min": 30.4,
+       "pts": 24,
+       "reb": 11.1,
+       "ast": 3.5,
+       "stl": 1.2,
+       "blk": 3.5,
+       "fg": 49,
+       "tp": 33.9,
+       "ft": 81.4,
+       "tov": 3
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "4065648",
+      "name": "Jayson Tatum",
+      "first": "Jayson",
+      "last": "Tatum",
+      "jersey": "0",
+      "position": {
+       "abbr": "F",
+       "name": "Forward"
+      },
+      "team": {
+       "id": "2",
+       "abbr": "BOS",
+       "name": "Boston Celtics",
+       "shortName": "Celtics",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+       "color": "008348",
+       "altColor": "ffffff",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
+      "heightIn": 80,
+      "weightLb": 224,
+      "age": 28,
+      "birthPlace": "Saint Louis, MO",
+      "college": "Duke",
+      "draft": {
+       "year": 2017,
+       "round": 1,
+       "pick": 3
+      },
+      "experience": "10th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 27.3125,
+       "reb": 6.8125,
+       "ast": 6.8125,
+       "fg": 43.301998138427734
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 16,
+       "min": 34.5,
+       "pts": 27.3,
+       "reb": 6.8,
+       "ast": 6.8,
+       "stl": 0.8,
+       "blk": 0.8,
+       "fg": 43.3,
+       "tp": 34.3,
+       "ft": 84.2,
+       "tov": 3.2
+      },
+      "career": {
+       "gp": 617,
+       "min": 34.5,
+       "pts": 23.6,
+       "reb": 7.4,
+       "ast": 3.9,
+       "stl": 1.1,
+       "blk": 0.6,
+       "fg": 45.7,
+       "tp": 36.8,
+       "ft": 84,
+       "tov": 2.4
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "4594268",
+      "name": "Anthony Edwards",
+      "first": "Anthony",
+      "last": "Edwards",
+      "jersey": "5",
+      "position": {
+       "abbr": "G",
+       "name": "Guard"
+      },
+      "team": {
+       "id": "16",
+       "abbr": "MIN",
+       "name": "Minnesota Timberwolves",
+       "shortName": "Timberwolves",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+       "color": "266092",
+       "altColor": "79bc43",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4594268.png",
+      "heightIn": 76,
+      "weightLb": 225,
+      "age": 25,
+      "birthPlace": "Atlanta, GA",
+      "college": "Georgia",
+      "draft": {
+       "year": 2020,
+       "round": 1,
+       "pick": 1
+      },
+      "experience": "7th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 33.25,
+       "reb": 4.75,
+       "ast": 3.5,
+       "fg": 48.07699966430664
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 4,
+       "min": 33.8,
+       "pts": 33.3,
+       "reb": 4.8,
+       "ast": 3.5,
+       "stl": 2,
+       "blk": 0.8,
+       "fg": 48.1,
+       "tp": 40,
+       "ft": 75,
+       "tov": 3.5
+      },
+      "career": {
+       "gp": 446,
+       "min": 34.8,
+       "pts": 24.6,
+       "reb": 5.2,
+       "ast": 4.1,
+       "stl": 1.3,
+       "blk": 0.6,
+       "fg": 45.3,
+       "tp": 37,
+       "ft": 80.2,
+       "tov": 2.9
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "3202",
+      "name": "Kevin Durant",
+      "first": "Kevin",
+      "last": "Durant",
+      "jersey": "7",
+      "position": {
+       "abbr": "F",
+       "name": "Forward"
+      },
+      "team": {
+       "id": "10",
+       "abbr": "HOU",
+       "name": "Houston Rockets",
+       "shortName": "Rockets",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+       "color": "ce0e2d",
+       "altColor": "000000",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3202.png",
+      "heightIn": 83,
+      "weightLb": 240,
+      "age": 38,
+      "birthPlace": "Suitland, MD",
+      "college": "Texas",
+      "draft": {
+       "year": 2007,
+       "round": 1,
+       "pick": 2
+      },
+      "experience": "20th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 21.61111,
+       "reb": 5.388889,
+       "ast": 3.7777777,
+       "fg": 51.0369987487793
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 18,
+       "min": 33.4,
+       "pts": 21.6,
+       "reb": 5.4,
+       "ast": 3.8,
+       "stl": 0.4,
+       "blk": 0.9,
+       "fg": 51,
+       "tp": 42.3,
+       "ft": 88.3,
+       "tov": 2.8
+      },
+      "career": {
+       "gp": 1219,
+       "min": 36.7,
+       "pts": 27.1,
+       "reb": 6.9,
+       "ast": 4.4,
+       "stl": 1,
+       "blk": 1.1,
+       "fg": 50.3,
+       "tp": 39.2,
+       "ft": 88.2,
+       "tov": 3.2
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "3934672",
+      "name": "Jalen Brunson",
+      "first": "Jalen",
+      "last": "Brunson",
+      "jersey": "11",
+      "position": {
+       "abbr": "G",
+       "name": "Guard"
+      },
+      "team": {
+       "id": "18",
+       "abbr": "NY",
+       "name": "New York Knicks",
+       "shortName": "Knicks",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+       "color": "1d428a",
+       "altColor": "f58426",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
+      "heightIn": 74,
+      "weightLb": 190,
+      "age": 30,
+      "birthPlace": "New Brunswick, NJ",
+      "college": "Villanova",
+      "draft": {
+       "year": 2018,
+       "round": 2,
+       "pick": 33
+      },
+      "experience": "9th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 26.529411,
+       "reb": 3.1176472,
+       "ast": 5.9411764,
+       "fg": 43.6619987487793
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 17,
+       "min": 34.4,
+       "pts": 26.5,
+       "reb": 3.1,
+       "ast": 5.9,
+       "stl": 0.8,
+       "blk": 0.3,
+       "fg": 43.7,
+       "tp": 40.5,
+       "ft": 80.4,
+       "tov": 2
+      },
+      "career": {
+       "gp": 578,
+       "min": 30.1,
+       "pts": 19.4,
+       "reb": 3.2,
+       "ast": 5.3,
+       "stl": 0.7,
+       "blk": 0.1,
+       "fg": 48.3,
+       "tp": 38.6,
+       "ft": 82.5,
+       "tov": 1.8
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "4432166",
+      "name": "Cade Cunningham",
+      "first": "Cade",
+      "last": "Cunningham",
+      "jersey": "2",
+      "position": {
+       "abbr": "G",
+       "name": "Guard"
+      },
+      "team": {
+       "id": "8",
+       "abbr": "DET",
+       "name": "Detroit Pistons",
+       "shortName": "Pistons",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+       "color": "1d428a",
+       "altColor": "c8102e",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432166.png",
+      "heightIn": 78,
+      "weightLb": 220,
+      "age": 25,
+      "birthPlace": "Arlington, TX",
+      "college": "Oklahoma State",
+      "draft": {
+       "year": 2021,
+       "round": 1,
+       "pick": 1
+      },
+      "experience": "6th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 24.2,
+       "reb": 5.0666666,
+       "ast": 8.333333,
+       "fg": 46.71500015258789
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 15,
+       "min": 34.8,
+       "pts": 24.2,
+       "reb": 5.1,
+       "ast": 8.3,
+       "stl": 1.3,
+       "blk": 0.9,
+       "fg": 46.7,
+       "tp": 31.5,
+       "ft": 83,
+       "tov": 3.3
+      },
+      "career": {
+       "gp": 287,
+       "min": 33.8,
+       "pts": 22.6,
+       "reb": 5.4,
+       "ast": 8,
+       "stl": 1.1,
+       "blk": 0.7,
+       "fg": 45,
+       "tp": 33.8,
+       "ft": 83.9,
+       "tov": 3.8
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "3136193",
+      "name": "Devin Booker",
+      "first": "Devin",
+      "last": "Booker",
+      "jersey": "15",
+      "position": {
+       "abbr": "G",
+       "name": "Guard"
+      },
+      "team": {
+       "id": "21",
+       "abbr": "PHX",
+       "name": "Phoenix Suns",
+       "shortName": "Suns",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
+       "color": "29127a",
+       "altColor": "e56020",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3136193.png",
+      "heightIn": 77,
+      "weightLb": 206,
+      "age": 30,
+      "birthPlace": "Grand Rapids, MI",
+      "college": "Kentucky",
+      "draft": {
+       "year": 2015,
+       "round": 1,
+       "pick": 13
+      },
+      "experience": "12th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 24.5,
+       "reb": 2.8125,
+       "ast": 5.4375,
+       "fg": 47.018001556396484
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 16,
+       "min": 34.5,
+       "pts": 24.5,
+       "reb": 2.8,
+       "ast": 5.4,
+       "stl": 1.2,
+       "blk": 0.3,
+       "fg": 47,
+       "tp": 33.7,
+       "ft": 92.2,
+       "tov": 2.4
+      },
+      "career": {
+       "gp": 753,
+       "min": 34.3,
+       "pts": 24.6,
+       "reb": 4,
+       "ast": 5.3,
+       "stl": 0.9,
+       "blk": 0.3,
+       "fg": 46.3,
+       "tp": 35.2,
+       "ft": 87.4,
+       "tov": 3
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "4432573",
+      "name": "Paolo Banchero",
+      "first": "Paolo",
+      "last": "Banchero",
+      "jersey": "5",
+      "position": {
+       "abbr": "F",
+       "name": "Forward"
+      },
+      "team": {
+       "id": "19",
+       "abbr": "ORL",
+       "name": "Orlando Magic",
+       "shortName": "Magic",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+       "color": "0150b5",
+       "altColor": "9ca0a3",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432573.png",
+      "heightIn": 82,
+      "weightLb": 250,
+      "age": 24,
+      "birthPlace": "Seattle, WA",
+      "college": "Duke",
+      "draft": {
+       "year": 2022,
+       "round": 1,
+       "pick": 1
+      },
+      "experience": "5th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 24.5,
+       "reb": 6.5,
+       "ast": 7.5,
+       "fg": 69.56500244140625
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 2,
+       "min": 34,
+       "pts": 24.5,
+       "reb": 6.5,
+       "ast": 7.5,
+       "stl": 1,
+       "blk": 0,
+       "fg": 69.6,
+       "tp": 50,
+       "ft": 70,
+       "tov": 4
+      },
+      "career": {
+       "gp": 272,
+       "min": 34.5,
+       "pts": 22.4,
+       "reb": 7.4,
+       "ast": 4.8,
+       "stl": 0.8,
+       "blk": 0.6,
+       "fg": 45,
+       "tp": 31.8,
+       "ft": 74.2,
+       "tov": 3
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "3908809",
+      "name": "Donovan Mitchell",
+      "first": "Donovan",
+      "last": "Mitchell",
+      "jersey": "45",
+      "position": {
+       "abbr": "G",
+       "name": "Guard"
+      },
+      "team": {
+       "id": "5",
+       "abbr": "CLE",
+       "name": "Cleveland Cavaliers",
+       "shortName": "Cavaliers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+       "color": "860038",
+       "altColor": "bc945c",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png",
+      "heightIn": 74,
+      "weightLb": 215,
+      "age": 30,
+      "birthPlace": "Greenwich, CT",
+      "college": "Louisville",
+      "draft": {
+       "year": 2017,
+       "round": 1,
+       "pick": 13
+      },
+      "experience": "10th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 24.705883,
+       "reb": 4.5882354,
+       "ast": 5.1764708,
+       "fg": 49.50199890136719
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 17,
+       "min": 33.4,
+       "pts": 24.7,
+       "reb": 4.6,
+       "ast": 5.2,
+       "stl": 1.2,
+       "blk": 0.5,
+       "fg": 49.5,
+       "tp": 35.5,
+       "ft": 80.4,
+       "tov": 2.9
+      },
+      "career": {
+       "gp": 626,
+       "min": 33.8,
+       "pts": 25.1,
+       "reb": 4.3,
+       "ast": 4.8,
+       "stl": 1.4,
+       "blk": 0.3,
+       "fg": 45.4,
+       "tp": 36.6,
+       "ft": 84.3,
+       "tov": 2.7
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "3136195",
+      "name": "Karl-Anthony Towns",
+      "first": "Karl-Anthony",
+      "last": "Towns",
+      "jersey": "32",
+      "position": {
+       "abbr": "C",
+       "name": "Center"
+      },
+      "team": {
+       "id": "18",
+       "abbr": "NY",
+       "name": "New York Knicks",
+       "shortName": "Knicks",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+       "color": "1d428a",
+       "altColor": "f58426",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3136195.png",
+      "heightIn": 84,
+      "weightLb": 248,
+      "age": 31,
+      "birthPlace": "Edison, NJ",
+      "college": "Kentucky",
+      "draft": {
+       "year": 2015,
+       "round": 1,
+       "pick": 1
+      },
+      "experience": "12th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 21.8125,
+       "reb": 13.875,
+       "ast": 4,
+       "fg": 54.310001373291016
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 16,
+       "min": 32.6,
+       "pts": 21.8,
+       "reb": 13.9,
+       "ast": 4,
+       "stl": 1,
+       "blk": 0.7,
+       "fg": 54.3,
+       "tp": 41.5,
+       "ft": 75.9,
+       "tov": 3
+      },
+      "career": {
+       "gp": 736,
+       "min": 33.7,
+       "pts": 22.7,
+       "reb": 11.2,
+       "ast": 3.2,
+       "stl": 0.8,
+       "blk": 1.1,
+       "fg": 52.2,
+       "tp": 39.8,
+       "ft": 83.8,
+       "tov": 2.7
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "4277905",
+      "name": "Trae Young",
+      "first": "Trae",
+      "last": "Young",
+      "jersey": "3",
+      "position": {
+       "abbr": "G",
+       "name": "Guard"
+      },
+      "team": {
+       "id": "27",
+       "abbr": "WSH",
+       "name": "Washington Wizards",
+       "shortName": "Wizards",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+       "color": "e31837",
+       "altColor": "002b5c",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277905.png",
+      "heightIn": 74,
+      "weightLb": 164,
+      "age": 28,
+      "birthPlace": "Lubbock, TX",
+      "college": "Oklahoma",
+      "draft": {
+       "year": 2018,
+       "round": 1,
+       "pick": 5
+      },
+      "experience": "9th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 17.052631,
+       "reb": 2.631579,
+       "ast": 8.947369,
+       "fg": 36.75199890136719
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 19,
+       "min": 34.6,
+       "pts": 17.1,
+       "reb": 2.6,
+       "ast": 8.9,
+       "stl": 1.3,
+       "blk": 0.1,
+       "fg": 36.8,
+       "tp": 32.8,
+       "ft": 86.3,
+       "tov": 2.8
+      },
+      "career": {
+       "gp": 517,
+       "min": 34.2,
+       "pts": 24.8,
+       "reb": 3.4,
+       "ast": 9.7,
+       "stl": 1.1,
+       "blk": 0.2,
+       "fg": 43.1,
+       "tp": 35.1,
+       "ft": 87.2,
+       "tov": 4.1
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "4432816",
+      "name": "LaMelo Ball",
+      "first": "LaMelo",
+      "last": "Ball",
+      "jersey": "1",
+      "position": {
+       "abbr": "G",
+       "name": "Guard"
+      },
+      "team": {
+       "id": "16",
+       "abbr": "MIN",
+       "name": "Minnesota Timberwolves",
+       "shortName": "Timberwolves",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
+       "color": "266092",
+       "altColor": "79bc43",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432816.png",
+      "heightIn": 79,
+      "weightLb": 180,
+      "age": 25,
+      "birthPlace": "Chino Hills, CA",
+      "college": null,
+      "draft": {
+       "year": 2020,
+       "round": 1,
+       "pick": 3
+      },
+      "experience": "7th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 17.222221,
+       "reb": 4.2222223,
+       "ast": 5.611111,
+       "fg": 40.808998107910156
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 18,
+       "min": 28.3,
+       "pts": 17.2,
+       "reb": 4.2,
+       "ast": 5.6,
+       "stl": 1.7,
+       "blk": 0.2,
+       "fg": 40.8,
+       "tp": 34.9,
+       "ft": 76.9,
+       "tov": 3.3
+      },
+      "career": {
+       "gp": 321,
+       "min": 30.8,
+       "pts": 20.6,
+       "reb": 5.6,
+       "ast": 7.2,
+       "stl": 1.4,
+       "blk": 0.3,
+       "fg": 41.7,
+       "tp": 36.4,
+       "ft": 84.5,
+       "tov": 3.2
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "3059318",
+      "name": "Joel Embiid",
+      "first": "Joel",
+      "last": "Embiid",
+      "jersey": "21",
+      "position": {
+       "abbr": "C",
+       "name": "Center"
+      },
+      "team": {
+       "id": "20",
+       "abbr": "PHI",
+       "name": "Philadelphia 76ers",
+       "shortName": "76ers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+       "color": "1d428a",
+       "altColor": "e01234",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3059318.png",
+      "heightIn": 84,
+      "weightLb": 270,
+      "age": 32,
+      "birthPlace": "Yaounde, Cameroon",
+      "college": "Kansas",
+      "draft": {
+       "year": 2014,
+       "round": 1,
+       "pick": 3
+      },
+      "experience": "11th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 20.428572,
+       "reb": 8.928572,
+       "ast": 4.142857,
+       "fg": 40
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 14,
+       "min": 32.1,
+       "pts": 20.4,
+       "reb": 8.9,
+       "ast": 4.1,
+       "stl": 0.8,
+       "blk": 1,
+       "fg": 40,
+       "tp": 14.3,
+       "ft": 88.1,
+       "tov": 2.8
+      },
+      "career": {
+       "gp": 504,
+       "min": 31.9,
+       "pts": 27.4,
+       "reb": 10.7,
+       "ast": 3.7,
+       "stl": 0.9,
+       "blk": 1.6,
+       "fg": 49.8,
+       "tp": 33.4,
+       "ft": 83.1,
+       "tov": 3.4
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "4279888",
+      "name": "Ja Morant",
+      "first": "Ja",
+      "last": "Morant",
+      "jersey": "1",
+      "position": {
+       "abbr": "G",
+       "name": "Guard"
+      },
+      "team": {
+       "id": "22",
+       "abbr": "POR",
+       "name": "Portland Trail Blazers",
+       "shortName": "Trail Blazers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+       "color": "e03a3e",
+       "altColor": "000000",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
+      "heightIn": 74,
+      "weightLb": 174,
+      "age": 27,
+      "birthPlace": "Dalzell, SC",
+      "college": "Murray State",
+      "draft": {
+       "year": 2019,
+       "round": 1,
+       "pick": 2
+      },
+      "experience": "8th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 15.75,
+       "reb": 2.5,
+       "ast": 5.5,
+       "fg": 54.16699981689453
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 4,
+       "min": 25.8,
+       "pts": 15.8,
+       "reb": 2.5,
+       "ast": 5.5,
+       "stl": 1,
+       "blk": 0,
+       "fg": 54.2,
+       "tp": 42.9,
+       "ft": 83.3,
+       "tov": 1.3
+      },
+      "career": {
+       "gp": 331,
+       "min": 31.6,
+       "pts": 22.3,
+       "reb": 4.6,
+       "ast": 7.4,
+       "stl": 1,
+       "blk": 0.3,
+       "fg": 46.6,
+       "tp": 31.3,
+       "ft": 77.4,
+       "tov": 3.4
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "6450",
+      "name": "Kawhi Leonard",
+      "first": "Kawhi",
+      "last": "Leonard",
+      "jersey": "2",
+      "position": {
+       "abbr": "F",
+       "name": "Forward"
+      },
+      "team": {
+       "id": "28",
+       "abbr": "TOR",
+       "name": "Toronto Raptors",
+       "shortName": "Raptors",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
+       "color": "d91244",
+       "altColor": "000000",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/6450.png",
+      "heightIn": 78,
+      "weightLb": 225,
+      "age": 35,
+      "birthPlace": "Los Angeles, CA",
+      "college": "San Diego State",
+      "draft": {
+       "year": 2011,
+       "round": 1,
+       "pick": 15
+      },
+      "experience": "16th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 19.5,
+       "reb": 7.5,
+       "ast": 1.5,
+       "fg": 32.43199920654297
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 2,
+       "min": 26,
+       "pts": 19.5,
+       "reb": 7.5,
+       "ast": 1.5,
+       "stl": 3.5,
+       "blk": 0.5,
+       "fg": 32.4,
+       "tp": 28.6,
+       "ft": 100,
+       "tov": 2
+      },
+      "career": {
+       "gp": 800,
+       "min": 31.8,
+       "pts": 20.7,
+       "reb": 6.4,
+       "ast": 3.1,
+       "stl": 1.7,
+       "blk": 0.6,
+       "fg": 49.9,
+       "tp": 39.1,
+       "ft": 86.4,
+       "tov": 1.7
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "4593803",
+      "name": "Jalen Williams",
+      "first": "Jalen",
+      "last": "Williams",
+      "jersey": "8",
+      "position": {
+       "abbr": "G",
+       "name": "Guard"
+      },
+      "team": {
+       "id": "25",
+       "abbr": "OKC",
+       "name": "Oklahoma City Thunder",
+       "shortName": "Thunder",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+       "color": "007ac1",
+       "altColor": "ef3b24",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4593803.png",
+      "heightIn": 77,
+      "weightLb": 211,
+      "age": 25,
+      "birthPlace": "Gilbert, AZ",
+      "college": "Santa Clara",
+      "draft": {
+       "year": 2022,
+       "round": 1,
+       "pick": 12
+      },
+      "experience": "5th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 13.666667,
+       "reb": 4.6666665,
+       "ast": 3.3333333,
+       "fg": 38.46200180053711
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 3,
+       "min": 31.7,
+       "pts": 13.7,
+       "reb": 4.7,
+       "ast": 3.3,
+       "stl": 1.3,
+       "blk": 0.7,
+       "fg": 38.5,
+       "tp": 33.3,
+       "ft": 80,
+       "tov": 1.3
+      },
+      "career": {
+       "gp": 251,
+       "min": 30.9,
+       "pts": 17.9,
+       "reb": 4.6,
+       "ast": 4.4,
+       "stl": 1.3,
+       "blk": 0.5,
+       "fg": 50.8,
+       "tp": 37.4,
+       "ft": 80.8,
+       "tov": 1.8
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "4396993",
+      "name": "Tyrese Haliburton",
+      "first": "Tyrese",
+      "last": "Haliburton",
+      "jersey": "0",
+      "position": {
+       "abbr": "G",
+       "name": "Guard"
+      },
+      "team": {
+       "id": "11",
+       "abbr": "IND",
+       "name": "Indiana Pacers",
+       "shortName": "Pacers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+       "color": "0c2340",
+       "altColor": "ffd520",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4396993.png",
+      "heightIn": 77,
+      "weightLb": 185,
+      "age": 26,
+      "birthPlace": "Oshkosh, WI",
+      "college": "Iowa State",
+      "draft": {
+       "year": 2020,
+       "round": 1,
+       "pick": 12
+      },
+      "experience": "7th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 21.75,
+       "reb": 4.5,
+       "ast": 9.5,
+       "fg": 51.612998962402344
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 4,
+       "min": 33,
+       "pts": 21.8,
+       "reb": 4.5,
+       "ast": 9.5,
+       "stl": 1.3,
+       "blk": 0.8,
+       "fg": 51.6,
+       "tp": 37,
+       "ft": 86.7,
+       "tov": 2.3
+      },
+      "career": {
+       "gp": 337,
+       "min": 33,
+       "pts": 17.6,
+       "reb": 3.7,
+       "ast": 8.9,
+       "stl": 1.5,
+       "blk": 0.6,
+       "fg": 47.8,
+       "tp": 39.2,
+       "ft": 85.5,
+       "tov": 2.1
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "4871144",
+      "name": "Alperen Sengun",
+      "first": "Alperen",
+      "last": "Sengun",
+      "jersey": "28",
+      "position": {
+       "abbr": "C",
+       "name": "Center"
+      },
+      "team": {
+       "id": "10",
+       "abbr": "HOU",
+       "name": "Houston Rockets",
+       "shortName": "Rockets",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
+       "color": "ce0e2d",
+       "altColor": "000000",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png",
+      "heightIn": 83,
+      "weightLb": 243,
+      "age": 24,
+      "birthPlace": "Giresun, Türkiye",
+      "college": null,
+      "draft": {
+       "year": 2021,
+       "round": 1,
+       "pick": 16
+      },
+      "experience": "6th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 21.9375,
+       "reb": 9.1875,
+       "ast": 7,
+       "fg": 55.08499908447265
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 16,
+       "min": 32.9,
+       "pts": 21.9,
+       "reb": 9.2,
+       "ast": 7,
+       "stl": 1,
+       "blk": 0.9,
+       "fg": 55.1,
+       "tp": 50,
+       "ft": 73.5,
+       "tov": 2.8
+      },
+      "career": {
+       "gp": 374,
+       "min": 29.5,
+       "pts": 17.1,
+       "reb": 8.6,
+       "ast": 4.6,
+       "stl": 1,
+       "blk": 0.9,
+       "fg": 52,
+       "tp": 29.4,
+       "ft": 70.1,
+       "tov": 2.6
+      }
+     }
+    },
+    {
+     "athlete": {
+      "id": "4432158",
+      "name": "Evan Mobley",
+      "first": "Evan",
+      "last": "Mobley",
+      "jersey": "4",
+      "position": {
+       "abbr": "C",
+       "name": "Center"
+      },
+      "team": {
+       "id": "5",
+       "abbr": "CLE",
+       "name": "Cleveland Cavaliers",
+       "shortName": "Cavaliers",
+       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+       "color": "860038",
+       "altColor": "bc945c",
+       "tbd": false
+      },
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4432158.png",
+      "heightIn": 83,
+      "weightLb": 215,
+      "age": 25,
+      "birthPlace": "Murrieta, CA",
+      "college": "USC",
+      "draft": {
+       "year": 2021,
+       "round": 1,
+       "pick": 3
+      },
+      "experience": "6th Season",
+      "active": true,
+      "summary": {
+       "label": "2026-27 regular season stats",
+       "pts": 16.916666,
+       "reb": 7.3333335,
+       "ast": 3.5833333,
+       "fg": 55.4739990234375
+      }
+     },
+     "stats": {
+      "season": {
+       "gp": 12,
+       "min": 32,
+       "pts": 16.9,
+       "reb": 7.3,
+       "ast": 3.6,
+       "stl": 0.6,
+       "blk": 1.1,
+       "fg": 55.5,
+       "tp": 47.9,
+       "ft": 62.2,
+       "tov": 1.5
+      },
+      "career": {
+       "gp": 346,
+       "min": 32.4,
+       "pts": 16.7,
+       "reb": 8.9,
+       "ast": 3.1,
+       "stl": 0.8,
+       "blk": 1.6,
+       "fg": 54.8,
+       "tp": 32,
+       "ft": 67.2,
+       "tov": 1.9
+      }
+     }
+    }
+   ],
+   "missing": [
+    "123"
+   ]
+  }
+ },
+ "/api/v1/search?q=curry": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400",
+  "body": [
+   {
+    "id": "3975",
+    "name": "Stephen Curry",
+    "teamAbbr": "GS",
+    "position": "G",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png"
+   },
+   {
+    "id": "2326307",
+    "name": "Seth Curry",
+    "teamAbbr": "GS",
+    "position": "G",
+    "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2326307.png"
+   }
+  ]
+ },
+ "/api/v1/search?q=jaylin": {
+  "status": 502,
+  "cache": "no-store",
+  "body": {
+   "error": "A fonte de dados não respondeu. Tente de novo em instantes."
+  }
+ },
+ "/api/v1/seasons/2026": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800",
+  "body": {
+   "year": 2026,
+   "label": "2025-26",
+   "start": "2025-10-01T07:00Z",
+   "end": "2026-06-27T06:59Z",
+   "phases": [
+    {
+     "id": "1",
+     "slug": "preseason",
+     "name": "Pré-temporada",
+     "start": "2025-10-01T07:00Z",
+     "end": "2025-10-21T06:59Z"
+    },
+    {
+     "id": "2",
+     "slug": "regular",
+     "name": "Temporada regular",
+     "start": "2025-10-21T07:00Z",
+     "end": "2026-04-13T06:59Z"
+    },
+    {
+     "id": "5",
+     "slug": "playin",
+     "name": "Play-in",
+     "start": "2026-04-13T07:00Z",
+     "end": "2026-04-18T06:59Z"
+    },
+    {
+     "id": "3",
+     "slug": "playoffs",
+     "name": "Playoffs",
+     "start": "2026-04-18T07:00Z",
+     "end": "2026-06-27T06:59Z"
+    },
+    {
+     "id": "4",
+     "slug": "offseason",
+     "name": "Entressafra",
+     "start": "2026-06-27T07:00Z",
+     "end": "2026-09-30T06:59Z"
+    }
+   ]
+  }
+ },
+ "/api/v1/seasons/2027": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800",
+  "body": {
+   "year": 2027,
+   "label": "2026-27",
+   "start": "2026-09-30T07:00Z",
+   "end": "2027-06-26T06:59Z",
+   "phases": [
+    {
+     "id": "1",
+     "slug": "preseason",
+     "name": "Pré-temporada",
+     "start": "2026-09-30T07:00Z",
+     "end": "2026-10-20T06:59Z"
+    },
+    {
+     "id": "2",
+     "slug": "regular",
+     "name": "Temporada regular",
+     "start": "2026-10-20T07:00Z",
+     "end": "2027-04-12T06:59Z"
+    },
+    {
+     "id": "5",
+     "slug": "playin",
+     "name": "Play-in",
+     "start": "2027-04-12T07:00Z",
+     "end": "2027-04-17T06:59Z"
+    },
+    {
+     "id": "3",
+     "slug": "playoffs",
+     "name": "Playoffs",
+     "start": "2027-04-17T07:00Z",
+     "end": "2027-06-26T06:59Z"
+    },
+    {
+     "id": "4",
+     "slug": "offseason",
+     "name": "Entressafra",
+     "start": "2027-06-26T07:00Z",
+     "end": "2027-09-30T06:59Z"
+    }
+   ]
+  }
+ },
+ "/api/v1/draft/2026": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800",
+  "body": {
+   "year": 2026,
+   "name": "2026 NBA Draft",
+   "start": "2026-06-24T00:00Z",
+   "end": "2026-06-25T00:00Z",
+   "rounds": 2,
+   "state": "post",
+   "statusText": "Encerrado",
+   "picks": [
+    {
+     "overall": 1,
+     "round": 1,
+     "pick": 1,
+     "team": {
+      "id": "27",
+      "abbr": "WSH",
+      "name": "Washington Wizards",
+      "shortName": "Wizards",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "AJ Dybantsa",
+      "position": "F",
+      "from": "BYU",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5142718.png"
+     },
+     "traded": false,
+     "tradeNote": null
+    },
+    {
+     "overall": 2,
+     "round": 1,
+     "pick": 2,
+     "team": {
+      "id": "26",
+      "abbr": "UTAH",
+      "name": "Utah Jazz",
+      "shortName": "Jazz",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Darryn Peterson",
+      "position": "G",
+      "from": "Kansas",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5041955.png"
+     },
+     "traded": false,
+     "tradeNote": null
+    },
+    {
+     "overall": 3,
+     "round": 1,
+     "pick": 3,
+     "team": {
+      "id": "29",
+      "abbr": "MEM",
+      "name": "Memphis Grizzlies",
+      "shortName": "Grizzlies",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Cameron Boozer",
+      "position": "F",
+      "from": "Duke",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5041935.png"
+     },
+     "traded": false,
+     "tradeNote": null
+    },
+    {
+     "overall": 4,
+     "round": 1,
+     "pick": 4,
+     "team": {
+      "id": "4",
+      "abbr": "CHI",
+      "name": "Chicago Bulls",
+      "shortName": "Bulls",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Caleb Wilson",
+      "position": "F",
+      "from": "North Carolina",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5095151.png"
+     },
+     "traded": false,
+     "tradeNote": null
+    },
+    {
+     "overall": 5,
+     "round": 1,
+     "pick": 5,
+     "team": {
+      "id": "12",
+      "abbr": "LAC",
+      "name": "LA Clippers",
+      "shortName": "Clippers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Keaton Wagler",
+      "position": "G",
+      "from": "Illinois",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5254165.png"
+     },
+     "traded": false,
+     "tradeNote": "via IND"
+    },
+    {
+     "overall": 6,
+     "round": 1,
+     "pick": 6,
+     "team": {
+      "id": "17",
+      "abbr": "BKN",
+      "name": "Brooklyn Nets",
+      "shortName": "Nets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Mikel Brown Jr.",
+      "position": "G",
+      "from": "Louisville",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5101761.png"
+     },
+     "traded": false,
+     "tradeNote": null
+    },
+    {
+     "overall": 7,
+     "round": 1,
+     "pick": 7,
+     "team": {
+      "id": "23",
+      "abbr": "SAC",
+      "name": "Sacramento Kings",
+      "shortName": "Kings",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Darius Acuff Jr.",
+      "position": "G",
+      "from": "Arkansas",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5142620.png"
+     },
+     "traded": false,
+     "tradeNote": null
+    },
+    {
+     "overall": 8,
+     "round": 1,
+     "pick": 8,
+     "team": {
+      "id": "1",
+      "abbr": "ATL",
+      "name": "Atlanta Hawks",
+      "shortName": "Hawks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Kingston Flemings",
+      "position": "G",
+      "from": "Houston",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5149077.png"
+     },
+     "traded": false,
+     "tradeNote": "via NO"
+    },
+    {
+     "overall": 9,
+     "round": 1,
+     "pick": 9,
+     "team": {
+      "id": "6",
+      "abbr": "DAL",
+      "name": "Dallas Mavericks",
+      "shortName": "Mavericks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Morez Johnson Jr.",
+      "position": "F",
+      "from": "Michigan",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4873153.png"
+     },
+     "traded": false,
+     "tradeNote": null
+    },
+    {
+     "overall": 10,
+     "round": 1,
+     "pick": 10,
+     "team": {
+      "id": "15",
+      "abbr": "MIL",
+      "name": "Milwaukee Bucks",
+      "shortName": "Bucks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Brayden Burries",
+      "position": "G",
+      "from": "Arizona",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5082206.png"
+     },
+     "traded": false,
+     "tradeNote": null
+    },
+    {
+     "overall": 11,
+     "round": 1,
+     "pick": 11,
+     "team": {
+      "id": "9",
+      "abbr": "GS",
+      "name": "Golden State Warriors",
+      "shortName": "Warriors",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Yaxel Lendeborg",
+      "position": "F",
+      "from": "Michigan",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5175737.png"
+     },
+     "traded": false,
+     "tradeNote": null
+    },
+    {
+     "overall": 12,
+     "round": 1,
+     "pick": 12,
+     "team": {
+      "id": "25",
+      "abbr": "OKC",
+      "name": "Oklahoma City Thunder",
+      "shortName": "Thunder",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Aday Mara",
+      "position": "C",
+      "from": "Michigan",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174983.png"
+     },
+     "traded": false,
+     "tradeNote": "via LAC"
+    },
+    {
+     "overall": 13,
+     "round": 1,
+     "pick": 13,
+     "team": {
+      "id": "14",
+      "abbr": "MIA",
+      "name": "Miami Heat",
+      "shortName": "Heat",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Nate Ament",
+      "position": "F",
+      "from": "Tennessee",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5164559.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to MIL"
+    },
+    {
+     "overall": 14,
+     "round": 1,
+     "pick": 14,
+     "team": {
+      "id": "30",
+      "abbr": "CHA",
+      "name": "Charlotte Hornets",
+      "shortName": "Hornets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Hannes Steinbach",
+      "position": "F",
+      "from": "Washington",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5281370.png"
+     },
+     "traded": false,
+     "tradeNote": null
+    },
+    {
+     "overall": 15,
+     "round": 1,
+     "pick": 15,
+     "team": {
+      "id": "4",
+      "abbr": "CHI",
+      "name": "Chicago Bulls",
+      "shortName": "Bulls",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Dailyn Swain",
+      "position": "G",
+      "from": "Texas",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4848625.png"
+     },
+     "traded": false,
+     "tradeNote": "via POR"
+    },
+    {
+     "overall": 16,
+     "round": 1,
+     "pick": 16,
+     "team": {
+      "id": "29",
+      "abbr": "MEM",
+      "name": "Memphis Grizzlies",
+      "shortName": "Grizzlies",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Bennett Stirtz",
+      "position": "G",
+      "from": "Iowa",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5241364.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to OKC"
+    },
+    {
+     "overall": 17,
+     "round": 1,
+     "pick": 17,
+     "team": {
+      "id": "25",
+      "abbr": "OKC",
+      "name": "Oklahoma City Thunder",
+      "shortName": "Thunder",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Ebuka Okorie",
+      "position": "G",
+      "from": "Stanford",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5258459.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to DET via MEM"
+    },
+    {
+     "overall": 18,
+     "round": 1,
+     "pick": 18,
+     "team": {
+      "id": "30",
+      "abbr": "CHA",
+      "name": "Charlotte Hornets",
+      "shortName": "Hornets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Christian Anderson Jr.",
+      "position": "G",
+      "from": "Texas Tech",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5060701.png"
+     },
+     "traded": false,
+     "tradeNote": "from ORL via PHX"
+    },
+    {
+     "overall": 19,
+     "round": 1,
+     "pick": 19,
+     "team": {
+      "id": "28",
+      "abbr": "TOR",
+      "name": "Toronto Raptors",
+      "shortName": "Raptors",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Allen Graves",
+      "position": "F",
+      "from": "Santa Clara",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5149115.png"
+     },
+     "traded": false,
+     "tradeNote": null
+    },
+    {
+     "overall": 20,
+     "round": 1,
+     "pick": 20,
+     "team": {
+      "id": "24",
+      "abbr": "SA",
+      "name": "San Antonio Spurs",
+      "shortName": "Spurs",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Jayden Quaintance",
+      "position": "F",
+      "from": "Kentucky",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5101845.png"
+     },
+     "traded": false,
+     "tradeNote": "via ATL"
+    },
+    {
+     "overall": 21,
+     "round": 1,
+     "pick": 21,
+     "team": {
+      "id": "8",
+      "abbr": "DET",
+      "name": "Detroit Pistons",
+      "shortName": "Pistons",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Karim Lopez",
+      "position": "F",
+      "from": "Mexico",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5231919.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to MEM"
+    },
+    {
+     "overall": 22,
+     "round": 1,
+     "pick": 22,
+     "team": {
+      "id": "20",
+      "abbr": "PHI",
+      "name": "Philadelphia 76ers",
+      "shortName": "76ers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Labaron Philon Jr.",
+      "position": "G",
+      "from": "Alabama",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4873090.png"
+     },
+     "traded": false,
+     "tradeNote": "from HOU via OKC"
+    },
+    {
+     "overall": 23,
+     "round": 1,
+     "pick": 23,
+     "team": {
+      "id": "1",
+      "abbr": "ATL",
+      "name": "Atlanta Hawks",
+      "shortName": "Hawks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Zuby Ejiofor",
+      "position": "F",
+      "from": "St John's",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5106262.png"
+     },
+     "traded": false,
+     "tradeNote": "via CLE"
+    },
+    {
+     "overall": 24,
+     "round": 1,
+     "pick": 24,
+     "team": {
+      "id": "18",
+      "abbr": "NY",
+      "name": "New York Knicks",
+      "shortName": "Knicks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Cameron Carr",
+      "position": "G",
+      "from": "Baylor",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5113969.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to LAL"
+    },
+    {
+     "overall": 25,
+     "round": 1,
+     "pick": 25,
+     "team": {
+      "id": "13",
+      "abbr": "LAL",
+      "name": "Los Angeles Lakers",
+      "shortName": "Lakers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Sergio De Larrea",
+      "position": "G",
+      "from": "Spain",
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5279129.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to DAL via NYK"
+    },
+    {
+     "overall": 26,
+     "round": 1,
+     "pick": 26,
+     "team": {
+      "id": "7",
+      "abbr": "DEN",
+      "name": "Denver Nuggets",
+      "shortName": "Nuggets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Tarris Reed Jr.",
+      "position": "C",
+      "from": "UConn",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5105809.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to SA"
+    },
+    {
+     "overall": 27,
+     "round": 1,
+     "pick": 27,
+     "team": {
+      "id": "2",
+      "abbr": "BOS",
+      "name": "Boston Celtics",
+      "shortName": "Celtics",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Chris Cenac Jr.",
+      "position": "F",
+      "from": "Houston",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5142621.png"
+     },
+     "traded": false,
+     "tradeNote": null
+    },
+    {
+     "overall": 28,
+     "round": 1,
+     "pick": 28,
+     "team": {
+      "id": "16",
+      "abbr": "MIN",
+      "name": "Minnesota Timberwolves",
+      "shortName": "Timberwolves",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Joshua Jefferson",
+      "position": "F",
+      "from": "Iowa State",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4870564.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to BKN"
+    },
+    {
+     "overall": 29,
+     "round": 1,
+     "pick": 29,
+     "team": {
+      "id": "5",
+      "abbr": "CLE",
+      "name": "Cleveland Cavaliers",
+      "shortName": "Cavaliers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Alex Karaban",
+      "position": "F",
+      "from": "UConn",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4917149.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to SAC"
+    },
+    {
+     "overall": 30,
+     "round": 1,
+     "pick": 30,
+     "team": {
+      "id": "6",
+      "abbr": "DAL",
+      "name": "Dallas Mavericks",
+      "shortName": "Mavericks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Koa Peat",
+      "position": "F",
+      "from": "Arizona",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5041953.png"
+     },
+     "traded": false,
+     "tradeNote": "Traded to PHX via NYK"
+    },
+    {
+     "overall": 31,
+     "round": 2,
+     "pick": 1,
+     "team": {
+      "id": "18",
+      "abbr": "NY",
+      "name": "New York Knicks",
+      "shortName": "Knicks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Bruce Thornton",
+      "position": "G",
+      "from": "Ohio State",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5105837.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to HOU"
+    },
+    {
+     "overall": 32,
+     "round": 2,
+     "pick": 2,
+     "team": {
+      "id": "29",
+      "abbr": "MEM",
+      "name": "Memphis Grizzlies",
+      "shortName": "Grizzlies",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Richie Saunders",
+      "position": "G",
+      "from": "BYU",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5105462.png"
+     },
+     "traded": false,
+     "tradeNote": "from IND via MIL"
+    },
+    {
+     "overall": 33,
+     "round": 2,
+     "pick": 3,
+     "team": {
+      "id": "17",
+      "abbr": "BKN",
+      "name": "Brooklyn Nets",
+      "shortName": "Nets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Isaiah Evans",
+      "position": "G",
+      "from": "Duke",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5061585.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to MIN"
+    },
+    {
+     "overall": 34,
+     "round": 2,
+     "pick": 4,
+     "team": {
+      "id": "23",
+      "abbr": "SAC",
+      "name": "Sacramento Kings",
+      "shortName": "Kings",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Meleek Thomas",
+      "position": "G",
+      "from": "Arkansas",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5041951.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to CLE"
+    },
+    {
+     "overall": 35,
+     "round": 2,
+     "pick": 5,
+     "team": {
+      "id": "24",
+      "abbr": "SA",
+      "name": "San Antonio Spurs",
+      "shortName": "Spurs",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Trevon Brazile",
+      "position": "F",
+      "from": "Arkansas",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4698719.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to DEN"
+    },
+    {
+     "overall": 36,
+     "round": 2,
+     "pick": 6,
+     "team": {
+      "id": "12",
+      "abbr": "LAC",
+      "name": "LA Clippers",
+      "shortName": "Clippers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Baba Miller",
+      "position": "F",
+      "from": "Cincinnati",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5075626.png"
+     },
+     "traded": false,
+     "tradeNote": "from MEM via ATL and UTA"
+    },
+    {
+     "overall": 37,
+     "round": 2,
+     "pick": 7,
+     "team": {
+      "id": "25",
+      "abbr": "OKC",
+      "name": "Oklahoma City Thunder",
+      "shortName": "Thunder",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Ryan Conwell",
+      "position": "G",
+      "from": "Louisville",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5107157.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to MIA"
+    },
+    {
+     "overall": 38,
+     "round": 2,
+     "pick": 8,
+     "team": {
+      "id": "4",
+      "abbr": "CHI",
+      "name": "Chicago Bulls",
+      "shortName": "Bulls",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Braden Smith",
+      "position": "G",
+      "from": "Purdue",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5105854.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to IND"
+    },
+    {
+     "overall": 39,
+     "round": 2,
+     "pick": 9,
+     "team": {
+      "id": "10",
+      "abbr": "HOU",
+      "name": "Houston Rockets",
+      "shortName": "Rockets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Jack Kayil",
+      "position": "G",
+      "from": "Germany",
+      "headshot": null
+     },
+     "traded": true,
+     "tradeNote": "Traded to NYK"
+    },
+    {
+     "overall": 40,
+     "round": 2,
+     "pick": 10,
+     "team": {
+      "id": "2",
+      "abbr": "BOS",
+      "name": "Boston Celtics",
+      "shortName": "Celtics",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Dillon Mitchell",
+      "position": "F",
+      "from": "St John's",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5106283.png"
+     },
+     "traded": false,
+     "tradeNote": "from MIL via ORL"
+    },
+    {
+     "overall": 41,
+     "round": 2,
+     "pick": 11,
+     "team": {
+      "id": "14",
+      "abbr": "MIA",
+      "name": "Miami Heat",
+      "shortName": "Heat",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Otega Oweh",
+      "position": "G",
+      "from": "Kentucky",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5106270.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to OKC"
+    },
+    {
+     "overall": 42,
+     "round": 2,
+     "pick": 12,
+     "team": {
+      "id": "24",
+      "abbr": "SA",
+      "name": "San Antonio Spurs",
+      "shortName": "Spurs",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Ja'Kobi Gillespie",
+      "position": "G",
+      "from": "Tennessee",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5107968.png"
+     },
+     "traded": false,
+     "tradeNote": "from POR via NO"
+    },
+    {
+     "overall": 43,
+     "round": 2,
+     "pick": 13,
+     "team": {
+      "id": "17",
+      "abbr": "BKN",
+      "name": "Brooklyn Nets",
+      "shortName": "Nets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Tyler Bilodeau",
+      "position": "F",
+      "from": "UCLA",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5105626.png"
+     },
+     "traded": false,
+     "tradeNote": "from LAC via HOU"
+    },
+    {
+     "overall": 44,
+     "round": 2,
+     "pick": 14,
+     "team": {
+      "id": "24",
+      "abbr": "SA",
+      "name": "San Antonio Spurs",
+      "shortName": "Spurs",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Maliq Brown",
+      "position": "F",
+      "from": "Duke",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5105337.png"
+     },
+     "traded": false,
+     "tradeNote": "from MIA via IND"
+    },
+    {
+     "overall": 45,
+     "round": 2,
+     "pick": 15,
+     "team": {
+      "id": "23",
+      "abbr": "SAC",
+      "name": "Sacramento Kings",
+      "shortName": "Kings",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Emanuel Sharp",
+      "position": "G",
+      "from": "Houston",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5106058.png"
+     },
+     "traded": false,
+     "tradeNote": "from CHA via SA, ATL and NYK"
+    },
+    {
+     "overall": 46,
+     "round": 2,
+     "pick": 16,
+     "team": {
+      "id": "19",
+      "abbr": "ORL",
+      "name": "Orlando Magic",
+      "shortName": "Magic",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Felix Okpara",
+      "position": "F",
+      "from": "Tennessee",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5105841.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to WSH"
+    },
+    {
+     "overall": 47,
+     "round": 2,
+     "pick": 17,
+     "team": {
+      "id": "21",
+      "abbr": "PHX",
+      "name": "Phoenix Suns",
+      "shortName": "Suns",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Tyler Nickel",
+      "position": "F",
+      "from": "Vanderbilt",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4838721.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to NYK"
+    },
+    {
+     "overall": 48,
+     "round": 2,
+     "pick": 18,
+     "team": {
+      "id": "6",
+      "abbr": "DAL",
+      "name": "Dallas Mavericks",
+      "shortName": "Mavericks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Tobi Lawal",
+      "position": "F",
+      "from": "Virginia Tech",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5106040.png"
+     },
+     "traded": false,
+     "tradeNote": "from PHX via WSH"
+    },
+    {
+     "overall": 49,
+     "round": 2,
+     "pick": 19,
+     "team": {
+      "id": "7",
+      "abbr": "DEN",
+      "name": "Denver Nuggets",
+      "shortName": "Nuggets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Bryce Hopkins",
+      "position": "F",
+      "from": "St John's",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4565698.png"
+     },
+     "traded": false,
+     "tradeNote": "from ATL via BKN and GS"
+    },
+    {
+     "overall": 50,
+     "round": 2,
+     "pick": 20,
+     "team": {
+      "id": "28",
+      "abbr": "TOR",
+      "name": "Toronto Raptors",
+      "shortName": "Raptors",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Jaden Bradley",
+      "position": "G",
+      "from": "Arizona",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4432737.png"
+     },
+     "traded": false,
+     "tradeNote": null
+    },
+    {
+     "overall": 51,
+     "round": 2,
+     "pick": 21,
+     "team": {
+      "id": "27",
+      "abbr": "WSH",
+      "name": "Washington Wizards",
+      "shortName": "Wizards",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Izaiyah Nelson",
+      "position": "F",
+      "from": "South Florida",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5107251.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to ORL"
+    },
+    {
+     "overall": 52,
+     "round": 2,
+     "pick": 22,
+     "team": {
+      "id": "12",
+      "abbr": "LAC",
+      "name": "LA Clippers",
+      "shortName": "Clippers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Henri Veesaar",
+      "position": "C",
+      "from": "North Carolina",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5105571.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to ATL"
+    },
+    {
+     "overall": 53,
+     "round": 2,
+     "pick": 23,
+     "team": {
+      "id": "10",
+      "abbr": "HOU",
+      "name": "Houston Rockets",
+      "shortName": "Rockets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Ugonna Onyenso",
+      "position": "C",
+      "from": "Virginia",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5037878.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to DET via NYK"
+    },
+    {
+     "overall": 54,
+     "round": 2,
+     "pick": 24,
+     "team": {
+      "id": "9",
+      "abbr": "GS",
+      "name": "Golden State Warriors",
+      "shortName": "Warriors",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Lajae Jones",
+      "position": "G",
+      "from": "Florida St",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5108969.png"
+     },
+     "traded": false,
+     "tradeNote": "from LAL via TOR, MIA and CLE"
+    },
+    {
+     "overall": 55,
+     "round": 2,
+     "pick": 25,
+     "team": {
+      "id": "18",
+      "abbr": "NY",
+      "name": "New York Knicks",
+      "shortName": "Knicks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Nick Martinelli",
+      "position": "F",
+      "from": "Northwestern",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5105832.png"
+     },
+     "traded": true,
+     "tradeNote": "Traded to LAC via HOU"
+    },
+    {
+     "overall": 56,
+     "round": 2,
+     "pick": 26,
+     "team": {
+      "id": "4",
+      "abbr": "CHI",
+      "name": "Chicago Bulls",
+      "shortName": "Bulls",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Vsevolod Ishchenko",
+      "position": "G",
+      "from": "Russia",
+      "headshot": null
+     },
+     "traded": true,
+     "tradeNote": "Traded to DAL via LAL"
+    },
+    {
+     "overall": 57,
+     "round": 2,
+     "pick": 27,
+     "team": {
+      "id": "1",
+      "abbr": "ATL",
+      "name": "Atlanta Hawks",
+      "shortName": "Hawks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Narcisse Ngoy",
+      "position": "F",
+      "from": "France",
+      "headshot": null
+     },
+     "traded": true,
+     "tradeNote": "Traded to LAC"
+    },
+    {
+     "overall": 58,
+     "round": 2,
+     "pick": 28,
+     "team": {
+      "id": "3",
+      "abbr": "NO",
+      "name": "New Orleans Pelicans",
+      "shortName": "Pelicans",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Jaron Pierre Jr.",
+      "position": "G",
+      "from": "SMU",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4703115.png"
+     },
+     "traded": false,
+     "tradeNote": "from DET via NYK, BKN, PHX, ORL and LAC"
+    },
+    {
+     "overall": 59,
+     "round": 2,
+     "pick": 29,
+     "team": {
+      "id": "16",
+      "abbr": "MIN",
+      "name": "Minnesota Timberwolves",
+      "shortName": "Timberwolves",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Trey Kaufman-Renn",
+      "position": "F",
+      "from": "Purdue",
+      "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4897438.png"
+     },
+     "traded": false,
+     "tradeNote": "from SA via IND"
+    },
+    {
+     "overall": 60,
+     "round": 2,
+     "pick": 30,
+     "team": {
+      "id": "27",
+      "abbr": "WSH",
+      "name": "Washington Wizards",
+      "shortName": "Wizards",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+      "color": null,
+      "altColor": null,
+      "tbd": false
+     },
+     "athlete": {
+      "name": "Malique Lewis",
+      "position": "F",
+      "from": "Trinidad & Tobago",
+      "headshot": null
+     },
+     "traded": true,
+     "tradeNote": "Traded to MIL via ORL"
+    }
+   ]
+  }
+ },
+ "/api/v1/draft/2027": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400",
+  "body": {
+   "year": 2027,
+   "name": "2027 NBA Draft",
+   "start": "2027-06-25T00:00Z",
+   "end": "2027-06-25T03:59Z",
+   "rounds": 2,
+   "state": "pre",
+   "statusText": "Agendado",
+   "picks": []
+  }
+ },
+ "/api/v1/events/2026": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=21600, stale-while-revalidate=86400",
+  "body": {
+   "season": {
+    "year": 2026,
+    "label": "2025-26",
+    "start": "2025-10-01T07:00Z",
+    "end": "2026-06-27T06:59Z",
+    "phases": [
+     {
+      "id": "1",
+      "slug": "preseason",
+      "name": "Pré-temporada",
+      "start": "2025-10-01T07:00Z",
+      "end": "2025-10-21T06:59Z"
+     },
+     {
+      "id": "2",
+      "slug": "regular",
+      "name": "Temporada regular",
+      "start": "2025-10-21T07:00Z",
+      "end": "2026-04-13T06:59Z"
+     },
+     {
+      "id": "5",
+      "slug": "playin",
+      "name": "Play-in",
+      "start": "2026-04-13T07:00Z",
+      "end": "2026-04-18T06:59Z"
+     },
+     {
+      "id": "3",
+      "slug": "playoffs",
+      "name": "Playoffs",
+      "start": "2026-04-18T07:00Z",
+      "end": "2026-06-27T06:59Z"
+     },
+     {
+      "id": "4",
+      "slug": "offseason",
+      "name": "Entressafra",
+      "start": "2026-06-27T07:00Z",
+      "end": "2026-09-30T06:59Z"
+     }
+    ]
+   },
+   "cup": {
+    "name": "NBA Cup",
+    "rounds": 3,
+    "group": {
+     "count": 60,
+     "first": "2025-10-31T23:00Z",
+     "last": "2025-11-29T03:00Z"
+    },
+    "knockout": [
+     {
+      "stage": "quarterfinal",
+      "label": "NBA Cup - Quarterfinals",
+      "game": {
+       "id": "401809833",
+       "date": "2025-12-09T23:00Z",
+       "timeValid": true,
+       "state": "post",
+       "status": "final",
+       "period": 4,
+       "clock": null,
+       "detail": "Final",
+       "kind": "cup",
+       "note": "NBA Cup - Quarterfinals",
+       "venue": "Kia Center",
+       "home": {
+        "team": {
+         "id": "19",
+         "abbr": "ORL",
+         "name": "Orlando Magic",
+         "shortName": "Magic",
+         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+         "color": "0150b5",
+         "altColor": "9ca0a3",
+         "tbd": false
+        },
+        "homeAway": "home",
+        "score": 117,
+        "linescores": [
+         17,
+         39,
+         33,
+         28
+        ],
+        "winner": true,
+        "record": "15-10"
+       },
+       "away": {
+        "team": {
+         "id": "14",
+         "abbr": "MIA",
+         "name": "Miami Heat",
+         "shortName": "Heat",
+         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+         "color": "98002e",
+         "altColor": "000000",
+         "tbd": false
+        },
+        "homeAway": "away",
+        "score": 108,
+        "linescores": [
+         30,
+         27,
+         26,
+         25
+        ],
+        "winner": false,
+        "record": "14-11"
+       }
+      }
+     },
+     {
+      "stage": "quarterfinal",
+      "label": "NBA Cup - Quarterfinals",
+      "game": {
+       "id": "401809834",
+       "date": "2025-12-10T01:30Z",
+       "timeValid": true,
+       "state": "post",
+       "status": "final",
+       "period": 4,
+       "clock": null,
+       "detail": "Final",
+       "kind": "cup",
+       "note": "NBA Cup - Quarterfinals",
+       "venue": "Scotiabank Arena",
+       "home": {
+        "team": {
+         "id": "28",
+         "abbr": "TOR",
+         "name": "Toronto Raptors",
+         "shortName": "Raptors",
+         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+         "color": "d91244",
+         "altColor": "000000",
+         "tbd": false
+        },
+        "homeAway": "home",
+        "score": 101,
+        "linescores": [
+         39,
+         13,
+         27,
+         22
+        ],
+        "winner": false,
+        "record": "15-11"
+       },
+       "away": {
+        "team": {
+         "id": "18",
+         "abbr": "NY",
+         "name": "New York Knicks",
+         "shortName": "Knicks",
+         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+         "color": "1d428a",
+         "altColor": "f58426",
+         "tbd": false
+        },
+        "homeAway": "away",
+        "score": 117,
+        "linescores": [
+         35,
+         34,
+         25,
+         23
+        ],
+        "winner": true,
+        "record": "17-7"
+       }
+      }
+     },
+     {
+      "stage": "quarterfinal",
+      "label": "NBA Cup - Quarterfinals",
+      "game": {
+       "id": "401809835",
+       "date": "2025-12-11T00:30Z",
+       "timeValid": true,
+       "state": "post",
+       "status": "final",
+       "period": 4,
+       "clock": null,
+       "detail": "Final",
+       "kind": "cup",
+       "note": "NBA Cup - Quarterfinals",
+       "venue": "Paycom Center",
+       "home": {
+        "team": {
+         "id": "25",
+         "abbr": "OKC",
+         "name": "Oklahoma City Thunder",
+         "shortName": "Thunder",
+         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+         "color": "007ac1",
+         "altColor": "ef3b24",
+         "tbd": false
+        },
+        "homeAway": "home",
+        "score": 138,
+        "linescores": [
+         38,
+         36,
+         36,
+         28
+        ],
+        "winner": true,
+        "record": "24-1"
+       },
+       "away": {
+        "team": {
+         "id": "21",
+         "abbr": "PHX",
+         "name": "Phoenix Suns",
+         "shortName": "Suns",
+         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+         "color": "29127a",
+         "altColor": "e56020",
+         "tbd": false
+        },
+        "homeAway": "away",
+        "score": 89,
+        "linescores": [
+         23,
+         25,
+         24,
+         17
+        ],
+        "winner": false,
+        "record": "14-11"
+       }
+      }
+     },
+     {
+      "stage": "quarterfinal",
+      "label": "NBA Cup - Quarterfinals",
+      "game": {
+       "id": "401809836",
+       "date": "2025-12-11T03:00Z",
+       "timeValid": true,
+       "state": "post",
+       "status": "final",
+       "period": 4,
+       "clock": null,
+       "detail": "Final",
+       "kind": "cup",
+       "note": "NBA Cup - Quarterfinals",
+       "venue": "crypto.com Arena",
+       "home": {
+        "team": {
+         "id": "13",
+         "abbr": "LAL",
+         "name": "Los Angeles Lakers",
+         "shortName": "Lakers",
+         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+         "color": "552583",
+         "altColor": "fdb927",
+         "tbd": false
+        },
+        "homeAway": "home",
+        "score": 119,
+        "linescores": [
+         30,
+         28,
+         29,
+         32
+        ],
+        "winner": false,
+        "record": "17-7"
+       },
+       "away": {
+        "team": {
+         "id": "24",
+         "abbr": "SA",
+         "name": "San Antonio Spurs",
+         "shortName": "Spurs",
+         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+         "color": "000000",
+         "altColor": "c4ced4",
+         "tbd": false
+        },
+        "homeAway": "away",
+        "score": 132,
+        "linescores": [
+         39,
+         31,
+         34,
+         28
+        ],
+        "winner": true,
+        "record": "17-7"
+       }
+      }
+     },
+     {
+      "stage": "semifinal",
+      "label": "NBA Cup - Semifinals",
+      "game": {
+       "id": "401809837",
+       "date": "2025-12-13T22:30Z",
+       "timeValid": true,
+       "state": "post",
+       "status": "final",
+       "period": 4,
+       "clock": null,
+       "detail": "Final",
+       "kind": "cup",
+       "note": "NBA Cup - Semifinals",
+       "venue": "T-Mobile Arena",
+       "home": {
+        "team": {
+         "id": "19",
+         "abbr": "ORL",
+         "name": "Orlando Magic",
+         "shortName": "Magic",
+         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+         "color": "0150b5",
+         "altColor": "9ca0a3",
+         "tbd": false
+        },
+        "homeAway": "home",
+        "score": 120,
+        "linescores": [
+         36,
+         28,
+         28,
+         28
+        ],
+        "winner": false,
+        "record": "15-11"
+       },
+       "away": {
+        "team": {
+         "id": "18",
+         "abbr": "NY",
+         "name": "New York Knicks",
+         "shortName": "Knicks",
+         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+         "color": "1d428a",
+         "altColor": "f58426",
+         "tbd": false
+        },
+        "homeAway": "away",
+        "score": 132,
+        "linescores": [
+         33,
+         38,
+         29,
+         32
+        ],
+        "winner": true,
+        "record": "18-7"
+       }
+      }
+     },
+     {
+      "stage": "semifinal",
+      "label": "NBA Cup - Semifinals",
+      "game": {
+       "id": "401809838",
+       "date": "2025-12-14T02:00Z",
+       "timeValid": true,
+       "state": "post",
+       "status": "final",
+       "period": 4,
+       "clock": null,
+       "detail": "Final",
+       "kind": "cup",
+       "note": "NBA Cup - Semifinals",
+       "venue": "T-Mobile Arena",
+       "home": {
+        "team": {
+         "id": "25",
+         "abbr": "OKC",
+         "name": "Oklahoma City Thunder",
+         "shortName": "Thunder",
+         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+         "color": "007ac1",
+         "altColor": "ef3b24",
+         "tbd": false
+        },
+        "homeAway": "home",
+        "score": 109,
+        "linescores": [
+         31,
+         18,
+         28,
+         32
+        ],
+        "winner": false,
+        "record": "24-2"
+       },
+       "away": {
+        "team": {
+         "id": "24",
+         "abbr": "SA",
+         "name": "San Antonio Spurs",
+         "shortName": "Spurs",
+         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+         "color": "000000",
+         "altColor": "c4ced4",
+         "tbd": false
+        },
+        "homeAway": "away",
+        "score": 111,
+        "linescores": [
+         20,
+         26,
+         32,
+         33
+        ],
+        "winner": true,
+        "record": "18-7"
+       }
+      }
+     },
+     {
+      "stage": "final",
+      "label": "NBA Cup Championship",
+      "game": {
+       "id": "401809839",
+       "date": "2025-12-17T01:30Z",
+       "timeValid": true,
+       "state": "post",
+       "status": "final",
+       "period": 4,
+       "clock": null,
+       "detail": "Final",
+       "kind": "cup",
+       "note": "NBA Cup Championship",
+       "venue": "T-Mobile Arena",
+       "home": {
+        "team": {
+         "id": "18",
+         "abbr": "NY",
+         "name": "New York Knicks",
+         "shortName": "Knicks",
+         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+         "color": "1d428a",
+         "altColor": "f58426",
+         "tbd": false
+        },
+        "homeAway": "home",
+        "score": 124,
+        "linescores": [
+         28,
+         31,
+         30,
+         35
+        ],
+        "winner": true,
+        "record": null
+       },
+       "away": {
+        "team": {
+         "id": "24",
+         "abbr": "SA",
+         "name": "San Antonio Spurs",
+         "shortName": "Spurs",
+         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+         "color": "000000",
+         "altColor": "c4ced4",
+         "tbd": false
+        },
+        "homeAway": "away",
+        "score": 113,
+        "linescores": [
+         30,
+         31,
+         33,
+         19
+        ],
+        "winner": false,
+        "record": null
+       }
+      }
+     }
+    ]
+   },
+   "allStar": [
+    {
+     "stage": "allstar",
+     "label": "NBA All-Star - Round Robin",
+     "game": {
+      "id": "401838140",
+      "date": "2026-02-15T22:00Z",
+      "timeValid": true,
+      "state": "post",
+      "status": "final",
+      "period": 2,
+      "clock": null,
+      "detail": "Final/OT",
+      "kind": "allstar",
+      "note": "NBA All-Star - Round Robin",
+      "venue": "Intuit Dome",
+      "home": {
+       "team": {
+        "id": "132374",
+        "abbr": "STARS",
+        "name": "Team Stars",
+        "shortName": "Team Stars",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/stars.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "homeAway": "home",
+       "score": 37,
+       "linescores": [
+        32,
+        5
+       ],
+       "winner": true,
+       "record": null
+      },
+      "away": {
+       "team": {
+        "id": "111386",
+        "abbr": "WORLD",
+        "name": "World",
+        "shortName": "World",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/world.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "homeAway": "away",
+       "score": 35,
+       "linescores": [
+        32,
+        3
+       ],
+       "winner": false,
+       "record": null
+      }
+     }
+    },
+    {
+     "stage": "allstar",
+     "label": "NBA All-Star - Round Robin",
+     "game": {
+      "id": "401838141",
+      "date": "2026-02-15T22:55Z",
+      "timeValid": true,
+      "state": "post",
+      "status": "final",
+      "period": 1,
+      "clock": null,
+      "detail": "Final",
+      "kind": "allstar",
+      "note": "NBA All-Star - Round Robin",
+      "venue": "Intuit Dome",
+      "home": {
+       "team": {
+        "id": "132375",
+        "abbr": "STRIPES",
+        "name": "Team Stripes",
+        "shortName": "Team Stripes",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/stripes.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "homeAway": "home",
+       "score": 42,
+       "linescores": [
+        42
+       ],
+       "winner": true,
+       "record": null
+      },
+      "away": {
+       "team": {
+        "id": "132374",
+        "abbr": "STARS",
+        "name": "Team Stars",
+        "shortName": "Team Stars",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/stars.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "homeAway": "away",
+       "score": 40,
+       "linescores": [
+        40
+       ],
+       "winner": false,
+       "record": null
+      }
+     }
+    },
+    {
+     "stage": "allstar",
+     "label": "NBA All-Star - Round Robin",
+     "game": {
+      "id": "401838142",
+      "date": "2026-02-15T23:25Z",
+      "timeValid": true,
+      "state": "post",
+      "status": "final",
+      "period": 1,
+      "clock": null,
+      "detail": "Final",
+      "kind": "allstar",
+      "note": "NBA All-Star - Round Robin",
+      "venue": "Intuit Dome",
+      "home": {
+       "team": {
+        "id": "132375",
+        "abbr": "STRIPES",
+        "name": "Team Stripes",
+        "shortName": "Team Stripes",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/stripes.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "homeAway": "home",
+       "score": 48,
+       "linescores": [
+        48
+       ],
+       "winner": true,
+       "record": null
+      },
+      "away": {
+       "team": {
+        "id": "111386",
+        "abbr": "WORLD",
+        "name": "World",
+        "shortName": "World",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/world.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "homeAway": "away",
+       "score": 45,
+       "linescores": [
+        45
+       ],
+       "winner": false,
+       "record": null
+      }
+     }
+    },
+    {
+     "stage": "allstar",
+     "label": "NBA All-Star - Championship",
+     "game": {
+      "id": "401838143",
+      "date": "2026-02-16T00:10Z",
+      "timeValid": true,
+      "state": "post",
+      "status": "final",
+      "period": 1,
+      "clock": null,
+      "detail": "Final",
+      "kind": "allstar",
+      "note": "NBA All-Star - Championship",
+      "venue": "Intuit Dome",
+      "home": {
+       "team": {
+        "id": "132375",
+        "abbr": "STRIPES",
+        "name": "Team Stripes",
+        "shortName": "Team Stripes",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/stripes.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "homeAway": "home",
+       "score": 21,
+       "linescores": [
+        21
+       ],
+       "winner": false,
+       "record": null
+      },
+      "away": {
+       "team": {
+        "id": "132374",
+        "abbr": "STARS",
+        "name": "Team Stars",
+        "shortName": "Team Stars",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/stars.png",
+        "color": null,
+        "altColor": null,
+        "tbd": false
+       },
+       "homeAway": "away",
+       "score": 47,
+       "linescores": [
+        47
+       ],
+       "winner": true,
+       "record": null
+      }
+     }
+    }
+   ],
+   "months": {
+    "scanned": [
+     "202510",
+     "202511",
+     "202512",
+     "202601",
+     "202602",
+     "202603",
+     "202604",
+     "202605",
+     "202606"
+    ],
+    "failed": []
+   }
+  }
+ },
+ "/api/v1/events/2027": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=21600, stale-while-revalidate=86400",
+  "body": {
+   "season": {
+    "year": 2027,
+    "label": "2026-27",
+    "start": "2026-09-30T07:00Z",
+    "end": "2027-06-26T06:59Z",
+    "phases": [
+     {
+      "id": "1",
+      "slug": "preseason",
+      "name": "Pré-temporada",
+      "start": "2026-09-30T07:00Z",
+      "end": "2026-10-20T06:59Z"
+     },
+     {
+      "id": "2",
+      "slug": "regular",
+      "name": "Temporada regular",
+      "start": "2026-10-20T07:00Z",
+      "end": "2027-04-12T06:59Z"
+     },
+     {
+      "id": "5",
+      "slug": "playin",
+      "name": "Play-in",
+      "start": "2027-04-12T07:00Z",
+      "end": "2027-04-17T06:59Z"
+     },
+     {
+      "id": "3",
+      "slug": "playoffs",
+      "name": "Playoffs",
+      "start": "2027-04-17T07:00Z",
+      "end": "2027-06-26T06:59Z"
+     },
+     {
+      "id": "4",
+      "slug": "offseason",
+      "name": "Entressafra",
+      "start": "2027-06-26T07:00Z",
+      "end": "2027-09-30T06:59Z"
+     }
+    ]
+   },
+   "cup": {
+    "name": "NBA Cup",
+    "rounds": 3,
+    "group": {
+     "count": 60,
+     "first": "2026-10-30T23:00Z",
+     "last": "2026-11-28T02:30Z"
+    },
+    "knockout": [
+     {
+      "stage": "quarterfinal",
+      "label": "NBA Cup - Quarterfinals",
+      "game": {
+       "id": "401909450",
+       "date": "2026-12-04T05:00Z",
+       "timeValid": false,
+       "state": "pre",
+       "status": "scheduled",
+       "period": 0,
+       "clock": null,
+       "detail": "TBD",
+       "kind": "cup",
+       "note": "NBA Cup - Quarterfinals",
+       "venue": null,
+       "home": {
+        "team": {
+         "id": "0",
+         "abbr": "A definir",
+         "name": "A definir",
+         "shortName": "A definir",
+         "logo": null,
+         "color": null,
+         "altColor": null,
+         "tbd": true
+        },
+        "homeAway": "home",
+        "score": 0,
+        "linescores": [],
+        "winner": false,
+        "record": null
+       },
+       "away": {
+        "team": {
+         "id": "0",
+         "abbr": "A definir",
+         "name": "A definir",
+         "shortName": "A definir",
+         "logo": null,
+         "color": null,
+         "altColor": null,
+         "tbd": true
+        },
+        "homeAway": "away",
+        "score": 0,
+        "linescores": [],
+        "winner": false,
+        "record": null
+       }
+      }
+     },
+     {
+      "stage": "quarterfinal",
+      "label": "NBA Cup - Quarterfinals",
+      "game": {
+       "id": "401909451",
+       "date": "2026-12-04T05:00Z",
+       "timeValid": false,
+       "state": "pre",
+       "status": "scheduled",
+       "period": 0,
+       "clock": null,
+       "detail": "TBD",
+       "kind": "cup",
+       "note": "NBA Cup - Quarterfinals",
+       "venue": null,
+       "home": {
+        "team": {
+         "id": "0",
+         "abbr": "A definir",
+         "name": "A definir",
+         "shortName": "A definir",
+         "logo": null,
+         "color": null,
+         "altColor": null,
+         "tbd": true
+        },
+        "homeAway": "home",
+        "score": 0,
+        "linescores": [],
+        "winner": false,
+        "record": null
+       },
+       "away": {
+        "team": {
+         "id": "0",
+         "abbr": "A definir",
+         "name": "A definir",
+         "shortName": "A definir",
+         "logo": null,
+         "color": null,
+         "altColor": null,
+         "tbd": true
+        },
+        "homeAway": "away",
+        "score": 0,
+        "linescores": [],
+        "winner": false,
+        "record": null
+       }
+      }
+     },
+     {
+      "stage": "quarterfinal",
+      "label": "NBA Cup - Quarterfinals",
+      "game": {
+       "id": "401909452",
+       "date": "2026-12-05T05:00Z",
+       "timeValid": false,
+       "state": "pre",
+       "status": "scheduled",
+       "period": 0,
+       "clock": null,
+       "detail": "TBD",
+       "kind": "cup",
+       "note": "NBA Cup - Quarterfinals",
+       "venue": null,
+       "home": {
+        "team": {
+         "id": "0",
+         "abbr": "A definir",
+         "name": "A definir",
+         "shortName": "A definir",
+         "logo": null,
+         "color": null,
+         "altColor": null,
+         "tbd": true
+        },
+        "homeAway": "home",
+        "score": 0,
+        "linescores": [],
+        "winner": false,
+        "record": null
+       },
+       "away": {
+        "team": {
+         "id": "0",
+         "abbr": "A definir",
+         "name": "A definir",
+         "shortName": "A definir",
+         "logo": null,
+         "color": null,
+         "altColor": null,
+         "tbd": true
+        },
+        "homeAway": "away",
+        "score": 0,
+        "linescores": [],
+        "winner": false,
+        "record": null
+       }
+      }
+     },
+     {
+      "stage": "quarterfinal",
+      "label": "NBA Cup - Quarterfinals",
+      "game": {
+       "id": "401909453",
+       "date": "2026-12-05T05:00Z",
+       "timeValid": false,
+       "state": "pre",
+       "status": "scheduled",
+       "period": 0,
+       "clock": null,
+       "detail": "TBD",
+       "kind": "cup",
+       "note": "NBA Cup - Quarterfinals",
+       "venue": null,
+       "home": {
+        "team": {
+         "id": "0",
+         "abbr": "A definir",
+         "name": "A definir",
+         "shortName": "A definir",
+         "logo": null,
+         "color": null,
+         "altColor": null,
+         "tbd": true
+        },
+        "homeAway": "home",
+        "score": 0,
+        "linescores": [],
+        "winner": false,
+        "record": null
+       },
+       "away": {
+        "team": {
+         "id": "0",
+         "abbr": "A definir",
+         "name": "A definir",
+         "shortName": "A definir",
+         "logo": null,
+         "color": null,
+         "altColor": null,
+         "tbd": true
+        },
+        "homeAway": "away",
+        "score": 0,
+        "linescores": [],
+        "winner": false,
+        "record": null
+       }
+      }
+     },
+     {
+      "stage": "semifinal",
+      "label": "NBA Cup - Semifinals",
+      "game": {
+       "id": "401909454",
+       "date": "2026-12-08T05:00Z",
+       "timeValid": false,
+       "state": "pre",
+       "status": "scheduled",
+       "period": 0,
+       "clock": null,
+       "detail": "TBD",
+       "kind": "cup",
+       "note": "NBA Cup - Semifinals",
+       "venue": null,
+       "home": {
+        "team": {
+         "id": "0",
+         "abbr": "A definir",
+         "name": "A definir",
+         "shortName": "A definir",
+         "logo": null,
+         "color": null,
+         "altColor": null,
+         "tbd": true
+        },
+        "homeAway": "home",
+        "score": 0,
+        "linescores": [],
+        "winner": false,
+        "record": null
+       },
+       "away": {
+        "team": {
+         "id": "0",
+         "abbr": "A definir",
+         "name": "A definir",
+         "shortName": "A definir",
+         "logo": null,
+         "color": null,
+         "altColor": null,
+         "tbd": true
+        },
+        "homeAway": "away",
+        "score": 0,
+        "linescores": [],
+        "winner": false,
+        "record": null
+       }
+      }
+     },
+     {
+      "stage": "final",
+      "label": "NBA Cup Championship",
+      "game": {
+       "id": "401909456",
+       "date": "2026-12-11T05:00Z",
+       "timeValid": false,
+       "state": "pre",
+       "status": "scheduled",
+       "period": 0,
+       "clock": null,
+       "detail": "TBD",
+       "kind": "cup",
+       "note": "NBA Cup Championship",
+       "venue": "Hinkle Fieldhouse",
+       "home": {
+        "team": {
+         "id": "0",
+         "abbr": "A definir",
+         "name": "A definir",
+         "shortName": "A definir",
+         "logo": null,
+         "color": null,
+         "altColor": null,
+         "tbd": true
+        },
+        "homeAway": "home",
+        "score": 0,
+        "linescores": [],
+        "winner": false,
+        "record": null
+       },
+       "away": {
+        "team": {
+         "id": "0",
+         "abbr": "A definir",
+         "name": "A definir",
+         "shortName": "A definir",
+         "logo": null,
+         "color": null,
+         "altColor": null,
+         "tbd": true
+        },
+        "homeAway": "away",
+        "score": 0,
+        "linescores": [],
+        "winner": false,
+        "record": null
+       }
+      }
+     }
+    ]
+   },
+   "allStar": [],
+   "months": {
+    "scanned": [
+     "202609",
+     "202610",
+     "202611",
+     "202612",
+     "202701",
+     "202702",
+     "202703",
+     "202704",
+     "202705",
+     "202706"
+    ],
+    "failed": []
+   }
+  }
+ },
+ "/api/v1/awards/2026": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=86400, stale-while-revalidate=604800",
+  "body": {
+   "year": 2026,
+   "label": "2025-26",
+   "awards": [
+    {
+     "key": "mvp",
+     "name": "MVP da temporada",
+     "sourceName": "MVP",
+     "winners": [
+      {
+       "athlete": {
+        "id": "4278073",
+        "name": "Shai Gilgeous-Alexander",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png",
+        "position": "G"
+       },
+       "team": {
+        "id": "25",
+        "abbr": "OKC",
+        "name": "Oklahoma City Thunder",
+        "shortName": "Thunder",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+        "color": "007ac1",
+        "altColor": "ef3b24",
+        "tbd": false
+       }
+      }
+     ]
+    },
+    {
+     "key": "finals-mvp",
+     "name": "MVP das Finais",
+     "sourceName": "Finals MVP",
+     "winners": [
+      {
+       "athlete": {
+        "id": "3934672",
+        "name": "Jalen Brunson",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
+        "position": "G"
+       },
+       "team": {
+        "id": "18",
+        "abbr": "NY",
+        "name": "New York Knicks",
+        "shortName": "Knicks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+        "color": "1d428a",
+        "altColor": "f58426",
+        "tbd": false
+       }
+      }
+     ]
+    },
+    {
+     "key": "roy",
+     "name": "Calouro do ano",
+     "sourceName": "Rookie of the Year",
+     "winners": [
+      {
+       "athlete": {
+        "id": "5041939",
+        "name": "Cooper Flagg",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5041939.png",
+        "position": "F"
+       },
+       "team": {
+        "id": "6",
+        "abbr": "DAL",
+        "name": "Dallas Mavericks",
+        "shortName": "Mavericks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
+        "color": "0064b1",
+        "altColor": "bbc4ca",
+        "tbd": false
+       }
+      }
+     ]
+    },
+    {
+     "key": "dpoy",
+     "name": "Defensor do ano",
+     "sourceName": "Defensive Player of the Year",
+     "winners": [
+      {
+       "athlete": {
+        "id": "5104157",
+        "name": "Victor Wembanyama",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png",
+        "position": "F"
+       },
+       "team": {
+        "id": "24",
+        "abbr": "SA",
+        "name": "San Antonio Spurs",
+        "shortName": "Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+        "color": "000000",
+        "altColor": "c4ced4",
+        "tbd": false
+       }
+      }
+     ]
+    },
+    {
+     "key": "sixth",
+     "name": "Sexto homem do ano",
+     "sourceName": "Sixth Man of the Year",
+     "winners": [
+      {
+       "athlete": {
+        "id": "4395723",
+        "name": "Keldon Johnson",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4395723.png",
+        "position": "F"
+       },
+       "team": {
+        "id": "24",
+        "abbr": "SA",
+        "name": "San Antonio Spurs",
+        "shortName": "Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+        "color": "000000",
+        "altColor": "c4ced4",
+        "tbd": false
+       }
+      }
+     ]
+    },
+    {
+     "key": "mip",
+     "name": "Jogador que mais evoluiu",
+     "sourceName": "Most Improved Player",
+     "winners": [
+      {
+       "athlete": {
+        "id": "4278039",
+        "name": "Nickeil Alexander-Walker",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278039.png",
+        "position": "G"
+       },
+       "team": {
+        "id": "1",
+        "abbr": "ATL",
+        "name": "Atlanta Hawks",
+        "shortName": "Hawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+        "color": "c8102e",
+        "altColor": "fdb927",
+        "tbd": false
+       }
+      }
+     ]
+    },
+    {
+     "key": "clutch",
+     "name": "Jogador decisivo do ano",
+     "sourceName": "Clutch Player of the Year",
+     "winners": [
+      {
+       "athlete": {
+        "id": "4278073",
+        "name": "Shai Gilgeous-Alexander",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png",
+        "position": "G"
+       },
+       "team": {
+        "id": "25",
+        "abbr": "OKC",
+        "name": "Oklahoma City Thunder",
+        "shortName": "Thunder",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+        "color": "007ac1",
+        "altColor": "ef3b24",
+        "tbd": false
+       }
+      }
+     ]
+    },
+    {
+     "key": "cup-mvp",
+     "name": "MVP da Copa NBA",
+     "sourceName": "NBA Cup MVP",
+     "winners": [
+      {
+       "athlete": {
+        "id": "3934672",
+        "name": "Jalen Brunson",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
+        "position": "G"
+       },
+       "team": {
+        "id": "18",
+        "abbr": "NY",
+        "name": "New York Knicks",
+        "shortName": "Knicks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+        "color": "1d428a",
+        "altColor": "f58426",
+        "tbd": false
+       }
+      }
+     ]
+    },
+    {
+     "key": "allstar-mvp",
+     "name": "MVP do All-Star",
+     "sourceName": "All-Star MVP",
+     "winners": [
+      {
+       "athlete": {
+        "id": "4594268",
+        "name": "Anthony Edwards",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4594268.png",
+        "position": "G"
+       },
+       "team": null
+      }
+     ]
+    }
+   ],
+   "finals": {
+    "champion": {
+     "id": "18",
+     "abbr": "NY",
+     "name": "New York Knicks",
+     "shortName": "Knicks",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+     "color": "1d428a",
+     "altColor": "f58426",
+     "tbd": false
+    },
+    "runnerUp": {
+     "id": "24",
+     "abbr": "SA",
+     "name": "San Antonio Spurs",
+     "shortName": "Spurs",
+     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+     "color": "000000",
+     "altColor": "c4ced4",
+     "tbd": false
+    },
+    "wins": 4,
+    "losses": 1,
+    "decidedAt": "2026-06-14T00:30Z"
+   },
+   "failed": []
+  }
+ },
+ "/api/v1/awards/2027": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=3600, stale-while-revalidate=86400",
+  "body": {
+   "year": 2027,
+   "label": "2026-27",
+   "awards": [],
+   "finals": null,
+   "failed": []
+  }
+ },
+ "/api/v1/leaders/2027": {
+  "status": 200,
+  "cache": "public, max-age=0, s-maxage=900, stale-while-revalidate=3600",
+  "body": {
+   "year": 2027,
+   "label": "2026-27",
+   "categories": [
+    {
+     "key": "pts",
+     "name": "Pontos por jogo",
+     "leaders": [
+      {
+       "athlete": {
+        "id": "3945274",
+        "name": "Luka Doncic",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3945274.png",
+        "position": "G"
+       },
+       "team": {
+        "id": "13",
+        "abbr": "LAL",
+        "name": "Los Angeles Lakers",
+        "shortName": "Lakers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+        "color": "552583",
+        "altColor": "fdb927",
+        "tbd": false
+       },
+       "value": 36.625
+      },
+      {
+       "athlete": {
+        "id": "4278073",
+        "name": "Shai Gilgeous-Alexander",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4278073.png",
+        "position": "G"
+       },
+       "team": {
+        "id": "25",
+        "abbr": "OKC",
+        "name": "Oklahoma City Thunder",
+        "shortName": "Thunder",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
+        "color": "007ac1",
+        "altColor": "ef3b24",
+        "tbd": false
+       },
+       "value": 32.05555725097656
+      },
+      {
+       "athlete": {
+        "id": "5104157",
+        "name": "Victor Wembanyama",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png",
+        "position": "F"
+       },
+       "team": {
+        "id": "24",
+        "abbr": "SA",
+        "name": "San Antonio Spurs",
+        "shortName": "Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+        "color": "000000",
+        "altColor": "c4ced4",
+        "tbd": false
+       },
+       "value": 30.66666603088379
+      }
+     ]
+    },
+    {
+     "key": "reb",
+     "name": "Rebotes por jogo",
+     "leaders": [
+      {
+       "athlete": {
+        "id": "3136195",
+        "name": "Karl-Anthony Towns",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3136195.png",
+        "position": "C"
+       },
+       "team": {
+        "id": "18",
+        "abbr": "NY",
+        "name": "New York Knicks",
+        "shortName": "Knicks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
+        "color": "1d428a",
+        "altColor": "f58426",
+        "tbd": false
+       },
+       "value": 13.647058486938477
+      },
+      {
+       "athlete": {
+        "id": "3155942",
+        "name": "Domantas Sabonis",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3155942.png",
+        "position": "F"
+       },
+       "team": {
+        "id": "23",
+        "abbr": "SAC",
+        "name": "Sacramento Kings",
+        "shortName": "Kings",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
+        "color": "5a2d81",
+        "altColor": "6a7a82",
+        "tbd": false
+       },
+       "value": 13.29411792755127
+      },
+      {
+       "athlete": {
+        "id": "3032977",
+        "name": "Giannis Antetokounmpo",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3032977.png",
+        "position": "F"
+       },
+       "team": {
+        "id": "14",
+        "abbr": "MIA",
+        "name": "Miami Heat",
+        "shortName": "Heat",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
+        "color": "98002e",
+        "altColor": "000000",
+        "tbd": false
+       },
+       "value": 12.6875
+      }
+     ]
+    },
+    {
+     "key": "ast",
+     "name": "Assistências por jogo",
+     "leaders": [
+      {
+       "athlete": {
+        "id": "4871145",
+        "name": "Josh Giddey",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4871145.png",
+        "position": "G"
+       },
+       "team": {
+        "id": "4",
+        "abbr": "CHI",
+        "name": "Chicago Bulls",
+        "shortName": "Bulls",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+        "color": "ce1141",
+        "altColor": "000000",
+        "tbd": false
+       },
+       "value": 9.222222328186035
+      },
+      {
+       "athlete": {
+        "id": "4277905",
+        "name": "Trae Young",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4277905.png",
+        "position": "G"
+       },
+       "team": {
+        "id": "27",
+        "abbr": "WSH",
+        "name": "Washington Wizards",
+        "shortName": "Wizards",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+        "color": "e31837",
+        "altColor": "002b5c",
+        "tbd": false
+       },
+       "value": 8.947368621826172
+      },
+      {
+       "athlete": {
+        "id": "3112335",
+        "name": "Nikola Jokic",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3112335.png",
+        "position": "C"
+       },
+       "team": {
+        "id": "7",
+        "abbr": "DEN",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+        "color": "0e2240",
+        "altColor": "fec524",
+        "tbd": false
+       },
+       "value": 8.9375
+      }
+     ]
+    },
+    {
+     "key": "stl",
+     "name": "Roubos de bola por jogo",
+     "leaders": [
+      {
+       "athlete": {
+        "id": "4869342",
+        "name": "Dyson Daniels",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4869342.png",
+        "position": "G"
+       },
+       "team": {
+        "id": "1",
+        "abbr": "ATL",
+        "name": "Atlanta Hawks",
+        "shortName": "Hawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
+        "color": "c8102e",
+        "altColor": "fdb927",
+        "tbd": false
+       },
+       "value": 3
+      },
+      {
+       "athlete": {
+        "id": "3907498",
+        "name": "Matisse Thybulle",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3907498.png",
+        "position": "G"
+       },
+       "team": {
+        "id": "13",
+        "abbr": "LAL",
+        "name": "Los Angeles Lakers",
+        "shortName": "Lakers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+        "color": "552583",
+        "altColor": "fdb927",
+        "tbd": false
+       },
+       "value": 2.277777671813965
+      },
+      {
+       "athlete": {
+        "id": "4251",
+        "name": "Paul George",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4251.png",
+        "position": "F"
+       },
+       "team": {
+        "id": "2",
+        "abbr": "BOS",
+        "name": "Boston Celtics",
+        "shortName": "Celtics",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+        "color": "008348",
+        "altColor": "ffffff",
+        "tbd": false
+       },
+       "value": 2.133333444595337
+      }
+     ]
+    },
+    {
+     "key": "blk",
+     "name": "Tocos por jogo",
+     "leaders": [
+      {
+       "athlete": {
+        "id": "5104157",
+        "name": "Victor Wembanyama",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5104157.png",
+        "position": "F"
+       },
+       "team": {
+        "id": "24",
+        "abbr": "SA",
+        "name": "San Antonio Spurs",
+        "shortName": "Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
+        "color": "000000",
+        "altColor": "c4ced4",
+        "tbd": false
+       },
+       "value": 3.8333332538604736
+      },
+      {
+       "athlete": {
+        "id": "3133628",
+        "name": "Myles Turner",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3133628.png",
+        "position": "C"
+       },
+       "team": {
+        "id": "15",
+        "abbr": "MIL",
+        "name": "Milwaukee Bucks",
+        "shortName": "Bucks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+        "color": "00471b",
+        "altColor": "eee1c6",
+        "tbd": false
+       },
+       "value": 2.2941176891326904
+      },
+      {
+       "athlete": {
+        "id": "4433136",
+        "name": "Walker Kessler",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4433136.png",
+        "position": "C"
+       },
+       "team": {
+        "id": "13",
+        "abbr": "LAL",
+        "name": "Los Angeles Lakers",
+        "shortName": "Lakers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+        "color": "552583",
+        "altColor": "fdb927",
+        "tbd": false
+       },
+       "value": 2.117647171020508
+      }
+     ]
+    },
+    {
+     "key": "3pm",
+     "name": "Cestas de 3 por jogo",
+     "leaders": [
+      {
+       "athlete": {
+        "id": "3945274",
+        "name": "Luka Doncic",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3945274.png",
+        "position": "G"
+       },
+       "team": {
+        "id": "13",
+        "abbr": "LAL",
+        "name": "Los Angeles Lakers",
+        "shortName": "Lakers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+        "color": "552583",
+        "altColor": "fdb927",
+        "tbd": false
+       },
+       "value": 4.8125
+      },
+      {
+       "athlete": {
+        "id": "3975",
+        "name": "Stephen Curry",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png",
+        "position": "G"
+       },
+       "team": {
+        "id": "9",
+        "abbr": "GS",
+        "name": "Golden State Warriors",
+        "shortName": "Warriors",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+        "color": "fdb927",
+        "altColor": "1d428a",
+        "tbd": false
+       },
+       "value": 4.300000190734863
+      },
+      {
+       "athlete": {
+        "id": "4066320",
+        "name": "Desmond Bane",
+        "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png",
+        "position": "G"
+       },
+       "team": {
+        "id": "19",
+        "abbr": "ORL",
+        "name": "Orlando Magic",
+        "shortName": "Magic",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
+        "color": "0150b5",
+        "altColor": "9ca0a3",
+        "tbd": false
+       },
+       "value": 4.1875
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "/api/v1/players/999": {
+  "status": 502,
+  "cache": "no-store",
+  "body": {
+   "error": "A fonte de dados não respondeu. Tente de novo em instantes."
+  }
+ },
+ "/api/v1/scoreboard?date=20260230": {
+  "status": 400,
+  "cache": "no-store",
+  "body": {
+   "error": "Data inválida: dia inexistente"
+  }
+ }
+}

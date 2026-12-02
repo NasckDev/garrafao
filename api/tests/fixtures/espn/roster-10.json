@@ -1,0 +1,296 @@
+{
+ "team": {
+  "id": "10",
+  "abbreviation": "HOU",
+  "displayName": "Houston Rockets",
+  "name": "Rockets",
+  "color": "ce0e2d",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png"
+ },
+ "athletes": [
+  {
+   "id": "2991235",
+   "displayName": "Steven Adams",
+   "fullName": "Steven Adams",
+   "jersey": "12",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2991235.png"
+   },
+   "birthPlace": {
+    "city": "Rotorua",
+    "country": "New Zealand"
+   }
+  },
+  {
+   "id": "3037789",
+   "displayName": "Bogdan Bogdanovic",
+   "fullName": "Bogdan Bogdanovic",
+   "jersey": "31",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3037789.png"
+   },
+   "birthPlace": {
+    "city": "Belgrade",
+    "country": "Serbia"
+   }
+  },
+  {
+   "id": "3102529",
+   "displayName": "Clint Capela",
+   "fullName": "Clint Capela",
+   "jersey": "30",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3102529.png"
+   },
+   "birthPlace": {
+    "city": "Geneva",
+    "country": "Switzerland"
+   }
+  },
+  {
+   "id": "4683860",
+   "displayName": "Quadir Copeland",
+   "fullName": "Quadir Copeland",
+   "jersey": "25",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683860.png"
+   },
+   "birthPlace": {
+    "city": "Philadelphia",
+    "state": "PA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4592857",
+   "displayName": "Isaiah Crawford",
+   "fullName": "Isaiah Crawford",
+   "jersey": "27",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4592857.png"
+   },
+   "birthPlace": {
+    "city": "Fort Worth",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3202",
+   "displayName": "Kevin Durant",
+   "fullName": "Kevin Durant",
+   "jersey": "7",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3202.png"
+   },
+   "birthPlace": {
+    "city": "Suitland",
+    "state": "MD",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433192",
+   "displayName": "Tari Eason",
+   "fullName": "Tari Eason",
+   "jersey": "17",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433192.png"
+   },
+   "birthPlace": {
+    "city": "Los Angeles",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5105553",
+   "displayName": "Julian Phillips",
+   "fullName": "Julian Phillips",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105553.png"
+   },
+   "birthPlace": {
+    "city": "Blythewood",
+    "state": "SC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4871144",
+   "displayName": "Alperen Sengun",
+   "fullName": "Alperen Sengun",
+   "jersey": "28",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4871144.png"
+   },
+   "birthPlace": {
+    "city": "Giresun",
+    "country": "Türkiye"
+   }
+  },
+  {
+   "id": "4711272",
+   "displayName": "Reed Sheppard",
+   "fullName": "Reed Sheppard",
+   "jersey": "15",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4711272.png"
+   },
+   "birthPlace": {
+    "city": "London",
+    "state": "KY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "2990992",
+   "displayName": "Marcus Smart",
+   "fullName": "Marcus Smart",
+   "jersey": "36",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2990992.png"
+   },
+   "birthPlace": {
+    "city": "Flower Mound",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432639",
+   "displayName": "Jabari Smith Jr.",
+   "fullName": "Jabari Smith Jr.",
+   "jersey": "10",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432639.png"
+   },
+   "birthPlace": {
+    "city": "Fayetteville",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3136777",
+   "displayName": "Jae'Sean Tate",
+   "fullName": "Jae'Sean Tate",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3136777.png"
+   },
+   "birthPlace": {
+    "city": "Pickerington",
+    "state": "OH",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4684740",
+   "displayName": "Amen Thompson",
+   "fullName": "Amen Thompson",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4684740.png"
+   },
+   "birthPlace": {
+    "city": "Oakland",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5105837",
+   "displayName": "Bruce Thornton",
+   "fullName": "Bruce Thornton",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105837.png"
+   },
+   "birthPlace": {
+    "city": "Fairburn",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432827",
+   "displayName": "Oscar Tshiebwe",
+   "fullName": "Oscar Tshiebwe",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432827.png"
+   },
+   "birthPlace": {
+    "city": "Lubumbashi",
+    "country": "Congo"
+   }
+  },
+  {
+   "id": "2991230",
+   "displayName": "Fred VanVleet",
+   "fullName": "Fred VanVleet",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2991230.png"
+   },
+   "birthPlace": {
+    "city": "Rockford",
+    "state": "IL",
+    "country": "USA"
+   }
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "team": {
+  "id": "28",
+  "abbreviation": "TOR",
+  "displayName": "Toronto Raptors",
+  "name": "Raptors",
+  "color": "d91244",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png"
+ },
+ "athletes": [
+  {
+   "id": "2993874",
+   "displayName": "Kyle Anderson",
+   "fullName": "Kyle Anderson",
+   "jersey": "12",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2993874.png"
+   },
+   "birthPlace": {
+    "city": "Fairview",
+    "state": "NJ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433134",
+   "displayName": "Scottie Barnes",
+   "fullName": "Scottie Barnes",
+   "jersey": "4",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433134.png"
+   },
+   "birthPlace": {
+    "city": "West Palm Beach",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4395625",
+   "displayName": "RJ Barrett",
+   "fullName": "RJ Barrett",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4395625.png"
+   },
+   "birthPlace": {
+    "city": "Toronto",
+    "state": "ON",
+    "country": "Canada"
+   }
+  },
+  {
+   "id": "4431893",
+   "displayName": "Jamison Battle",
+   "fullName": "Jamison Battle",
+   "jersey": "77",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431893.png"
+   },
+   "birthPlace": {
+    "city": "Robbinsdale",
+    "state": "MN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432586",
+   "displayName": "Nate Bittle",
+   "fullName": "Nate Bittle",
+   "jersey": "12",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432586.png"
+   },
+   "birthPlace": {
+    "city": "Central Point",
+    "state": "OR",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432737",
+   "displayName": "Jaden Bradley",
+   "fullName": "Jaden Bradley",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432737.png"
+   },
+   "birthPlace": {
+    "city": "Rochester",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5149115",
+   "displayName": "Allen Graves",
+   "fullName": "Allen Graves",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5149115.png"
+   },
+   "birthPlace": {
+    "city": "Ponchatoula",
+    "state": "LA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4431684",
+   "displayName": "Trayce Jackson-Davis",
+   "fullName": "Trayce Jackson-Davis",
+   "jersey": "32",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431684.png"
+   },
+   "birthPlace": {
+    "city": "Greenwood",
+    "state": "IN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "6450",
+   "displayName": "Kawhi Leonard",
+   "fullName": "Kawhi Leonard",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/6450.png"
+   },
+   "birthPlace": {
+    "city": "Los Angeles",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4702656",
+   "displayName": "Alijah Martin",
+   "fullName": "Alijah Martin",
+   "jersey": "55",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4702656.png"
+   },
+   "birthPlace": {
+    "city": "Summit",
+    "state": "MS",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4411057",
+   "displayName": "Kevin McCullar Jr.",
+   "fullName": "Kevin McCullar Jr.",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4411057.png"
+   },
+   "birthPlace": {
+    "city": "San Antonio",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5093267",
+   "displayName": "Collin Murray-Boyles",
+   "fullName": "Collin Murray-Boyles",
+   "jersey": "30",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5093267.png"
+   },
+   "birthPlace": {
+    "city": "Columbia",
+    "state": "SC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3134908",
+   "displayName": "Jakob Poeltl",
+   "fullName": "Jakob Poeltl",
+   "jersey": "19",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3134908.png"
+   },
+   "birthPlace": {
+    "city": "Vienna",
+    "country": "Austria"
+   }
+  },
+  {
+   "id": "4395724",
+   "displayName": "Immanuel Quickley",
+   "fullName": "Immanuel Quickley",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4395724.png"
+   },
+   "birthPlace": {
+    "city": "Havre De Grace",
+    "state": "MD",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432241",
+   "displayName": "Jamal Shead",
+   "fullName": "Jamal Shead",
+   "jersey": "23",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432241.png"
+   },
+   "birthPlace": {
+    "city": "Manor",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4397784",
+   "displayName": "Malachi Smith",
+   "fullName": "Malachi Smith",
+   "jersey": "18",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397784.png"
+   },
+   "birthPlace": {
+    "city": "Belleville",
+    "state": "IL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4684272",
+   "displayName": "Ja'Kobe Walter",
+   "fullName": "Ja'Kobe Walter",
+   "jersey": "14",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4684272.png"
+   },
+   "birthPlace": {
+    "city": "Mckinney",
+    "state": "TX",
+    "country": "USA"
+   }
+  }
+ ]
+}

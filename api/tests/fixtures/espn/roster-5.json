@@ -1,0 +1,311 @@
+{
+ "team": {
+  "id": "5",
+  "abbreviation": "CLE",
+  "displayName": "Cleveland Cavaliers",
+  "name": "Cavaliers",
+  "color": "860038",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
+ },
+ "athletes": [
+  {
+   "id": "4066328",
+   "displayName": "Jarrett Allen",
+   "fullName": "Jarrett Allen",
+   "jersey": "31",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066328.png"
+   },
+   "birthPlace": {
+    "city": "Round Rock",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4702099",
+   "displayName": "Zack Austin",
+   "fullName": "Zack Austin",
+   "jersey": "55",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4702099.png"
+   },
+   "birthPlace": {
+    "city": "Winston-Salem",
+    "state": "NC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3934723",
+   "displayName": "Thomas Bryant",
+   "fullName": "Thomas Bryant",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3934723.png"
+   },
+   "birthPlace": {
+    "city": "Rochester",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4997530",
+   "displayName": "Khalifa Diop",
+   "fullName": "Khalifa Diop",
+   "jersey": "18",
+   "position": {
+    "abbreviation": "C"
+   },
+   "birthPlace": {
+    "city": "Mbour",
+    "country": "Senegal"
+   }
+  },
+  {
+   "id": "3992",
+   "displayName": "James Harden",
+   "fullName": "James Harden",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3992.png"
+   },
+   "birthPlace": {
+    "city": "Los Angeles",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "2995706",
+   "displayName": "Mario Hezonja",
+   "fullName": "Mario Hezonja",
+   "jersey": "33",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2995706.png"
+   },
+   "birthPlace": {
+    "country": "Croatia"
+   }
+  },
+  {
+   "id": "4066757",
+   "displayName": "Sam Merrill",
+   "fullName": "Sam Merrill",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066757.png"
+   },
+   "birthPlace": {
+    "city": "Bountiful",
+    "state": "UT",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5177362",
+   "displayName": "Riley Minix",
+   "fullName": "Riley Minix",
+   "jersey": "12",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5177362.png"
+   },
+   "birthPlace": {
+    "city": "Vero Beach",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3908809",
+   "displayName": "Donovan Mitchell",
+   "fullName": "Donovan Mitchell",
+   "jersey": "45",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3908809.png"
+   },
+   "birthPlace": {
+    "city": "Greenwich",
+    "state": "CT",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432158",
+   "displayName": "Evan Mobley",
+   "fullName": "Evan Mobley",
+   "jersey": "4",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432158.png"
+   },
+   "birthPlace": {
+    "city": "Murrieta",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4702134",
+   "displayName": "Norchad Omier",
+   "fullName": "Norchad Omier",
+   "jersey": "77",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4702134.png"
+   },
+   "birthPlace": {
+    "city": "Bluefields",
+    "country": "Nicaragua"
+   }
+  },
+  {
+   "id": "4701233",
+   "displayName": "Craig Porter Jr.",
+   "fullName": "Craig Porter Jr.",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4701233.png"
+   },
+   "birthPlace": {
+    "city": "Terre Haute",
+    "state": "IN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5023693",
+   "displayName": "Tyrese Proctor",
+   "fullName": "Tyrese Proctor",
+   "jersey": "24",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5023693.png"
+   },
+   "birthPlace": {
+    "city": "Sydney",
+    "state": "NSW",
+    "country": "Australia"
+   }
+  },
+  {
+   "id": "5041951",
+   "displayName": "Meleek Thomas",
+   "fullName": "Meleek Thomas",
+   "jersey": "15",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5041951.png"
+   },
+   "birthPlace": {
+    "city": "Pittsburgh",
+    "state": "PA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5106268",
+   "displayName": "Nae'Qwan Tomlin",
+   "fullName": "Nae'Qwan Tomlin",
+   "jersey": "35",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5106268.png"
+   },
+   "birthPlace": {
+    "city": "Harlem",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4683747",
+   "displayName": "Jaylon Tyson",
+   "fullName": "Jaylon Tyson",
+   "jersey": "20",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4683747.png"
+   },
+   "birthPlace": {
+    "city": "Plano",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5106261",
+   "displayName": "Ernest Udeh Jr.",
+   "fullName": "Ernest Udeh Jr.",
+   "jersey": "88",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5106261.png"
+   },
+   "birthPlace": {
+    "city": "Orlando",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4576087",
+   "displayName": "Peyton Watson",
+   "fullName": "Peyton Watson",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4576087.png"
+   },
+   "birthPlace": {
+    "city": "Long Beach",
+    "state": "CA",
+    "country": "USA"
+   }
+  }
+ ]
+}

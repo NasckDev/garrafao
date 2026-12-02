@@ -1,0 +1,314 @@
+{
+ "team": {
+  "id": "23",
+  "abbreviation": "SAC",
+  "displayName": "Sacramento Kings",
+  "name": "Kings",
+  "color": "5a2d81",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png"
+ },
+ "athletes": [
+  {
+   "id": "4431679",
+   "displayName": "Precious Achiuwa",
+   "fullName": "Precious Achiuwa",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4431679.png"
+   },
+   "birthPlace": {
+    "city": "Queens",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5142620",
+   "displayName": "Darius Acuff Jr.",
+   "fullName": "Darius Acuff Jr.",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5142620.png"
+   },
+   "birthPlace": {
+    "city": "Detroit",
+    "state": "MI",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4395650",
+   "displayName": "Leaky Black",
+   "fullName": "Leaky Black",
+   "jersey": "19",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4395650.png"
+   },
+   "birthPlace": {
+    "city": "Concord",
+    "state": "NC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433174",
+   "displayName": "Dylan Cardwell",
+   "fullName": "Dylan Cardwell",
+   "jersey": "32",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433174.png"
+   },
+   "birthPlace": {
+    "city": "Augusta",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4065732",
+   "displayName": "De'Andre Hunter",
+   "fullName": "De'Andre Hunter",
+   "jersey": "15",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4065732.png"
+   },
+   "birthPlace": {
+    "city": "Philadelphia",
+    "state": "PA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4917149",
+   "displayName": "Alex Karaban",
+   "fullName": "Alex Karaban",
+   "jersey": "33",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4917149.png"
+   },
+   "birthPlace": {
+    "city": "Southborough",
+    "state": "MA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3064440",
+   "displayName": "Zach LaVine",
+   "fullName": "Zach LaVine",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3064440.png"
+   },
+   "birthPlace": {
+    "city": "Seattle",
+    "state": "WA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5107897",
+   "displayName": "Jonathan Mogbo",
+   "fullName": "Jonathan Mogbo",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5107897.png"
+   },
+   "birthPlace": {
+    "city": "West Palm Beach",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4066262",
+   "displayName": "Malik Monk",
+   "fullName": "Malik Monk",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066262.png"
+   },
+   "birthPlace": {
+    "city": "Lepanto",
+    "state": "AR",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4594327",
+   "displayName": "Keegan Murray",
+   "fullName": "Keegan Murray",
+   "jersey": "13",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4594327.png"
+   },
+   "birthPlace": {
+    "city": "Cedar Rapids",
+    "state": "IA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4709131",
+   "displayName": "Sean Pedulla",
+   "fullName": "Sean Pedulla",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4709131.png"
+   },
+   "birthPlace": {
+    "city": "Edmond",
+    "state": "OK",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4279318",
+   "displayName": "Daeqwon Plowden",
+   "fullName": "Daeqwon Plowden",
+   "jersey": "29",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4279318.png"
+   },
+   "birthPlace": {
+    "city": "Philadelphia",
+    "state": "PA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "2488653",
+   "displayName": "Mason Plumlee",
+   "fullName": "Mason Plumlee",
+   "jersey": "24",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2488653.png"
+   },
+   "birthPlace": {
+    "city": "Fort Wayne",
+    "state": "IN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4898371",
+   "displayName": "Maxime Raynaud",
+   "fullName": "Maxime Raynaud",
+   "jersey": "42",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4898371.png"
+   },
+   "birthPlace": {
+    "city": "Paris",
+    "country": "France"
+   }
+  },
+  {
+   "id": "3155942",
+   "displayName": "Domantas Sabonis",
+   "fullName": "Domantas Sabonis",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3155942.png"
+   },
+   "birthPlace": {
+    "city": "Kaunas",
+    "country": "Lithuania"
+   }
+  },
+  {
+   "id": "5106058",
+   "displayName": "Emanuel Sharp",
+   "fullName": "Emanuel Sharp",
+   "jersey": "34",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5106058.png"
+   },
+   "birthPlace": {
+    "city": "Tel Aviv",
+    "country": "Israel"
+   }
+  },
+  {
+   "id": "3907387",
+   "displayName": "Ben Simmons",
+   "fullName": "Ben Simmons",
+   "jersey": "25",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3907387.png"
+   },
+   "birthPlace": {
+    "city": "Melbourne",
+    "state": "VIC",
+    "country": "Australia"
+   }
+  },
+  {
+   "id": "3137259",
+   "displayName": "Gabe Vincent",
+   "fullName": "Gabe Vincent",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3137259.png"
+   },
+   "birthPlace": {
+    "city": "Modesto",
+    "state": "CA",
+    "country": "USA"
+   }
+  }
+ ]
+}

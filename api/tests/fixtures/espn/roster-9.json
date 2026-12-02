@@ -1,0 +1,313 @@
+{
+ "team": {
+  "id": "9",
+  "abbreviation": "GS",
+  "displayName": "Golden State Warriors",
+  "name": "Warriors",
+  "color": "fdb927",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png"
+ },
+ "athletes": [
+  {
+   "id": "4397886",
+   "displayName": "Charles Bassey",
+   "fullName": "Charles Bassey",
+   "jersey": "28",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397886.png"
+   },
+   "birthPlace": {
+    "city": "Lagos",
+    "country": "Nigeria"
+   }
+  },
+  {
+   "id": "6430",
+   "displayName": "Jimmy Butler III",
+   "fullName": "Jimmy Butler III",
+   "jersey": "10",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/6430.png"
+   },
+   "birthPlace": {
+    "city": "Houston",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433149",
+   "displayName": "LJ Cryer",
+   "fullName": "LJ Cryer",
+   "jersey": "18",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433149.png"
+   },
+   "birthPlace": {
+    "city": "Katy",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3975",
+   "displayName": "Stephen Curry",
+   "fullName": "Stephen Curry",
+   "jersey": "30",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png"
+   },
+   "birthPlace": {
+    "city": "Akron",
+    "state": "OH",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "6589",
+   "displayName": "Draymond Green",
+   "fullName": "Draymond Green",
+   "jersey": "23",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/6589.png"
+   },
+   "birthPlace": {
+    "city": "Saginaw",
+    "state": "MI",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3213",
+   "displayName": "Al Horford",
+   "fullName": "Al Horford",
+   "jersey": "20",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3213.png"
+   },
+   "birthPlace": {
+    "city": "Puerto Plata",
+    "country": "Dominican Republic"
+   }
+  },
+  {
+   "id": "4703396",
+   "displayName": "Graham Ike",
+   "fullName": "Graham Ike",
+   "jersey": "45",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4703396.png"
+   },
+   "birthPlace": {
+    "city": "Aurora",
+    "state": "CO",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5175737",
+   "displayName": "Yaxel Lendeborg",
+   "fullName": "Yaxel Lendeborg",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5175737.png"
+   },
+   "birthPlace": {
+    "city": "Pennsauken",
+    "state": "NJ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4897449",
+   "displayName": "Malevy Leons",
+   "fullName": "Malevy Leons",
+   "jersey": "33",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4897449.png"
+   },
+   "birthPlace": {
+    "city": "IJmuiden",
+    "country": "Netherlands"
+   }
+  },
+  {
+   "id": "4066436",
+   "displayName": "De'Anthony Melton",
+   "fullName": "De'Anthony Melton",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066436.png"
+   },
+   "birthPlace": {
+    "city": "North Hollywood",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432171",
+   "displayName": "Moses Moody",
+   "fullName": "Moses Moody",
+   "jersey": "4",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432171.png"
+   },
+   "birthPlace": {
+    "city": "Little Rock",
+    "state": "AR",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "2990969",
+   "displayName": "Georges Niang",
+   "fullName": "Georges Niang",
+   "jersey": "32",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2990969.png"
+   },
+   "birthPlace": {
+    "city": "Methuen",
+    "state": "MA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3134903",
+   "displayName": "Gary Payton II",
+   "fullName": "Gary Payton II",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3134903.png"
+   },
+   "birthPlace": {
+    "city": "Las Vegas",
+    "state": "NV",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4709138",
+   "displayName": "Brandin Podziemski",
+   "fullName": "Brandin Podziemski",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png"
+   },
+   "birthPlace": {
+    "city": "Greenfield",
+    "state": "WI",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3102531",
+   "displayName": "Kristaps Porzingis",
+   "fullName": "Kristaps Porzingis",
+   "jersey": "7",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3102531.png"
+   },
+   "birthPlace": {
+    "city": "Liepaja",
+    "country": "Latvia"
+   }
+  },
+  {
+   "id": "4897262",
+   "displayName": "Will Richard",
+   "fullName": "Will Richard",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4897262.png"
+   },
+   "birthPlace": {
+    "city": "Fairburn",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4997536",
+   "displayName": "Gui Santos",
+   "fullName": "Gui Santos",
+   "jersey": "15",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4997536.png"
+   },
+   "birthPlace": {
+    "city": "Brasilia",
+    "country": "Brazil"
+   }
+  },
+  {
+   "id": "4397040",
+   "displayName": "Brandon Williams",
+   "fullName": "Brandon Williams",
+   "jersey": "12",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397040.png"
+   },
+   "birthPlace": {
+    "city": "Los Angeles",
+    "state": "CA",
+    "country": "USA"
+   }
+  }
+ ]
+}

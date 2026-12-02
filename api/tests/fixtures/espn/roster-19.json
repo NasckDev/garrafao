@@ -1,0 +1,314 @@
+{
+ "team": {
+  "id": "19",
+  "abbreviation": "ORL",
+  "displayName": "Orlando Magic",
+  "name": "Magic",
+  "color": "0150b5",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png"
+ },
+ "athletes": [
+  {
+   "id": "4432573",
+   "displayName": "Paolo Banchero",
+   "fullName": "Paolo Banchero",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432573.png"
+   },
+   "birthPlace": {
+    "city": "Seattle",
+    "state": "WA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4066320",
+   "displayName": "Desmond Bane",
+   "fullName": "Desmond Bane",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066320.png"
+   },
+   "birthPlace": {
+    "city": "Richmond",
+    "state": "IN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4348700",
+   "displayName": "Goga Bitadze",
+   "fullName": "Goga Bitadze",
+   "jersey": "35",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4348700.png"
+   },
+   "birthPlace": {
+    "city": "Sagarejo",
+    "country": "Georgia"
+   }
+  },
+  {
+   "id": "4712849",
+   "displayName": "Anthony Black",
+   "fullName": "Anthony Black",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4712849.png"
+   },
+   "birthPlace": {
+    "city": "Duncanville",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4278572",
+   "displayName": "Jamal Cain",
+   "fullName": "Jamal Cain",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278572.png"
+   },
+   "birthPlace": {
+    "city": "Pontiac",
+    "state": "MI",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3133635",
+   "displayName": "Jevon Carter",
+   "fullName": "Jevon Carter",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3133635.png"
+   },
+   "birthPlace": {
+    "city": "Maywood",
+    "state": "IL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4277847",
+   "displayName": "Wendell Carter Jr.",
+   "fullName": "Wendell Carter Jr.",
+   "jersey": "34",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4277847.png"
+   },
+   "birthPlace": {
+    "city": "Atlanta",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4397204",
+   "displayName": "Colin Castleton",
+   "fullName": "Colin Castleton",
+   "jersey": "14",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397204.png"
+   },
+   "birthPlace": {
+    "city": "Deland",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4702382",
+   "displayName": "Tristan da Silva",
+   "fullName": "Tristan da Silva",
+   "jersey": "23",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4702382.png"
+   },
+   "birthPlace": {
+    "city": "Munich",
+    "country": "Germany"
+   }
+  },
+  {
+   "id": "4065654",
+   "displayName": "Jonathan Isaac",
+   "fullName": "Jonathan Isaac",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4065654.png"
+   },
+   "birthPlace": {
+    "city": "Naples",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4593034",
+   "displayName": "Alex Morales",
+   "fullName": "Alex Morales",
+   "jersey": "30",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4593034.png"
+   },
+   "birthPlace": {
+    "city": "Paterson",
+    "state": "NJ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5107251",
+   "displayName": "Izaiyah Nelson",
+   "fullName": "Izaiyah Nelson",
+   "jersey": "25",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5107251.png"
+   },
+   "birthPlace": {
+    "city": "Marietta",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5214637",
+   "displayName": "Noah Penda",
+   "fullName": "Noah Penda",
+   "jersey": "93",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5214637.png"
+   },
+   "birthPlace": {
+    "city": "Paris",
+    "country": "France"
+   }
+  },
+  {
+   "id": "4397140",
+   "displayName": "Kevin Porter Jr.",
+   "fullName": "Kevin Porter Jr.",
+   "jersey": "7",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4397140.png"
+   },
+   "birthPlace": {
+    "city": "Seattle",
+    "state": "WA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5239561",
+   "displayName": "Jase Richardson",
+   "fullName": "Jase Richardson",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5239561.png"
+   },
+   "birthPlace": {
+    "city": "Denver",
+    "state": "CO",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4432165",
+   "displayName": "Jalen Suggs",
+   "fullName": "Jalen Suggs",
+   "jersey": "4",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432165.png"
+   },
+   "birthPlace": {
+    "city": "Saint Paul",
+    "state": "MN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "6478",
+   "displayName": "Nikola Vucevic",
+   "fullName": "Nikola Vucevic",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/6478.png"
+   },
+   "birthPlace": {
+    "city": "Simi Valley",
+    "state": "CA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4566434",
+   "displayName": "Franz Wagner",
+   "fullName": "Franz Wagner",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4566434.png"
+   },
+   "birthPlace": {
+    "city": "Berlin",
+    "country": "Germany"
+   }
+  }
+ ]
+}

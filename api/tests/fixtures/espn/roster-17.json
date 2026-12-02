@@ -1,0 +1,311 @@
+{
+ "team": {
+  "id": "17",
+  "abbreviation": "BKN",
+  "displayName": "Brooklyn Nets",
+  "name": "Nets",
+  "color": "000000",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png"
+ },
+ "athletes": [
+  {
+   "id": "5105626",
+   "displayName": "Tyler Bilodeau",
+   "fullName": "Tyler Bilodeau",
+   "jersey": "34",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5105626.png"
+   },
+   "birthPlace": {
+    "city": "Kennewick",
+    "state": "WA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5101761",
+   "displayName": "Mikel Brown Jr.",
+   "fullName": "Mikel Brown Jr.",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5101761.png"
+   },
+   "birthPlace": {
+    "city": "Orlando",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4712896",
+   "displayName": "Noah Clowney",
+   "fullName": "Noah Clowney",
+   "jersey": "21",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4712896.png"
+   },
+   "birthPlace": {
+    "city": "Roebuck",
+    "state": "SC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5175643",
+   "displayName": "Egor Demin",
+   "fullName": "Egor Demin",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5175643.png"
+   },
+   "birthPlace": {
+    "city": "Moscow",
+    "country": "Russia"
+   }
+  },
+  {
+   "id": "4702177",
+   "displayName": "Keon Ellis",
+   "fullName": "Keon Ellis",
+   "jersey": "1",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4702177.png"
+   },
+   "birthPlace": {
+    "city": "Eustis",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4870564",
+   "displayName": "Joshua Jefferson",
+   "fullName": "Joshua Jefferson",
+   "jersey": "9",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4870564.png"
+   },
+   "birthPlace": {
+    "city": "Las Vegas",
+    "state": "NV",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5174655",
+   "displayName": "Chaney Johnson",
+   "fullName": "Chaney Johnson",
+   "jersey": "31",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5174655.png"
+   },
+   "birthPlace": {
+    "city": "Alabaster",
+    "state": "AL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3907823",
+   "displayName": "Terance Mann",
+   "fullName": "Terance Mann",
+   "jersey": "14",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3907823.png"
+   },
+   "birthPlace": {
+    "city": "Brooklyn",
+    "state": "NY",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4687718",
+   "displayName": "Josh Minott",
+   "fullName": "Josh Minott",
+   "jersey": "00",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4687718.png"
+   },
+   "birthPlace": {
+    "city": "Boca Raton",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4702670",
+   "displayName": "Grant Nelson",
+   "fullName": "Grant Nelson",
+   "jersey": "16",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4702670.png"
+   },
+   "birthPlace": {
+    "city": "Devils Lake",
+    "state": "ND",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4278104",
+   "displayName": "Michael Porter Jr.",
+   "fullName": "Michael Porter Jr.",
+   "jersey": "17",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4278104.png"
+   },
+   "birthPlace": {
+    "city": "Columbia",
+    "state": "MO",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5037873",
+   "displayName": "Drake Powell",
+   "fullName": "Drake Powell",
+   "jersey": "4",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5037873.png"
+   },
+   "birthPlace": {
+    "city": "Pittsboro",
+    "state": "NC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3064514",
+   "displayName": "Julius Randle",
+   "fullName": "Julius Randle",
+   "jersey": "30",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3064514.png"
+   },
+   "birthPlace": {
+    "city": "Dallas",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5242502",
+   "displayName": "Ben Saraf",
+   "fullName": "Ben Saraf",
+   "jersey": "77",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5242502.png"
+   },
+   "birthPlace": {}
+  },
+  {
+   "id": "4432194",
+   "displayName": "Day'Ron Sharpe",
+   "fullName": "Day'Ron Sharpe",
+   "jersey": "20",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4432194.png"
+   },
+   "birthPlace": {
+    "city": "Greenville",
+    "state": "NC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5279130",
+   "displayName": "Nolan Traore",
+   "fullName": "Nolan Traore",
+   "jersey": "10",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5279130.png"
+   },
+   "birthPlace": {
+    "city": "Creteil",
+    "country": "France"
+   }
+  },
+  {
+   "id": "3150844",
+   "displayName": "Moritz Wagner",
+   "fullName": "Moritz Wagner",
+   "jersey": "13",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3150844.png"
+   },
+   "birthPlace": {
+    "city": "Berlin",
+    "country": "Germany"
+   }
+  },
+  {
+   "id": "5107173",
+   "displayName": "Danny Wolf",
+   "fullName": "Danny Wolf",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5107173.png"
+   },
+   "birthPlace": {
+    "city": "Glencoe",
+    "state": "IL",
+    "country": "USA"
+   }
+  }
+ ]
+}

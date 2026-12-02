@@ -1,0 +1,331 @@
+"use client";
+
+import { useEffect, useId, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
+import { CountUp } from "@/components/bits";
+import { useTheme } from "@/components/ThemeProvider";
+import { contrast, pickAccent } from "@/lib/color";
+import { formatNumber, formatPct } from "@/lib/format";
+import { swatch, teamPalette } from "@/lib/teams";
+import { animate, EASE, prefersReducedMotion } from "@/lib/theme";
+import { AXES, duel, radarValues, type PlayerView, type StatKey } from "./model";
+
+const polar = (i: number, r: number): [number, number] => {
+  const a = ((-90 + i * 60) * Math.PI) / 180;
+  return [Math.cos(a) * r, Math.sin(a) * r];
+};
+const points = (values: number[]) => values.map((v, i) => polar(i, v * 100).map((n) => n.toFixed(1)).join(",")).join(" ");
+
+/** Interpola uma lista de valores até o alvo (radar). */
+function useTween(target: number[]) {
+  const [values, setValues] = useState(target);
+  const current = useRef(target);
+  const key = target.join(",");
+  useEffect(() => {
+    const from = current.current;
+    const to = key.split(",").map(Number);
+    if (prefersReducedMotion()) {
+      current.current = to;
+      return;
+    }
+    let frame = 0;
+    const start = performance.now();
+    const tick = (now: number) => {
+      const k = Math.min(1, (now - start) / 750);
+      const e = 1 - Math.pow(1 - k, 4);
+      const next = from.map((v, i) => v + ((to[i] ?? v) - v) * e);
+      current.current = next;
+      setValues(next);
+      if (k < 1) frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [key]);
+  return prefersReducedMotion() ? target : values;
+}
+
+function Radar({ a, b }: { a: PlayerView; b: PlayerView | null }) {
+  const va = useTween(radarValues(a.stats));
+  const vb = useTween(b ? radarValues(b.stats) : AXES.map(() => 0));
+  const description = AXES.map(([label, get]) => {
+    const one = get(a.stats);
+    const two = b ? get(b.stats) : undefined;
+    return `${label}: ${formatNumber(one ?? null)}${b ? ` contra ${formatNumber(two ?? null)}` : ""}`;
+  }).join("; ");
+  return (
+    <>
+      <svg className="radar" viewBox="-175 -135 350 270" role="img" aria-label={`Perfil de jogo de ${a.name}${b ? ` comparado a ${b.name}` : ""}. ${description}.`}>
+        {[0.25, 0.5, 0.75, 1].map((k) => (
+          <polygon key={k} className="web" points={AXES.map((_, i) => polar(i, 100 * k).map((n) => n.toFixed(1)).join(",")).join(" ")} />
+        ))}
+        {AXES.map(([label], i) => {
+          const [x, y] = polar(i, 100);
+          const [lx, ly] = polar(i, 116);
+          const anchor = Math.abs(lx) < 5 ? "middle" : lx > 0 ? "start" : "end";
+          return (
+            <g key={label}>
+              <line className="axis" x1="0" y1="0" x2={x.toFixed(1)} y2={y.toFixed(1)} />
+              <text x={lx.toFixed(1)} y={(ly + 4).toFixed(1)} textAnchor={anchor}>
+                {label}
+              </text>
+            </g>
+          );
+        })}
+        {b ? <polygon className="pb" points={points(vb)} /> : null}
+        <polygon className="pa" points={points(va)} />
+        {va.map((v, i) => {
+          const [x, y] = polar(i, v * 100);
+          return <circle key={i} className="dot" cx={x.toFixed(1)} cy={y.toFixed(1)} r="3.5" />;
+        })}
+      </svg>
+      <div className="legend" aria-hidden="true">
+        <span>
+          <i />
+          {a.name}
+        </span>
+        {b ? (
+          <span>
+            <i className="b" />
+            {b.name}
+          </span>
+        ) : null}
+      </div>
+    </>
+  );
+}
+
+/** Seletor de comparação: lista própria (listbox) com teclado, no lugar do <select> nativo. */
+function ComparePicker({ options, value, onChange }: { options: PlayerView[]; value: PlayerView | null; onChange: (id: string | null) => void }) {
+  const [open, setOpen] = useState(false);
+  const box = useRef<HTMLDivElement>(null);
+  const button = useRef<HTMLButtonElement>(null);
+  const list = useRef<HTMLUListElement>(null);
+  const listId = useId();
+
+  useEffect(() => {
+    if (!open) return;
+    const node = list.current;
+    animate(node, [{ opacity: 0, transform: "translateY(-8px) scale(.96)" }, { opacity: 1, transform: "none" }], { duration: 240, easing: EASE });
+    const current = node?.querySelector<HTMLElement>('[aria-selected="true"]') ?? (node?.firstElementChild as HTMLElement | null);
+    current?.focus({ preventScroll: true });
+    const outside = (ev: PointerEvent) => {
+      if (!box.current?.contains(ev.target as Node)) setOpen(false);
+    };
+    document.addEventListener("pointerdown", outside);
+    return () => document.removeEventListener("pointerdown", outside);
+  }, [open]);
+
+  const choose = (id: string | null) => {
+    onChange(id);
+    setOpen(false);
+    button.current?.focus();
+  };
+
+  const onKeyDown = (ev: KeyboardEvent<HTMLElement>) => {
+    if (ev.key === "Escape" && open) {
+      ev.stopPropagation();
+      setOpen(false);
+      button.current?.focus();
+      return;
+    }
+    const item = (ev.target as HTMLElement).closest("li");
+    if (ev.key === "ArrowDown" || ev.key === "ArrowUp") {
+      ev.preventDefault();
+      if (!open) return setOpen(true);
+      const next = !item ? list.current?.firstElementChild : ev.key === "ArrowDown" ? item.nextElementSibling : item.previousElementSibling;
+      (next as HTMLElement | null)?.focus();
+    } else if (ev.key === "Home" || ev.key === "End") {
+      if (!open) return;
+      ev.preventDefault();
+      ((ev.key === "Home" ? list.current?.firstElementChild : list.current?.lastElementChild) as HTMLElement | null)?.focus();
+    } else if (item && (ev.key === "Enter" || ev.key === " ")) {
+      ev.preventDefault();
+      choose(item.dataset.id || null);
+    }
+  };
+
+  return (
+    <div className="cmpx" ref={box}>
+      <button className="cmp" type="button" ref={button} onKeyDown={onKeyDown} aria-haspopup="listbox" aria-expanded={open} aria-controls={listId} onClick={() => setOpen(!open)}>
+        <span>{value ? value.name : "Comparar com…"}</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="m6 9 6 6 6-6" />
+        </svg>
+      </button>
+      <ul className="cmp-list" id={listId} ref={list} role="listbox" aria-label="Comparar com outro jogador" hidden={!open} onKeyDown={onKeyDown}>
+        {value ? (
+          <li className="none" role="option" tabIndex={-1} data-id="" aria-selected={false} onClick={() => choose(null)}>
+            Tirar a comparação
+          </li>
+        ) : null}
+        {options.map((p) => {
+          const palette = teamPalette(p.team, p.name);
+          return (
+            <li key={p.id} role="option" tabIndex={-1} data-id={p.id} aria-selected={p.id === value?.id} onClick={() => choose(p.id)}>
+              <b className="sw" style={swatch(palette)} aria-hidden="true">
+                {p.jersey ?? ""}
+              </b>
+              <span>{p.name}</span>
+              <em>{palette.abbr}</em>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}
+
+function DuelTable({ a, b }: { a: PlayerView; b: PlayerView }) {
+  const result = duel(a.stats, b.stats);
+  const short = (p: PlayerView) => p.last || p.name;
+  return (
+    <div className="duel">
+      <table className="duel-table">
+        <caption className="sr">
+          Frente a frente: {a.name} contra {b.name}
+        </caption>
+        <thead>
+          <tr className="duel-head">
+            <th scope="col">
+              <i aria-hidden="true" />
+              {a.name}
+            </th>
+            <th scope="col">
+              <span className="sr">Quesito</span>
+            </th>
+            <th scope="col">
+              {b.name}
+              <i aria-hidden="true" />
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {result.rows.map((row) => {
+            const max = Math.max(row.a ?? 0, row.b ?? 0) || 1;
+            const fmt = (v: number | null) => (row.unit === "%" ? formatPct(v) : formatNumber(v));
+            return (
+              <tr className="duel-row" key={row.label}>
+                <td className={row.winner === "a" ? "win" : ""}>
+                  {fmt(row.a)}
+                  {row.winner === "a" ? <span className="sr"> (melhor)</span> : null}
+                  <span className="duel-bar l" style={{ "--w": ((row.a ?? 0) / max).toFixed(3) } as CSSProperties} aria-hidden="true" />
+                </td>
+                <th scope="row">{row.label}</th>
+                <td className={row.winner === "b" ? "win" : ""}>
+                  {fmt(row.b)}
+                  {row.winner === "b" ? <span className="sr"> (melhor)</span> : null}
+                  <span className="duel-bar r" style={{ "--w": ((row.b ?? 0) / max).toFixed(3) } as CSSProperties} aria-hidden="true" />
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      <p className="duel-sum">
+        {short(a)} leva {result.winsA} de {result.rows.length} quesitos, {short(b)} leva {result.winsB}.
+      </p>
+    </div>
+  );
+}
+
+const RINGS: [StatKey, string][] = [
+  ["fg", "De quadra"],
+  ["tp", "De três"],
+  ["ft", "Lance livre"],
+];
+
+function ShotCard({ player, rival }: { player: PlayerView; rival: PlayerView | null }) {
+  const s = player.stats;
+  const has = (...keys: StatKey[]) => keys.every((k) => typeof s[k] === "number");
+  const tiles: [number | null, string][] = [
+    [has("pts", "reb", "ast") ? (s.pts ?? 0) + (s.reb ?? 0) + (s.ast ?? 0) : null, "Pontos, rebotes e assistências somados"],
+    [has("pts", "min") && (s.min ?? 0) > 0 ? ((s.pts ?? 0) / (s.min ?? 1)) * 36 : null, "Pontos a cada 36 minutos"],
+    [has("stl", "blk") ? (s.stl ?? 0) + (s.blk ?? 0) : null, "Roubos e tocos por jogo"],
+    [s.min ?? null, "Minutos em quadra por jogo"],
+  ];
+  return (
+    <div className="card">
+      <h3>{rival ? "Frente a frente" : "Arremesso"}</h3>
+      {rival ? (
+        <DuelTable a={player} b={rival} />
+      ) : (
+        <>
+          <div className="rings">
+            {RINGS.map(([key, label]) => {
+              const v = s[key] ?? null;
+              return (
+                <div className="shot-ring" key={key}>
+                  <svg viewBox="0 0 80 80" aria-hidden="true" focusable="false">
+                    <circle className="rt" cx="40" cy="40" r="34" />
+                    <circle className="rv" cx="40" cy="40" r="34" pathLength={100} transform="rotate(-90 40 40)" style={{ strokeDashoffset: v === null ? 100 : (100 - Math.min(100, v)).toFixed(1) }} />
+                  </svg>
+                  <b>
+                    <CountUp value={v} unit="%" />
+                  </b>
+                  <span>{label}</span>
+                </div>
+              );
+            })}
+          </div>
+          <div className="tiles">
+            {tiles.map(([v, label]) => (
+              <div key={label}>
+                <b>
+                  <CountUp value={v} />
+                </b>
+                <span>{label}</span>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+export function Lab({ player, rival, options, onCompare }: {
+  player: PlayerView;
+  rival: PlayerView | null;
+  options: PlayerView[];
+  onCompare: (id: string | null) => void;
+}) {
+  const lab = useRef<HTMLElement>(null);
+  const { vars } = useTheme();
+  const rivalAccent = rival ? pickAccent(teamPalette(rival.team, rival.name), vars["--surface"]) : null;
+  const rivalColor = rivalAccent && contrast(rivalAccent, vars["--accent"]) < 1.3 ? vars["--ink"] : rivalAccent;
+
+  useEffect(() => {
+    const node = lab.current;
+    if (!node) return;
+    if (!("IntersectionObserver" in window) || prefersReducedMotion()) {
+      node.classList.add("in");
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          node.classList.add("in");
+          io.disconnect();
+        }
+      },
+      { threshold: 0.12 },
+    );
+    io.observe(node);
+    return () => io.disconnect();
+  }, []);
+
+  return (
+    <section className="lab reveal" ref={lab} aria-labelledby="lab-title" style={rivalColor ? ({ "--rival": rivalColor } as CSSProperties) : undefined}>
+      <h2 id="lab-title">Raio-x</h2>
+      <div className="lab-grid">
+        <div className="card">
+          <div className="card-head">
+            <h3>Perfil de jogo</h3>
+            <ComparePicker options={options} value={rival} onChange={onCompare} />
+          </div>
+          <Radar a={player} b={rival} />
+        </div>
+        <ShotCard player={player} rival={rival} />
+      </div>
+    </section>
+  );
+}

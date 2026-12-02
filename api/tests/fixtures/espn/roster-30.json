@@ -1,0 +1,314 @@
+{
+ "team": {
+  "id": "30",
+  "abbreviation": "CHA",
+  "displayName": "Charlotte Hornets",
+  "name": "Hornets",
+  "color": "008ca8",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png"
+ },
+ "athletes": [
+  {
+   "id": "5176517",
+   "displayName": "Michael Ajayi",
+   "fullName": "Michael Ajayi",
+   "jersey": "10",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5176517.png"
+   },
+   "birthPlace": {
+    "city": "Kent",
+    "state": "WA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "3135045",
+   "displayName": "Grayson Allen",
+   "fullName": "Grayson Allen",
+   "jersey": "8",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3135045.png"
+   },
+   "birthPlace": {
+    "city": "Jacksonville",
+    "state": "FL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5060701",
+   "displayName": "Christian Anderson",
+   "fullName": "Christian Anderson",
+   "jersey": "5",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5060701.png"
+   },
+   "birthPlace": {
+    "city": "Atlanta",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4684269",
+   "displayName": "Kylan Boswell",
+   "fullName": "Kylan Boswell",
+   "jersey": "18",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4684269.png"
+   },
+   "birthPlace": {
+    "city": "Champaign",
+    "state": "IL",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433249",
+   "displayName": "Moussa Diabate",
+   "fullName": "Moussa Diabate",
+   "jersey": "14",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433249.png"
+   },
+   "birthPlace": {
+    "city": "Paris",
+    "country": "France"
+   }
+  },
+  {
+   "id": "4701225",
+   "displayName": "PJ Hall",
+   "fullName": "PJ Hall",
+   "jersey": "16",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4701225.png"
+   },
+   "birthPlace": {
+    "city": "Spartanburg",
+    "state": "SC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4602025",
+   "displayName": "Sion James",
+   "fullName": "Sion James",
+   "jersey": "4",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4602025.png"
+   },
+   "birthPlace": {
+    "city": "Sugar Hill",
+    "state": "GA",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4576060",
+   "displayName": "Ryan Kalkbrenner",
+   "fullName": "Ryan Kalkbrenner",
+   "jersey": "11",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4576060.png"
+   },
+   "birthPlace": {
+    "city": "Florissant",
+    "state": "MO",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5061575",
+   "displayName": "Kon Knueppel",
+   "fullName": "Kon Knueppel",
+   "jersey": "7",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5061575.png"
+   },
+   "birthPlace": {
+    "city": "Milwaukee",
+    "state": "WI",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5239590",
+   "displayName": "Liam McNeeley",
+   "fullName": "Liam McNeeley",
+   "jersey": "33",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5239590.png"
+   },
+   "birthPlace": {
+    "city": "Richardson",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4433287",
+   "displayName": "Brandon Miller",
+   "fullName": "Brandon Miller",
+   "jersey": "24",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4433287.png"
+   },
+   "birthPlace": {
+    "city": "Antioch",
+    "state": "TN",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "2583632",
+   "displayName": "Royce O'Neale",
+   "fullName": "Royce O'Neale",
+   "jersey": "00",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/2583632.png"
+   },
+   "birthPlace": {
+    "city": "Killeen",
+    "state": "TX",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4396971",
+   "displayName": "Naz Reid",
+   "fullName": "Naz Reid",
+   "jersey": "0",
+   "position": {
+    "abbreviation": "C"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4396971.png"
+   },
+   "birthPlace": {
+    "city": "Asbury Park",
+    "state": "NJ",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "5211176",
+   "displayName": "Tidjane Salaun",
+   "fullName": "Tidjane Salaun",
+   "jersey": "31",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5211176.png"
+   },
+   "birthPlace": {
+    "city": "Paris",
+    "country": "France"
+   }
+  },
+  {
+   "id": "3032979",
+   "displayName": "Dennis Schroder",
+   "fullName": "Dennis Schroder",
+   "jersey": "17",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/3032979.png"
+   },
+   "birthPlace": {
+    "city": "Braunschweig",
+    "country": "Germany"
+   }
+  },
+  {
+   "id": "5281370",
+   "displayName": "Hannes Steinbach",
+   "fullName": "Hannes Steinbach",
+   "jersey": "22",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/5281370.png"
+   },
+   "birthPlace": {
+    "city": "Wurzburg",
+    "country": "Germany"
+   }
+  },
+  {
+   "id": "4395651",
+   "displayName": "Coby White",
+   "fullName": "Coby White",
+   "jersey": "3",
+   "position": {
+    "abbreviation": "G"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4395651.png"
+   },
+   "birthPlace": {
+    "city": "Goldsboro",
+    "state": "NC",
+    "country": "USA"
+   }
+  },
+  {
+   "id": "4066218",
+   "displayName": "Grant Williams",
+   "fullName": "Grant Williams",
+   "jersey": "2",
+   "position": {
+    "abbreviation": "F"
+   },
+   "headshot": {
+    "href": "https://a.espncdn.com/i/headshots/nba/players/full/4066218.png"
+   },
+   "birthPlace": {
+    "city": "Charlotte",
+    "state": "NC",
+    "country": "USA"
+   }
+  }
+ ]
+}
