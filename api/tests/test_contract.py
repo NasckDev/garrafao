@@ -110,6 +110,7 @@ def test_migration_file_matches_the_schema_the_api_ensures() -> None:
         "005_push_subs.sql",
         "006_accounts.sql",
         "007_challenge.sql",
+        "008_google_profile.sql",
     ]
     statements = [statement for path in files for statement in _statements(path.read_text(encoding="utf-8"))]
     assert statements == [re.sub(r"\s+", " ", s) for s in SCHEMA_STATEMENTS]

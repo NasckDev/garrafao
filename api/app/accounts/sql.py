@@ -22,6 +22,8 @@ class User:
     google: bool = False
     passkeys: int = 0
     recovery: bool = False
+    google_name: str | None = None
+    google_picture: str | None = None
 
 
 @dataclass(frozen=True)
@@ -42,7 +44,7 @@ class AccountStore(Protocol):
     async def nickname_usage(self, nicknames: list[str]) -> dict[str, int]: ...
 
     async def create_session(
-        self, token_hash: bytes, user_id: UUID, now: datetime, expires_at: datetime, hint: str
+        self, token_hash: bytes, user_id: UUID, now: datetime, expires_at: datetime, hint: str, method: str
     ) -> None: ...
 
     async def session_user(self, token_hash: bytes, now: datetime) -> User | None: ...
@@ -77,6 +79,8 @@ class AccountStore(Protocol):
 
     async def link_google(self, user_id: UUID, sub: str) -> bool: ...
 
+    async def set_google_profile(self, user_id: UUID, name: str | None, picture: str | None) -> None: ...
+
     async def user_groups(self, user_id: UUID) -> list[tuple[str, str, int, str]]: ...
 
     async def link_member(self, member_id: int, user_id: UUID) -> bool: ...
@@ -85,12 +89,13 @@ class AccountStore(Protocol):
 
 
 _USER = """select u.id, u.nickname, u.tag, u.google_sub is not null,
-  (select count(*) from garrafao.passkeys p where p.user_id = u.id), u.recovery_hash is not null
+  (select count(*) from garrafao.passkeys p where p.user_id = u.id), u.recovery_hash is not null,
+  u.google_name, u.google_picture
 from garrafao.users u"""
 
 
 def _user(row: tuple[Any, ...]) -> User:
-    return User(row[0], row[1], row[2], bool(row[3]), int(row[4]), bool(row[5]))
+    return User(row[0], row[1], row[2], bool(row[3]), int(row[4]), bool(row[5]), row[6], row[7])
 
 
 class AccountSql(PgBase):
@@ -139,13 +144,13 @@ class AccountSql(PgBase):
             return {row[0]: int(row[1]) for row in await cursor.fetchall()}
 
     async def create_session(
-        self, token_hash: bytes, user_id: UUID, now: datetime, expires_at: datetime, hint: str
+        self, token_hash: bytes, user_id: UUID, now: datetime, expires_at: datetime, hint: str, method: str
     ) -> None:
         async with await self._open() as conn:
             await conn.execute(
-                """insert into garrafao.sessions (token_hash, user_id, created_at, expires_at, user_agent_hint)
-                values (%s, %s, %s, %s, %s)""",
-                (token_hash, user_id, now, expires_at, hint),
+                """insert into garrafao.sessions (token_hash, user_id, created_at, expires_at, user_agent_hint, method)
+                values (%s, %s, %s, %s, %s, %s)""",
+                (token_hash, user_id, now, expires_at, hint, method),
             )
             if self._account_pruned_at is None or now - self._account_pruned_at >= PRUNE_INTERVAL:
                 self._account_pruned_at = now
@@ -275,6 +280,14 @@ class AccountSql(PgBase):
             except psycopg.errors.UniqueViolation:
                 return False
         return cursor.rowcount == 1
+
+    async def set_google_profile(self, user_id: UUID, name: str | None, picture: str | None) -> None:
+        async with await self._open() as conn:
+            await conn.execute(
+                """update garrafao.users set google_name = %s, google_picture = %s
+                where id = %s and google_sub is not null""",
+                (name, picture, user_id),
+            )
 
     async def user_groups(self, user_id: UUID) -> list[tuple[str, str, int, str]]:
         async with await self._open() as conn:

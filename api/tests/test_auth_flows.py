@@ -173,7 +173,7 @@ class TestGoogle:
         location = urlsplit(res.headers["location"])
         query = {k: v[0] for k, v in parse_qs(location.query).items()}
         assert f"{location.scheme}://{location.netloc}{location.path}" == "https://accounts.google.com/o/oauth2/v2/auth"
-        assert query["scope"] == "openid" and query["code_challenge_method"] == "S256"
+        assert query["scope"] == "openid profile" and query["code_challenge_method"] == "S256"
         assert query["redirect_uri"] == f"{LOCAL}/api/v1/auth/google/callback"
         assert query["client_id"] == FakeGoogle.CLIENT_ID
         assert len(query["state"]) >= 40 and len(query["nonce"]) >= 40 and len(query["code_challenge"]) == 43
@@ -282,4 +282,4 @@ class TestGoogle:
                 await client.get("http://oauth2.googleapis.com/token")
 
     def test_scope_never_asks_for_email(self) -> None:
-        assert "email" not in google_module.AUTH_URL
+        assert google_module.SCOPE == "openid profile" and "email" not in google_module.SCOPE

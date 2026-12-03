@@ -16,7 +16,10 @@ export default function PrivacidadePage() {
         <p>Atualizada em 2 de dezembro de 2026. O Garrafão guarda o mínimo para o app funcionar e nunca vende nem compartilha seus dados.</p>
 
         <h2>O que o app não pede</h2>
-        <p>Nome, e-mail, telefone, CPF ou localização. Entrar com Google traz só um identificador da sua conta Google, sem e-mail e sem foto.</p>
+        <p>
+          E-mail, telefone, CPF ou localização. Se você entrar com Google, o app recebe o identificador da sua conta Google, seu nome e sua foto, e usa nome e foto só no
+          seu perfil. No ranking e nos grupos aparece apenas o seu apelido.
+        </p>
 
         <h2>O que fica guardado no servidor</h2>
         <ul>
@@ -24,10 +27,10 @@ export default function PrivacidadePage() {
             <strong>Sua conta:</strong> um identificador aleatório e o apelido com número (por exemplo, MãoQuente#4821).
           </li>
           <li>
-            <strong>Sessão:</strong> um cookie que mantém você conectado. O servidor guarda só uma versão cifrada dele e o tipo de aparelho (como &ldquo;iPhone&rdquo;).
+            <strong>Sessão:</strong> um cookie que mantém você conectado. O servidor guarda só uma versão cifrada dele, o tipo de aparelho (como &ldquo;iPhone&rdquo;) e como você entrou (Google, passkey ou código).
           </li>
           <li>
-            <strong>Formas de entrar:</strong> a chave pública da sua passkey, uma versão cifrada do código de recuperação e, se você usar, o identificador da conta Google.
+            <strong>Formas de entrar:</strong> a chave pública da sua passkey, uma versão cifrada do código de recuperação e, se você usar o Google, o identificador da conta, seu nome e sua foto do Google.
           </li>
           <li>
             <strong>Jogos:</strong> suas tentativas e resultados no &ldquo;Quem é o cara?&rdquo;, seus votos no &ldquo;Quem leva?&rdquo; e, nos grupos de palpites, o nome do
@@ -48,7 +51,7 @@ export default function PrivacidadePage() {
         <h2>Medição de uso</h2>
         <p>
           O uso é medido de forma anônima pelo painel de visitas do autor: um identificador aleatório deste navegador, páginas vistas, tempo de uso, cidade e país
-          aproximados e a origem da visita. Não há cookies de anúncio nem rastreadores de terceiros. Esses registros são apagados depois de 13 meses.
+          aproximados e a origem da visita. Não há cookies de anúncio nem rastreadores de terceiros. Esses registros são apagados depois de 13 meses. Num painel privado, o autor também vê a lista de contas (apelido, como entrou, nome e foto do Google quando houver, datas de acesso e atividade no app) para cuidar do serviço.
         </p>
 
         <h2>Onde ficam os dados</h2>

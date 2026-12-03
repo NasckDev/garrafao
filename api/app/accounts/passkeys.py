@@ -222,7 +222,7 @@ async def login_verify(request: Request, credential: dict[str, Any]) -> JSONResp
         if user is None:
             return error_response(400, PASSKEY_MESSAGES["unknown"])
         response = JSONResponse(await profile_body(db, user), headers={"Cache-Control": NO_STORE})
-        await start_session(request, deps, db, response, user)
+        await start_session(request, deps, db, response, user, "passkey")
     except Exception as error:
         deps.log(f"[api/v1] passkey login failed: {type(error).__name__}")
         return unavailable()

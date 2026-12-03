@@ -1511,6 +1511,41 @@
         "title": "GameLeader",
         "type": "object"
       },
+      "GoogleProfile": {
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Nome do Google em texto puro (até 80 caracteres).",
+            "title": "Name"
+          },
+          "picture": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Foto do Google: só https de *.googleusercontent.com.",
+            "title": "Picture"
+          }
+        },
+        "required": [
+          "name",
+          "picture"
+        ],
+        "title": "GoogleProfile",
+        "type": "object"
+      },
       "GroupGame": {
         "additionalProperties": false,
         "properties": {
@@ -2377,6 +2412,17 @@
             "title": "Display",
             "type": "string"
           },
+          "google": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/GoogleProfile"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Só no próprio perfil e só com Google vinculado; nunca para outros."
+          },
           "id": {
             "title": "Id",
             "type": "string"
@@ -2403,6 +2449,7 @@
           "tag",
           "display",
           "linked",
+          "google",
           "stats"
         ],
         "title": "Profile",

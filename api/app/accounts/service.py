@@ -88,7 +88,7 @@ async def start(request: Request) -> JSONResponse:
             deps.log("[api/v1] account create failed: no free tag")
             return unavailable()
         response = JSONResponse(await profile_body(db, user), status_code=201, headers={"Cache-Control": NO_STORE})
-        await start_session(request, deps, db, response, user)
+        await start_session(request, deps, db, response, user, "anonymous")
     except Exception as error:
         deps.log(f"[api/v1] account create failed: {type(error).__name__}")
         return unavailable()
