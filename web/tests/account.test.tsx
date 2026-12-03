@@ -26,6 +26,7 @@ const profile = (patch: Partial<Profile> = {}): Profile => ({
 
 beforeEach(() => {
   window.localStorage.clear();
+  window.history.replaceState(null, "", "/perfil");
   resetPersistedCache();
   search = new URLSearchParams();
 });
@@ -59,6 +60,16 @@ describe("conta", () => {
     expect(accountError(new ApiError("unavailable", "x", 503))).toMatch(/fora do ar/);
     expect(accountError(new ApiError("conflict", "Esse apelido já foi escolhido.", 409))).toBe("Esse apelido já foi escolhido.");
     expect(accountError(new ApiError("busy", "x", 429, 30))).toBe("Muitas tentativas seguidas. Tente de novo em 30 s.");
+  });
+
+  it("sem conta neste aparelho e fora do perfil, não consulta a API; com a marca, consulta", async () => {
+    window.history.replaceState(null, "", "/jogos");
+    const mock = serve(on("GET", "/me", () => json(200, profile())));
+    await expect(fetchMe()).resolves.toBeNull();
+    expect(calls(mock, "GET", "/me")).toHaveLength(0);
+    await expect(fetchMe(undefined, true)).resolves.toMatchObject({ id: "u1" });
+    expect(window.localStorage.getItem("garrafao:conta")).toBe("1");
+    await expect(fetchMe()).resolves.toMatchObject({ id: "u1" });
   });
 
   it("foto do perfil só do Google, em https", () => {
