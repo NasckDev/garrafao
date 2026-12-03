@@ -72,7 +72,7 @@ def test_error_bodies_fit_api_error() -> None:
 
 def test_openapi_lists_every_route_with_its_model(api: Api) -> None:
     schema = api.get("/api/v1/openapi.json").json()
-    assert len(schema["paths"]) == 42
+    assert len(schema["paths"]) == 43
     draft = schema["components"]["schemas"]["DraftAthlete"]
     assert "from" in draft["properties"] and "from_" not in draft["properties"]
     assert "HTTPValidationError" not in schema["components"]["schemas"]
@@ -111,6 +111,7 @@ def test_migration_file_matches_the_schema_the_api_ensures() -> None:
         "006_accounts.sql",
         "007_challenge.sql",
         "008_google_profile.sql",
+        "009_user_state.sql",
     ]
     statements = [statement for path in files for statement in _statements(path.read_text(encoding="utf-8"))]
     assert statements == [re.sub(r"\s+", " ", s) for s in SCHEMA_STATEMENTS]

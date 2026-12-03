@@ -44,11 +44,15 @@ from app.models.domain import (
     SeasonLeaderboard,
     SeasonLeaders,
     Standings,
+    StateResponse,
+    StateUpdate,
     TeamRef,
     WebAuthnCredential,
 )
 
 __all__ = [
+    "StateResponse",
+    "StateUpdate",
     "AccountStats",
     "ChallengeToday",
     "ClaimBody",

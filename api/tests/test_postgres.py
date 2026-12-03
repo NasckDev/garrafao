@@ -48,6 +48,7 @@ async def test_schema_is_created_lazily_and_twice_is_harmless(store: PostgresSto
         "challenge_attempts",
         "challenge_results",
         "accounts_overview",
+        "user_state",
     }
 
 

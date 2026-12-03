@@ -87,6 +87,10 @@ class AccountStore(Protocol):
 
     async def account_stats(self, user_id: UUID) -> dict[str, int]: ...
 
+    async def user_state(self, user_id: UUID) -> tuple[dict[str, Any], datetime] | None: ...
+
+    async def save_user_state(self, user_id: UUID, state: dict[str, Any], now: datetime) -> datetime: ...
+
 
 _USER = """select u.id, u.nickname, u.tag, u.google_sub is not null,
   (select count(*) from garrafao.passkeys p where p.user_id = u.id), u.recovery_hash is not null,
@@ -317,3 +321,22 @@ class AccountSql(PgBase):
             )
             played, solved, groups = await cursor.fetchone()  # type: ignore[misc]
         return {"challengesPlayed": int(played), "challengesSolved": int(solved), "groups": int(groups)}
+
+    async def user_state(self, user_id: UUID) -> tuple[dict[str, Any], datetime] | None:
+        async with await self._open() as conn:
+            cursor = await conn.execute(
+                "select state, updated_at from garrafao.user_state where user_id = %s", (user_id,)
+            )
+            row = await cursor.fetchone()
+        return None if row is None else (row[0], row[1])
+
+    async def save_user_state(self, user_id: UUID, state: dict[str, Any], now: datetime) -> datetime:
+        async with await self._open() as conn:
+            cursor = await conn.execute(
+                """insert into garrafao.user_state (user_id, state, updated_at) values (%s, %s, %s)
+                on conflict (user_id) do update set state = excluded.state, updated_at = excluded.updated_at
+                returning updated_at""",
+                (user_id, Jsonb(state), now),
+            )
+            row = await cursor.fetchone()
+        return row[0] if row else now
