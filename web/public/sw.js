@@ -1,11 +1,13 @@
 /* Service worker do Garrafão: casca e arquivos estáticos em cache-first, dados da API em stale-while-revalidate,
    páginas pela rede com a última cópia como reserva e página offline quando não há nada salvo. */
-const VERSION = "garrafao-v2-2";
+const VERSION = "garrafao-v2-3";
 const SHELL = `${VERSION}-shell`;
 const PAGES = `${VERSION}-pages`;
 const DATA = `${VERSION}-data`;
 const PRECACHE = ["/", "/offline.html", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png"];
 const MAX_DATA_ENTRIES = 120;
+/* Respostas da conta de cada pessoa: nunca vão para o cache (a chave do cache ignora cookie e token). */
+const PRIVATE_API = ["/api/v1/polls/", "/api/v1/me", "/api/v1/auth/", "/api/v1/challenge/", "/api/v1/nicknames/", "/api/v1/groups"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -75,7 +77,7 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET") return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
-  if (url.pathname.startsWith("/api/v1/polls/")) return;
+  if (PRIVATE_API.some((prefix) => url.pathname.startsWith(prefix))) return;
   if (url.pathname.startsWith("/api/v1/")) {
     event.respondWith(staleWhileRevalidate(request, event));
     return;

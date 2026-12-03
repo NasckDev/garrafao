@@ -140,7 +140,7 @@ export function useNews() {
 }
 
 export function useSeasonEvents(season: number) {
-  return useQuery({ queryKey: ["events", season], staleTime: 60 * MINUTE, queryFn: ({ signal }) => get<SeasonEvents>(`/events/${season}`, {}, signal) });
+  return useQuery({ queryKey: ["events", season], enabled: season > 0, staleTime: 60 * MINUTE, queryFn: ({ signal }) => get<SeasonEvents>(`/events/${season}`, {}, signal) });
 }
 
 export function useDraft(year: number) {
@@ -152,7 +152,7 @@ export function useAwards(year: number) {
 }
 
 export function useLeaders(season: number) {
-  return useQuery({ queryKey: ["leaders", season], staleTime: 15 * MINUTE, queryFn: ({ signal }) => get<SeasonLeaders>(`/leaders/${season}`, {}, signal) });
+  return useQuery({ queryKey: ["leaders", season], enabled: season > 0, staleTime: 15 * MINUTE, queryFn: ({ signal }) => get<SeasonLeaders>(`/leaders/${season}`, {}, signal) });
 }
 
 /** Destaques da noite. Rota opcional: com erro, a tela esconde a seção. */

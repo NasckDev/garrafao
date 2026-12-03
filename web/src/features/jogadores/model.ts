@@ -17,6 +17,8 @@ export interface PlayerView {
   weightLb: number | null;
   age: number | null;
   from: string | null;
+  college: string | null;
+  birthPlace: string | null;
   draft: string | null;
   stats: Partial<StatLine>;
   /** "season": médias completas da temporada; "summary": só o resumo do perfil; "none": sem médias publicadas. */
@@ -67,6 +69,8 @@ export function toView(profile: PlayerProfile, featured: boolean): PlayerView {
     weightLb: athlete.weightLb,
     age: athlete.age,
     from: athlete.college ?? athlete.birthPlace,
+    college: athlete.college,
+    birthPlace: athlete.birthPlace,
     draft: athlete.draft ? `${athlete.draft.year}, escolha ${athlete.draft.pick}` : null,
     // Nunca mistura temporadas: ou as médias completas da temporada, ou o resumo do perfil (mesma temporada), ou nada.
     stats: season ?? (hasSummary ? { pts: summary.pts, reb: summary.reb, ast: summary.ast, fg: summary.fg } : {}),
@@ -145,3 +149,6 @@ export const LEAD: { key: StatKey; label: string; unit: string }[] = [
   { key: "blk", label: "Tocos", unit: "" },
   { key: "tp", label: "De três", unit: "%" },
 ];
+
+/** "G" ou "PF" da ESPN vira "Armador" ou "Ala-pivô"; posição desconhecida fica como veio. */
+export const posLabel = (abbr: string | null | undefined) => (abbr ? (POS_NAME[abbr.toUpperCase()] ?? abbr) : null);

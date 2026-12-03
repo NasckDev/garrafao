@@ -24,6 +24,7 @@ export function Intro({ onDone }: { onDone: () => void }) {
       onDone();
       return;
     }
+    document.documentElement.classList.remove("intro-first");
     skipButton.current?.focus({ preventScroll: true });
     const running: Animation[] = [];
     let done = false;

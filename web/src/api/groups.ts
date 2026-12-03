@@ -63,7 +63,7 @@ export const leaveGroup = (code: string, token: string) => apiSend<null>("DELETE
 export function useGroup(code: string, token: string | null, date: string | null) {
   return useQuery({
     queryKey: ["group", code, date, token],
-    enabled: token !== null && date !== null,
+    enabled: token !== null && code !== "" && date !== null,
     staleTime: 20_000,
     retry: false,
     queryFn: ({ signal }) => apiGetAuth<GroupView>(`/groups/${segment(code)}`, { date: date ?? "" }, token ?? "", signal),

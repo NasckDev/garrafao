@@ -88,3 +88,11 @@ describe("tema do time", () => {
     expect(nick("Portland Trail Blazers")).toBe("Trail Blazers");
   });
 });
+
+describe("botões na cor do time", () => {
+  it("texto sobre o gradiente do time passa 4,5:1 nos 30 times e na casa", async () => {
+    const { fillContrast } = await import("@/lib/teamfill");
+    for (const team of LEAGUE) expect(fillContrast(teamPalette(team)), team.abbr).toBeGreaterThanOrEqual(4.5);
+    expect(fillContrast(HOUSE)).toBeGreaterThanOrEqual(4.5);
+  });
+});

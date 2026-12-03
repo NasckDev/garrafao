@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { IMAGE_HOSTS } from "./src/lib/urls";
+import { IMAGE_HOSTS, PROFILE_IMAGE_DOMAIN } from "./src/lib/urls";
 
 const isDev = process.env.NODE_ENV === "development";
 /** Em desenvolvimento (ou num build local com GARRAFAO_API_ORIGIN) a API FastAPI roda à parte; na Vercel o vercel.json roteia. */
@@ -15,7 +15,7 @@ const csp = [
   "default-src 'self'",
   `script-src 'self' 'unsafe-inline' ${ANALYTICS}${isDev ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline'",
-  `img-src 'self' data: blob: ${IMAGE_HOSTS.map((host) => `https://${host}`).join(" ")}`,
+  `img-src 'self' data: blob: ${IMAGE_HOSTS.map((host) => `https://${host}`).join(" ")} https://*.${PROFILE_IMAGE_DOMAIN}`,
   "font-src 'self'",
   `connect-src 'self' ${ANALYTICS}${isDev ? " ws: http://127.0.0.1:*" : ""}`,
   "worker-src 'self'",
@@ -43,7 +43,10 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: { "/api/card/[...parts]": ["./src/assets/fonts/**"] },
   images: {
     unoptimized: true,
-    remotePatterns: IMAGE_HOSTS.map((hostname) => ({ protocol: "https" as const, hostname, pathname: "/**" })),
+    remotePatterns: [
+      ...IMAGE_HOSTS.map((hostname) => ({ protocol: "https" as const, hostname, pathname: "/**" })),
+      { protocol: "https" as const, hostname: `**.${PROFILE_IMAGE_DOMAIN}`, pathname: "/**" },
+    ],
   },
   turbopack: {
     root: process.cwd(),

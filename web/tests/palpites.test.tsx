@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { getPersisted, resetPersistedCache } from "@/lib/storage";
@@ -62,7 +63,11 @@ describe("tela de convite", () => {
 describe("criar grupo", () => {
   it("sem banco (503) explica que os palpites estão fora do ar", async () => {
     vi.stubGlobal("fetch", vi.fn(async () => json(503, { error: "Banco indisponível." })));
-    render(<PalpitesHome />);
+    render(
+      <QueryClientProvider client={new QueryClient({ defaultOptions: { queries: { retry: false } } })}>
+        <PalpitesHome />
+      </QueryClientProvider>,
+    );
     expect(screen.getByText("Vale ponto e zoeira, nunca dinheiro.")).toBeTruthy();
     fireEvent.change(screen.getByLabelText("Nome do grupo"), { target: { value: "Rachão" } });
     fireEvent.change(screen.getByLabelText("Seu apelido no grupo"), { target: { value: "Nasck" } });

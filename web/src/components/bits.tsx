@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import type { TeamRef } from "@/api/types";
 import { formatNumber } from "@/lib/format";
 import { prefersReducedMotion } from "@/lib/theme";
+import { logoUrl, paletteByAbbr, swatch } from "@/lib/teams";
 import { safeImage } from "@/lib/urls";
 
 export function Ball({ className }: { className?: string }) {
@@ -69,18 +70,31 @@ export function FavButton({ active, name, kind, onToggle, compact = false }: {
   );
 }
 
-/** Logo do time; se a imagem falhar, mostra a sigla (o nome completo fica no texto ao lado). */
-export function TeamLogo({ team, size = 32 }: { team: TeamRef; size?: number }) {
-  const [failed, setFailed] = useState(false);
-  const logo = safeImage(team.logo);
-  if (!logo || failed || team.tbd) {
+/** Escudo do time (campo `logo` da API); se a imagem falhar, a sigla nas cores do time. */
+export function TeamLogo({ team, size = 32, decorative = true }: { team: TeamRef; size?: number; decorative?: boolean }) {
+  if (team.tbd) {
     return (
       <span className="logo-fallback" style={{ width: size, height: size }} aria-hidden="true">
-        {team.tbd ? "?" : team.abbr.slice(0, 3)}
+        ?
       </span>
     );
   }
-  return <Image className="team-logo" src={logo} alt="" width={size} height={size} sizes={`${size}px`} onError={() => setFailed(true)} />;
+  return <TeamCrest abbr={team.abbr} logo={team.logo} size={size} alt={decorative ? "" : `Escudo do ${team.name}`} />;
+}
+
+/** Escudo por sigla: usa o logo da API quando existe, senão o endereço do escudo na CDN da ESPN. */
+export function TeamCrest({ abbr, logo, size = 32, alt = "", className = "" }: { abbr: string; logo?: string | null; size?: number; alt?: string; className?: string }) {
+  const [failed, setFailed] = useState<string | null>(null);
+  const src = safeImage(logo) ?? safeImage(logoUrl(abbr));
+  if (!src || failed === src) {
+    const palette = paletteByAbbr(abbr);
+    return (
+      <span className={`logo-fallback ${className}`} style={{ width: size, height: size, ...swatch(palette), fontSize: Math.max(9, size * 0.32) }} role={alt ? "img" : undefined} aria-label={alt || undefined} aria-hidden={alt ? undefined : true}>
+        {palette.abbr || abbr.slice(0, 3)}
+      </span>
+    );
+  }
+  return <Image className={`team-logo ${className}`} src={src} alt={alt} width={size} height={size} sizes={`${size}px`} onError={() => setFailed(src)} />;
 }
 
 const initials = (name: string) =>

@@ -121,3 +121,6 @@ const TO_ESPN: Record<string, string> = { GSW: "GS", NYK: "NY", SAS: "SA", NOP: 
 
 /** Sigla como a ESPN publica (GS, NY, SA...): a forma que a API de avisos espera. */
 export const espnAbbr = (abbr: string) => TO_ESPN[abbr] ?? abbr;
+
+/** Escudo oficial na CDN da ESPN, para quando o payload não traz o campo `logo` (ex.: só temos a sigla salva). */
+export const logoUrl = (abbr: string) => `https://a.espncdn.com/i/teamlogos/nba/500/${espnAbbr(canonicalAbbr(abbr)).toLowerCase()}.png`;

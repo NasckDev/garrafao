@@ -3,8 +3,9 @@
 import { useEffect, useRef } from "react";
 import { track } from "@/lib/metrics";
 import { setPersisted, toggleTeam, usePersisted } from "@/lib/storage";
-import { LOVED, nick, paletteByAbbr, swatch, TEAMS } from "@/lib/teams";
+import { LOVED, nick, paletteByAbbr, TEAMS } from "@/lib/teams";
 import { animate, buzz, EASE } from "@/lib/theme";
+import { TeamCrest } from "./bits";
 
 const REST = Object.keys(TEAMS)
   .filter((abbr) => !(LOVED as readonly string[]).includes(abbr))
@@ -64,9 +65,7 @@ function TeamTile({ abbr, list }: { abbr: string; list: string[] }) {
         buzz();
       }}
     >
-      <b className="sw" style={swatch(palette)} aria-hidden="true">
-        {abbr}
-      </b>
+      <TeamCrest abbr={abbr} size={48} />
       <span>{nick(palette.name)}</span>
       <em>{list[0] === abbr ? "casa" : ""}</em>
     </button>

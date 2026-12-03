@@ -1,69 +1,129 @@
-import { useMemo, useSyncExternalStore } from "react";
+import { useQueryClient } from "@tanstack/react-query";
+import { useEffect, useMemo, useState } from "react";
+import { accountError, ME_KEY, useEnsureAccount } from "@/api/account";
+import { askHint as postHint, sendGuess, TODAY_KEY, useChallengeToday, type ChallengeBrief, type ChallengeStatus, type ChallengeToday } from "@/api/challenge";
+import { ApiError } from "@/api/client";
 import { usePlayers } from "@/api/hooks";
-import { CHALLENGE_IDS } from "@/config/challenge";
-import { answerFor, challengeDay, hintList, shareText, status, type ChallengePlayer } from "@/lib/challenge";
+import { shareText, TRIES } from "@/lib/challenge";
 import { track } from "@/lib/metrics";
-import { setPersisted, usePersisted, type DailyGame } from "@/lib/storage";
-import { canonicalAbbr } from "@/lib/teams";
+import { liveStreak, recordAction, recordResult, setPersisted, usePersisted } from "@/lib/storage";
 import { buzz } from "@/lib/theme";
 import { toView } from "@/features/jogadores/model";
 
-const noop = () => () => undefined;
+const EMPTY: readonly string[] = [];
 
-/** Dia do desafio, lido no aparelho (no servidor é `null`). */
-function useChallengeDay() {
-  return useSyncExternalStore(noop, () => challengeDay(new Date()), () => null);
+/** Guarda no aparelho o fim da partida (sequência e distribuição), uma vez por dia. */
+function saveOutcome(day: string, status: ChallengeStatus) {
+  setPersisted((current) =>
+    current.results.some((r) => r.day === day) ? current : recordResult(recordAction(current, day), { day, won: status.solved, tries: status.guesses.length }),
+  );
 }
 
+function summarize(today: ChallengeToday | null) {
+  const status = today?.status ?? null;
+  const tries = today?.maxGuesses ?? TRIES;
+  return {
+    status,
+    day: today?.day ?? null,
+    tries,
+    answer: status?.answer ?? null,
+    state: today ? { won: status?.solved ?? false, over: status?.over ?? false, left: status?.left ?? tries } : null,
+  };
+}
+
+/** Leitura leve para Hoje e Menu: não carrega a lista de jogadores. */
+export function useChallengeSummary() {
+  const query = useChallengeToday();
+  const { streak: savedStreak } = usePersisted();
+  const base = summarize(query.data ?? null);
+  return { query, ...base, played: base.status?.guesses.length ?? 0, streak: base.day ? liveStreak(savedStreak, base.day) : 0 };
+}
+
+/** O desafio do dia, jogado na API com a conta da pessoa (criada no primeiro palpite). */
 export function useChallenge() {
-  const query = usePlayers(CHALLENGE_IDS);
-  const day = useChallengeDay();
-  const { game } = usePersisted();
+  const query = useChallengeToday();
+  const client = useQueryClient();
+  const ensureAccount = useEnsureAccount();
+  const { streak: savedStreak } = usePersisted();
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const today = query.data ?? null;
+  const ids = today?.playerIds ?? EMPTY;
+  const roster = usePlayers(ids);
+  const { status, day, tries, answer, state } = summarize(today);
+
   const players = useMemo(() => {
-    const map = new Map<string, ChallengePlayer>();
-    for (const profile of query.data?.data.players ?? []) {
+    const map = new Map<string, ChallengeBrief>();
+    for (const profile of roster.data?.data.players ?? []) {
       const view = toView(profile, true);
-      map.set(view.id, {
-        id: view.id,
-        name: view.name,
-        last: view.last,
-        teamAbbr: view.team ? canonicalAbbr(view.team.abbr) : null,
-        posAbbr: view.posAbbr,
-        posGroup: view.posGroup,
-        posName: view.posName,
-        heightIn: view.heightIn,
-        age: view.age,
-        jersey: view.jersey,
-      });
+      map.set(view.id, { id: view.id, name: view.name, headshot: view.headshot ?? null });
     }
     return map;
-  }, [query.data]);
+  }, [roster.data]);
 
-  const pool = useMemo(() => CHALLENGE_IDS.filter((id) => players.has(id)), [players]);
-  const answerId = day ? answerFor(day, pool) : null;
-  const answer = answerId ? (players.get(answerId) ?? null) : null;
-  const today: DailyGame = day && game?.day === day ? game : { day: day ?? "", ids: [], hints: 0 };
-  const guesses = today.ids.map((id) => players.get(id)).filter((p): p is ChallengePlayer => p !== undefined);
-  const hints = answer ? hintList(answer) : [];
-  const hintsUsed = Math.min(today.hints, Math.max(0, hints.length - 1));
-  const state = answer ? status(today.ids, answer.id) : null;
+  useEffect(() => {
+    if (status?.over && day) saveOutcome(day, status);
+  }, [status, day]);
 
-  const guess = (id: string) => {
-    if (!answer || !day || state?.over || today.ids.includes(id) || !players.has(id)) return;
-    const ids = [...today.ids, id];
-    setPersisted((current) => ({ ...current, game: { day, ids, hints: today.hints } }));
-    const next = status(ids, answer.id);
-    buzz(next.won ? [20, 40, 20] : 12);
-    if (next.over) track("jogou_desafio", { acertou: next.won, tentativas: ids.length, dicas: hintsUsed });
+  const guesses = status?.guesses ?? [];
+  const hints = status?.hints ?? today?.hints ?? [];
+  const hintsLeft = Math.max(0, (today?.hintsAvailable ?? 0) - hints.length);
+
+  const apply = (next: ChallengeStatus, nextDay: string) => {
+    client.setQueryData<ChallengeToday>(TODAY_KEY, (current) => (current ? { ...current, day: nextDay, status: next } : current));
+    if (!next.over) return;
+    saveOutcome(nextDay, next);
+    void client.invalidateQueries({ queryKey: ["challenge", "board"] });
+    void client.invalidateQueries({ queryKey: ME_KEY });
   };
 
-  const askHint = () => {
-    if (!day || state?.over || hintsUsed >= hints.length - 1) return;
-    setPersisted((current) => ({ ...current, game: { day, ids: today.ids, hints: hintsUsed + 1 } }));
-    buzz(8);
+  /** Chama a API com conta; se a sessão caiu no caminho, cria outra e tenta mais uma vez. */
+  const withAccount = async <T,>(task: () => Promise<T>): Promise<T> => {
+    await ensureAccount();
+    try {
+      return await task();
+    } catch (err) {
+      if (!(err instanceof ApiError) || err.status !== 401) throw err;
+      client.setQueryData(ME_KEY, null);
+      await ensureAccount();
+      return task();
+    }
   };
 
-  const result = answer && state?.over ? shareText(guesses, answer, hintsUsed) : null;
+  const run = async (task: () => Promise<void>) => {
+    if (busy) return;
+    setBusy(true);
+    setError(null);
+    try {
+      await task();
+    } catch (err) {
+      const conflict = err instanceof ApiError && err.status === 409;
+      setError(conflict ? err.message : accountError(err));
+      if (conflict) void query.refetch();
+    }
+    setBusy(false);
+  };
 
-  return { query, day, players, pool, answer, guesses, hints, hintsUsed, state, guess, askHint, result };
+  const guess = (id: string) =>
+    run(async () => {
+      if (!day || state?.over || guesses.some((g) => g.player.id === id)) return;
+      const result = await withAccount(() => sendGuess(id));
+      apply(result.status, result.day);
+      buzz(result.status.solved ? [20, 40, 20] : 12);
+      if (result.status.over) track("jogou_desafio", { acertou: result.status.solved, tentativas: result.status.guesses.length, dicas: result.status.hintsUsed });
+    });
+
+  const askHint = () =>
+    run(async () => {
+      if (!day || state?.over || hintsLeft <= 0) return;
+      const result = await withAccount(postHint);
+      apply(result.status, result.day);
+      buzz(8);
+    });
+
+  const link = typeof window === "undefined" ? "/desafio" : `${window.location.origin}/desafio`;
+  const result = status?.over && day ? shareText({ rows: status.guesses, won: status.solved, hintsUsed: status.hintsUsed, day, link }) : null;
+  const streak = day ? liveStreak(savedStreak, day) : 0;
+
+  return { query, roster, day, tries, players, pool: ids, answer, guesses, hints, hintsLeft, state, status, guess, askHint, busy, error, result, streak };
 }

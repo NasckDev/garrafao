@@ -2,12 +2,14 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import type { NextRequest } from "next/server";
-import type { PlayerProfile } from "@/api/types";
+import type { Game, GameDetail, PlayerProfile } from "@/api/types";
 import snapshot from "@/data/snapshot.json";
 import { inkOn, mix } from "@/lib/color";
-import { formatNumber, formatPct } from "@/lib/format";
+import { formatDate, formatNumber, formatPct } from "@/lib/format";
 import { CARD_SIZE, isCardFormat, type CardFormat } from "@/lib/share";
-import { contrastNumber, teamPalette, tintOf } from "@/lib/teams";
+import { contrastNumber, logoUrl, teamPalette, tintOf } from "@/lib/teams";
+import { teamFill } from "@/lib/teamfill";
+import { safeImage } from "@/lib/urls";
 import { duel, toView, type PlayerView } from "@/features/jogadores/model";
 
 const ID = /^[1-9]\d{0,11}$/;
@@ -158,6 +160,54 @@ function DuelCard({ a, b, format }: { a: PlayerView; b: PlayerView; format: Card
   );
 }
 
+const GAME_ID = /^\d{1,14}$/;
+
+async function loadGame(origin: string, id: string): Promise<Game | null> {
+  try {
+    const response = await fetch(`${origin}/api/v1/games/${id}`, { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(8000) });
+    if (!response.ok) return null;
+    return ((await response.json()) as GameDetail).game;
+  } catch {
+    return null;
+  }
+}
+
+/** Card do resultado: os dois times nas suas cores, escudos e placar. */
+function GameCardImage({ game, format }: { game: Game; format: CardFormat }) {
+  const { width, height } = CARD_SIZE[format];
+  const u = Math.min(width, height) / 100;
+  const sides = [game.away, game.home].map((side) => {
+    const fill = teamFill(teamPalette(side.team));
+    return { side, fill, logo: safeImage(side.team.logo) ?? logoUrl(side.team.abbr) };
+  });
+  const status = game.state === "post" ? (game.period > 4 ? "Final, com prorrogação" : "Final") : game.state === "in" ? "Ao vivo" : "Ainda não começou";
+  return (
+    <div style={{ width, height, display: "flex", flexDirection: "column", fontFamily: "Body", background: "#0B0D11" }}>
+      <div style={{ display: "flex", flex: 1 }}>
+        {sides.map(({ side, fill, logo }) => (
+          <div key={side.homeAway} style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: u * 2, backgroundImage: fill.background, color: fill.color, opacity: game.state === "post" && !side.winner ? 0.82 : 1 }}>
+            <div style={{ display: "flex", width: u * 30, height: u * 30, borderRadius: u * 15, background: "#FFFFFF", alignItems: "center", justifyContent: "center" }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={logo} width={u * 24} height={u * 24} alt="" />
+            </div>
+            <span style={{ fontFamily: "Display", fontWeight: 900, fontSize: u * 8, textTransform: "uppercase" }}>{side.team.shortName}</span>
+            <span style={{ fontFamily: "Display", fontWeight: 900, fontSize: u * 22, lineHeight: 1 }}>{game.state === "pre" ? "–" : String(side.score ?? "–")}</span>
+            {game.state === "post" && side.winner ? (
+              <span style={{ display: "flex", padding: `${u * 0.6}px ${u * 2.4}px`, borderRadius: u * 4, background: "#FFFFFF", color: "#12151A", fontFamily: "Display", fontWeight: 800, fontSize: u * 4 }}>Venceu</span>
+            ) : null}
+          </div>
+        ))}
+      </div>
+      <div style={{ display: "flex", justifyContent: "space-between", padding: `${u * 3}px ${u * 5}px`, color: "#F3F5F8", fontSize: u * 3.6, fontWeight: 600 }}>
+        <span>garrafão</span>
+        <span>
+          {status}, {formatDate(game.date)}
+        </span>
+      </div>
+    </div>
+  );
+}
+
 function notFound() {
   return new Response("Não encontrado", { status: 404, headers: { "Cache-Control": "public, max-age=0, s-maxage=60", "Content-Type": "text/plain; charset=utf-8" } });
 }
@@ -168,6 +218,13 @@ export async function GET(request: NextRequest, { params }: RouteContext<"/api/c
   if (!isCardFormat(raw)) return notFound();
   const format = raw;
   const [kind, ...ids] = parts;
+  if (kind === "jogo") {
+    if (ids.length !== 1 || !GAME_ID.test(ids[0])) return notFound();
+    const game = await loadGame(request.nextUrl.origin, ids[0]);
+    if (!game) return notFound();
+    const size = CARD_SIZE[format];
+    return new ImageResponse(<GameCardImage game={game} format={format} />, { ...size, fonts: await loadFonts(), headers: { "Cache-Control": CACHE } });
+  }
   const valid = (kind === "jogador" && ids.length === 1) || (kind === "duelo" && ids.length === 2 && ids[0] !== ids[1]);
   if (!valid || !ids.every((id) => ID.test(id))) return notFound();
   const players = await loadPlayers(request.nextUrl.origin, ids);

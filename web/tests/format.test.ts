@@ -81,8 +81,8 @@ describe("datas e horas em pt-BR, no fuso do aparelho (testes rodam em America/S
   });
 
   it("números e medidas", () => {
-    expect(formatWinPct(14 / 18)).toBe(",778");
-    expect(formatWinPct(1)).toBe("1,000");
+    expect(formatWinPct(14 / 18)).toBe("77,8%");
+    expect(formatWinPct(1)).toBe("100,0%");
     expect(heightM(78)).toBe("1,98 m");
     expect(weightKg(195)).toBe("88 kg");
   });

@@ -11,6 +11,7 @@ import { track } from "@/lib/metrics";
 import { idFromSlug, playerSlug } from "@/lib/routes";
 import { setPersisted, togglePlayer, usePersisted } from "@/lib/storage";
 import { canonicalAbbr, teamPalette } from "@/lib/teams";
+import { DuelHero } from "./DuelHero";
 import { Lab } from "./Lab";
 import { favoritesFirst, toView, type PlayerView, type PosGroup } from "./model";
 import { PlayerInfo } from "./PlayerInfo";
@@ -248,10 +249,17 @@ export function PlayersView() {
     <div className="view-in">
       <SourceNotice source={source} what="jogadores e médias" onRetry={() => void featured.query.refetch()} />
       {source && source.data.missing.length > 0 && source.source === "live" ? (
-        <PartialNotice>{source.data.missing.length} jogador(es) em destaque não vieram da fonte agora; a lista está parcial.</PartialNotice>
+        <PartialNotice>Alguns jogadores em destaque não carregaram agora ({source.data.missing.length}).</PartialNotice>
       ) : null}
-      {missingNotFound ? <PartialNotice>Não encontramos o jogador do link na fonte. Mostrando um jogador em destaque.</PartialNotice> : null}
-      {selected ? (
+      {missingNotFound ? <PartialNotice>Não encontramos o jogador do link. Mostrando um jogador em destaque.</PartialNotice> : null}
+      {selected && rival && pathname.startsWith("/comparar/") ? (
+        <DuelHero
+          a={selected}
+          b={rival}
+          options={favoritesFirst([...all.values()].filter((p) => p.id !== selected.id && (p.featured || favorites.includes(p.id))), favorites)}
+          onRival={compare}
+        />
+      ) : selected ? (
         <section className="hero" aria-label={`Jogador em foco: ${selected.name}`}>
           <div ref={stageBox} className="stage-box">
             <Stage player={selected} originX={originX} onStep={step} />
