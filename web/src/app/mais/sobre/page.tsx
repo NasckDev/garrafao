@@ -26,6 +26,9 @@ export default function SobrePage() {
         <h2>O que fica no seu aparelho</h2>
         <p>Seus times, jogadores favoritos, tema e progresso do desafio ficam guardados só neste navegador.</p>
         <p>
+          <Link href="/privacidade">Política de Privacidade</Link> · <Link href="/termos">Termos de Uso</Link>
+        </p>
+        <p>
           Feito por <Link href="/mais/quem-fez">Alexandre Diogo Nascimento</Link>.
         </p>
       </div>
