@@ -1,6 +1,7 @@
 """
-Entrar com Google: OAuth 2.0 Authorization Code + PKCE (S256) + `state` + `nonce`, só com escopo `openid`.
-O id_token é validado aqui (RS256 pela JWKS do Google, `iss`, `aud`, `exp`, `iat`, `nonce`) e só o `sub` é guardado.
+Entrar com Google: OAuth 2.0 Authorization Code + PKCE (S256) + `state` + `nonce`, escopos `openid profile`
+(sem e-mail). O id_token é validado aqui (RS256 pela JWKS do Google, `iss`, `aud`, `exp`, `iat`, `nonce`); da
+conta ficam o `sub` e, só para a própria pessoa, o nome (texto limpo) e a foto (URL do googleusercontent).
 Se o `sub` já é de outra conta, a sessão passa para ela (não há mescla automática com a conta anônima atual).
 """
 
@@ -12,9 +13,10 @@ import os
 import re
 import secrets
 import time
+import unicodedata
 from datetime import datetime, timedelta
 from typing import Any
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlsplit
 
 import httpx
 from cryptography.exceptions import InvalidSignature
@@ -32,6 +34,10 @@ from app.service import NO_STORE, Deps
 AUTH_URL = "https://accounts.google.com/o/oauth2/v2/auth"
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 JWKS_URL = "https://www.googleapis.com/oauth2/v3/certs"
+SCOPE = "openid profile"
+NAME_MAX = 80
+PICTURE_MAX = 500
+PICTURE_SUFFIX = ".googleusercontent.com"
 GOOGLE_HOSTS = frozenset({"accounts.google.com", "oauth2.googleapis.com", "www.googleapis.com"})
 ISSUERS = frozenset({"https://accounts.google.com", "accounts.google.com"})
 CALLBACK_PATH = "/api/v1/auth/google/callback"
@@ -85,6 +91,44 @@ def site_origin(request: Request) -> str | None:
     return None
 
 
+def clean_name(value: Any) -> str | None:
+    """Nome como texto: sem caracteres de controle ou invisíveis, espaços colapsados, até 80 caracteres."""
+    if not isinstance(value, str):
+        return None
+    visible = "".join(" " if ch.isspace() else ch for ch in unicodedata.normalize("NFC", value) if _printable(ch))
+    name = " ".join(visible.split())[:NAME_MAX].strip()
+    return name or None
+
+
+def _printable(ch: str) -> bool:
+    return ch.isspace() or unicodedata.category(ch) not in ("Cc", "Cf", "Co", "Cs", "Cn", "Zl", "Zp")
+
+
+def clean_picture(value: Any) -> str | None:
+    """Só `https://<sub>.googleusercontent.com/...`, até 500 caracteres; qualquer outra coisa vira `None`."""
+    if (
+        not isinstance(value, str)
+        or len(value) > PICTURE_MAX
+        or any(not ch.isprintable() or ch.isspace() for ch in value)
+    ):
+        return None
+    try:
+        parts = urlsplit(value)
+        port = parts.port
+    except ValueError:
+        return None
+    host = parts.hostname or ""
+    label = host.removesuffix(PICTURE_SUFFIX)
+    valid_host = (
+        host.endswith(PICTURE_SUFFIX)
+        and label != host
+        and all(piece and piece.replace("-", "").isalnum() for piece in label.split("."))
+    )
+    if parts.scheme != "https" or parts.username or parts.password or port not in (None, 443) or not valid_host:
+        return None
+    return value
+
+
 def _redirect(location: str) -> RedirectResponse:
     return RedirectResponse(location, status_code=302, headers={"Cache-Control": NO_STORE})
 
@@ -136,7 +180,7 @@ async def start(request: Request) -> RedirectResponse:
         "client_id": credentials[0],
         "redirect_uri": redirect_uri,
         "response_type": "code",
-        "scope": "openid",
+        "scope": SCOPE,
         "state": state,
         "nonce": nonce,
         "code_challenge": _b64(hashlib.sha256(verifier.encode()).digest()),
@@ -159,8 +203,8 @@ async def _jwks(deps: Deps, client: httpx.AsyncClient) -> dict[str, Any]:
     return keys
 
 
-def verify_id_token(token: str, keys: dict[str, Any], client_id: str, nonce: str, now: datetime) -> str:
-    """Devolve o `sub` de um id_token válido; qualquer falha levanta InvalidIdToken."""
+def verify_id_token(token: str, keys: dict[str, Any], client_id: str, nonce: str, now: datetime) -> dict[str, Any]:
+    """Devolve as claims de um id_token válido (com `sub` conferido); qualquer falha levanta InvalidIdToken."""
     try:
         header_b64, payload_b64, signature_b64 = token.split(".")
         header = json.loads(_unb64(header_b64))
@@ -190,10 +234,10 @@ def verify_id_token(token: str, keys: dict[str, Any], client_id: str, nonce: str
     )
     if not all(checks):
         raise InvalidIdToken("claims")
-    return sub
+    return claims
 
 
-async def _exchange(deps: Deps, credentials: tuple[str, str], code: str, flow: dict[str, Any]) -> str:
+async def _exchange(deps: Deps, credentials: tuple[str, str], code: str, flow: dict[str, Any]) -> dict[str, Any]:
     async with create_google_client(deps.google_transport) as client:
         response = await client.post(
             TOKEN_URL,
@@ -232,7 +276,8 @@ async def callback(request: Request) -> RedirectResponse:
         if taken is None or not hmac.compare_digest(state, taken[1]["state"]):
             return _fail()
         flow = taken[1]
-        sub = await _exchange(deps, credentials, code, flow)
+        claims = await _exchange(deps, credentials, code, flow)
+        sub = claims["sub"]
         current = await current_user(request, deps)
         owner = await db_call(db.user_by_google(sub))
         if owner is not None:
@@ -247,9 +292,12 @@ async def callback(request: Request) -> RedirectResponse:
                 return _fail()
         if user is None:
             return _fail()
+        await db_call(
+            db.set_google_profile(user.id, clean_name(claims.get("name")), clean_picture(claims.get("picture")))
+        )
         response = _redirect(f"{flow['return']}?google=ok")
         if current is None or current.id != user.id:
-            await start_session(request, deps, db, response, user)
+            await start_session(request, deps, db, response, user, "google")
     except (InvalidIdToken, GoogleHostRefused, httpx.HTTPError, KeyError, ValueError) as error:
         deps.log(f"[api/v1] google callback rejected: {type(error).__name__}")
         return _fail()

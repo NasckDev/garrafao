@@ -173,6 +173,8 @@ class FakeGoogle:
             "iat": int(now),
             "exp": int(now) + 3600,
             "nonce": self.nonce,
+            "name": "Ana Souza",
+            "picture": "https://lh3.googleusercontent.com/a/ACg8ocTeste=s96-c",
             **self.claims,
         }
         signing_input = f"{b64(json.dumps(self.header).encode())}.{b64(json.dumps(claims).encode())}"

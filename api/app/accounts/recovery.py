@@ -102,7 +102,7 @@ async def login(request: Request, code: str) -> JSONResponse:
             return error_response(400, RECOVERY_MESSAGES["invalid"])
         await db_call(db.clear_recovery(user.id))
         response = JSONResponse(await profile_body(db, user), headers={"Cache-Control": NO_STORE})
-        await start_session(request, deps, db, response, user)
+        await start_session(request, deps, db, response, user, "recovery")
     except Exception as error:
         deps.log(f"[api/v1] recovery login failed: {type(error).__name__}")
         return unavailable()

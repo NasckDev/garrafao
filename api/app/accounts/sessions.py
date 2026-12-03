@@ -68,7 +68,9 @@ async def current_user(request: Request, deps: Deps) -> User | None:
         return None
 
 
-async def start_session(request: Request, deps: Deps, db: AccountStore, response: Response, user: User) -> None:
+async def start_session(
+    request: Request, deps: Deps, db: AccountStore, response: Response, user: User, method: str
+) -> None:
     """Abre uma sessão nova para `user` e apaga a anterior deste aparelho (se havia)."""
     previous = secret_hash(request.cookies.get(COOKIE))
     token, token_hash = new_secret()
@@ -76,9 +78,8 @@ async def start_session(request: Request, deps: Deps, db: AccountStore, response
     async with asyncio.timeout(DB_TIMEOUT_S):
         if previous is not None:
             await db.delete_session(previous)
-        await db.create_session(
-            token_hash, user.id, now, now + SESSION_TTL, device_hint(request.headers.get("user-agent", ""))
-        )
+        hint = device_hint(request.headers.get("user-agent", ""))
+        await db.create_session(token_hash, user.id, now, now + SESSION_TTL, hint, method)
     set_cookie(response, COOKIE, token, int(SESSION_TTL.total_seconds()))
 
 
@@ -89,5 +90,6 @@ def profile(user: User, stats: dict[str, int]) -> dict[str, Any]:
         "tag": user.tag,
         "display": display(user.nickname, user.tag),
         "linked": {"google": user.google, "passkeys": user.passkeys, "recovery": user.recovery},
+        "google": {"name": user.google_name, "picture": user.google_picture} if user.google else None,
         "stats": stats,
     }

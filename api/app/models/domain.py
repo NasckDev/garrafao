@@ -512,12 +512,20 @@ class AccountStats(Model):
     groups: int
 
 
+class GoogleProfile(Model):
+    name: str | None = Field(description="Nome do Google em texto puro (até 80 caracteres).")
+    picture: str | None = Field(description="Foto do Google: só https de *.googleusercontent.com.")
+
+
 class Profile(Model):
     id: str
     nickname: str
     tag: int = Field(description="0 a 9999; exibido com 4 dígitos.")
     display: str = Field(description="Apelido com a tag, ex.: MãoQuente#0042.")
     linked: Linked
+    google: GoogleProfile | None = Field(
+        description="Só no próprio perfil e só com Google vinculado; nunca para outros."
+    )
     stats: AccountStats
 
 
