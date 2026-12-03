@@ -174,6 +174,11 @@ left join lateral (
 left join lateral (
   select count(*) as groups from garrafao.members m where m.user_id = u.id
 ) gr on true""",
+    """create table if not exists garrafao.user_state (
+  user_id uuid primary key references garrafao.users (id) on delete cascade,
+  state jsonb not null,
+  updated_at timestamptz not null
+)""",
 )
 
 

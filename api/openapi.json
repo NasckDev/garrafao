@@ -1,6 +1,114 @@
 {
   "components": {
     "schemas": {
+      "AccountState": {
+        "additionalProperties": false,
+        "description": "Campos ausentes não foram enviados no último PUT (o PUT substitui o estado inteiro).",
+        "properties": {
+          "daily": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "$ref": "#/components/schemas/DayActivity"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "AAAA-MM-DD -> atividade, até 400 dias.",
+            "title": "Daily"
+          },
+          "flags": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/StateFlags"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "players": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Ids da ESPN, até 100.",
+            "title": "Players"
+          },
+          "streak": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/StreakState"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "teams": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Siglas canônicas (GSW, NYK...), até 30; a primeira pinta a casa.",
+            "title": "Teams"
+          },
+          "theme": {
+            "anyOf": [
+              {
+                "enum": [
+                  "system",
+                  "light",
+                  "dark"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Theme"
+          },
+          "votes": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "enum": [
+                    "home",
+                    "away"
+                  ],
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Id do jogo -> lado, até 500.",
+            "title": "Votes"
+          }
+        },
+        "title": "AccountState",
+        "type": "object"
+      },
       "AccountStats": {
         "additionalProperties": false,
         "properties": {
@@ -913,6 +1021,30 @@
           "knockout"
         ],
         "title": "CupInfo",
+        "type": "object"
+      },
+      "DayActivity": {
+        "additionalProperties": false,
+        "properties": {
+          "challenge": {
+            "title": "Challenge",
+            "type": "boolean"
+          },
+          "picks": {
+            "title": "Picks",
+            "type": "integer"
+          },
+          "votes": {
+            "title": "Votes",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "votes",
+          "challenge",
+          "picks"
+        ],
+        "title": "DayActivity",
         "type": "object"
       },
       "DayLeaderboard": {
@@ -3321,6 +3453,126 @@
           "tov"
         ],
         "title": "StatLine",
+        "type": "object"
+      },
+      "StateFlags": {
+        "additionalProperties": false,
+        "properties": {
+          "intro": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Intro"
+          },
+          "pushAsked": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pushasked"
+          },
+          "skipTeam": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Skipteam"
+          }
+        },
+        "title": "StateFlags",
+        "type": "object"
+      },
+      "StateResponse": {
+        "additionalProperties": false,
+        "properties": {
+          "state": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AccountState"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "updatedAt": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "ISO 8601 (UTC) da última gravação; `null` se nunca gravou.",
+            "title": "Updatedat"
+          }
+        },
+        "required": [
+          "state",
+          "updatedAt"
+        ],
+        "title": "StateResponse",
+        "type": "object"
+      },
+      "StateUpdate": {
+        "additionalProperties": false,
+        "properties": {
+          "state": {
+            "additionalProperties": true,
+            "description": "Mesmo formato de AccountState. Tipo errado num campo conhecido é 400; item inválido, repetido ou excedente é descartado; chave desconhecida é ignorada. Corpo até 48 KB.",
+            "title": "State",
+            "type": "object"
+          }
+        },
+        "required": [
+          "state"
+        ],
+        "title": "StateUpdate",
+        "type": "object"
+      },
+      "StreakState": {
+        "additionalProperties": false,
+        "properties": {
+          "best": {
+            "title": "Best",
+            "type": "integer"
+          },
+          "current": {
+            "title": "Current",
+            "type": "integer"
+          },
+          "lastDay": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lastday"
+          }
+        },
+        "required": [
+          "current",
+          "best",
+          "lastDay"
+        ],
+        "title": "StreakState",
         "type": "object"
       },
       "TeamBrief": {
@@ -6009,6 +6261,152 @@
           }
         },
         "summary": "Sair (encerra esta sessão)"
+      }
+    },
+    "/api/v1/me/state": {
+      "get": {
+        "description": "Times, jogadores, tema, votos, sequência, atividade e avisos já vistos, para outro aparelho.",
+        "operationId": "account_state_api_v1_me_state_get",
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StateResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem sessão (cookie gsid ausente, forjado ou expirado)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Estado salvo na conta"
+      },
+      "put": {
+        "description": "Substitui o estado inteiro e devolve a versão normalizada. Até 60 gravações por minuto por conta.",
+        "operationId": "account_state_save_api_v1_me_state_put",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/StateUpdate"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StateResponse"
+                }
+              }
+            },
+            "description": "Successful Response"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Tipo errado num campo do estado."
+          },
+          "401": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem sessão (cookie gsid ausente, forjado ou expirado)."
+          },
+          "403": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Origem não permitida."
+          },
+          "413": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo maior que 1 KB."
+          },
+          "415": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Corpo que não é application/json."
+          },
+          "429": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Limite de taxa estourado (ver Retry-After)."
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            },
+            "description": "Sem banco configurado ou banco indisponível."
+          }
+        },
+        "security": [
+          {
+            "session": []
+          }
+        ],
+        "summary": "Salvar o estado na conta"
       }
     },
     "/api/v1/news": {

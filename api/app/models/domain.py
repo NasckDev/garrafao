@@ -669,5 +669,49 @@ class SeasonLeaderboard(Model):
     me: SeasonRank | None
 
 
+class StreakState(Model):
+    current: int
+    best: int
+    lastDay: str | None
+
+
+class DayActivity(Model):
+    votes: int
+    challenge: bool
+    picks: int
+
+
+class StateFlags(Model):
+    intro: bool | None = None
+    skipTeam: bool | None = None
+    pushAsked: bool | None = None
+
+
+class AccountState(Model):
+    """Campos ausentes não foram enviados no último PUT (o PUT substitui o estado inteiro)."""
+
+    teams: list[str] | None = Field(
+        None, description="Siglas canônicas (GSW, NYK...), até 30; a primeira pinta a casa."
+    )
+    players: list[str] | None = Field(None, description="Ids da ESPN, até 100.")
+    theme: Literal["system", "light", "dark"] | None = None
+    votes: dict[str, Literal["home", "away"]] | None = Field(None, description="Id do jogo -> lado, até 500.")
+    streak: StreakState | None = None
+    daily: dict[str, DayActivity] | None = Field(None, description="AAAA-MM-DD -> atividade, até 400 dias.")
+    flags: StateFlags | None = None
+
+
+class StateUpdate(Model):
+    state: dict[str, Any] = Field(
+        description="Mesmo formato de AccountState. Tipo errado num campo conhecido é 400; item inválido, repetido "
+        "ou excedente é descartado; chave desconhecida é ignorada. Corpo até 48 KB."
+    )
+
+
+class StateResponse(Model):
+    state: AccountState | None
+    updatedAt: str | None = Field(description="ISO 8601 (UTC) da última gravação; `null` se nunca gravou.")
+
+
 class ApiError(Model):
     error: str

@@ -15,6 +15,7 @@ from app import cron, models
 from app.accounts import google, passkeys, recovery
 from app.accounts import groups as account_groups_service
 from app.accounts import service as accounts
+from app.accounts import state as account_state_service
 from app.challenge import service as challenge
 from app.espn.client import create_client
 from app.groups import service as groups
@@ -439,6 +440,28 @@ def _routes() -> APIRouter:
     @v1.get("/auth/google/callback", include_in_schema=False)
     async def google_callback(request: Request) -> RedirectResponse:
         return await google.callback(request)
+
+    @v1.get(
+        "/me/state",
+        response_model=models.StateResponse,
+        summary="Estado salvo na conta",
+        description="Times, jogadores, tema, votos, sequência, atividade e avisos já vistos, para outro aparelho.",
+        responses=SESSION_ERRORS,
+        openapi_extra=SESSION,
+    )
+    async def account_state(request: Request) -> JSONResponse:
+        return await account_state_service.read(request)
+
+    @v1.put(
+        "/me/state",
+        response_model=models.StateResponse,
+        summary="Salvar o estado na conta",
+        description="Substitui o estado inteiro e devolve a versão normalizada. Até 60 gravações por minuto por conta.",
+        responses={400: _error("Tipo errado num campo do estado."), **SESSION_WRITE},
+        openapi_extra=SESSION,
+    )
+    async def account_state_save(request: Request, body: models.StateUpdate) -> JSONResponse:
+        return await account_state_service.write(request, body.state)
 
     @v1.get(
         "/me/groups",

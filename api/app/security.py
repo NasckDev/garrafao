@@ -25,8 +25,9 @@ BODY_LIMITS = {
     "/api/v1/me/passkeys/verify": 8192,
     "/api/v1/auth/passkey/verify": 8192,
     "/api/v1/me/groups/claim": 4096,
+    "/api/v1/me/state": 49152,
 }
-"""Corpos maiores por natureza: credencial WebAuthn e a lista de convites do aparelho."""
+"""Corpos maiores por natureza: credencial WebAuthn, convites do aparelho e o estado salvo na conta."""
 MAX_QUERY_BYTES = 1024
 REQUESTS_PER_WINDOW = 120
 WINDOW_S = 60
