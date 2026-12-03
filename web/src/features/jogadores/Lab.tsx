@@ -94,7 +94,7 @@ function Radar({ a, b }: { a: PlayerView; b: PlayerView | null }) {
 }
 
 /** Seletor de comparação: lista própria (listbox) com teclado, no lugar do <select> nativo. */
-function ComparePicker({ options, value, onChange }: { options: PlayerView[]; value: PlayerView | null; onChange: (id: string | null) => void }) {
+export function ComparePicker({ options, value, onChange }: { options: PlayerView[]; value: PlayerView | null; onChange: (id: string | null) => void }) {
   const [open, setOpen] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const button = useRef<HTMLButtonElement>(null);
@@ -174,7 +174,7 @@ function ComparePicker({ options, value, onChange }: { options: PlayerView[]; va
   );
 }
 
-function DuelTable({ a, b }: { a: PlayerView; b: PlayerView }) {
+export function DuelTable({ a, b }: { a: PlayerView; b: PlayerView }) {
   const result = duel(a.stats, b.stats);
   const short = (p: PlayerView) => p.last || p.name;
   return (

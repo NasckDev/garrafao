@@ -41,7 +41,7 @@ export function apiGet<T>(path: string, params: Record<string, string | number> 
 }
 
 /** Escrita na API: corpo JSON e, quando houver, o token do membro como Bearer. */
-export function apiSend<T>(method: "POST" | "PUT" | "DELETE", path: string, body: unknown, options: { token?: string; signal?: AbortSignal } = {}): Promise<ApiResult<T>> {
+export function apiSend<T>(method: "POST" | "PUT" | "PATCH" | "DELETE", path: string, body: unknown, options: { token?: string; signal?: AbortSignal } = {}): Promise<ApiResult<T>> {
   const headers: Record<string, string> = { "Content-Type": "application/json" };
   if (options.token) headers.Authorization = `Bearer ${options.token}`;
   return request<T>(apiUrl(path), { method, body: JSON.stringify(body ?? {}), headers }, options.signal);
@@ -53,7 +53,7 @@ export function apiPost<T>(path: string, body: unknown, signal?: AbortSignal): P
 
 /** Leitura com o token do membro (grupos de palpites). */
 export function apiGetAuth<T>(path: string, params: Record<string, string | number>, token: string, signal?: AbortSignal): Promise<ApiResult<T>> {
-  return request<T>(apiUrl(path, params), { method: "GET", headers: { Authorization: `Bearer ${token}` } }, signal);
+  return request<T>(apiUrl(path, params), { method: "GET", headers: token ? { Authorization: `Bearer ${token}` } : {} }, signal);
 }
 
 export function errorKind(status: number): ApiErrorKind {

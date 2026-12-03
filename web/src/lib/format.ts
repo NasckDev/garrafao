@@ -14,10 +14,9 @@ export function formatPct(value: number | null | undefined, decimals = 1): strin
   return value === null || value === undefined ? "–" : `${formatNumber(value, decimals)}%`;
 }
 
-/** Aproveitamento de 0 a 1 no formato das tabelas americanas: ",778". */
+/** Aproveitamento de 0 a 1 em porcentagem: 0,762 vira "76,2%". */
 export function formatWinPct(value: number | null): string {
-  if (value === null) return "–";
-  return value >= 1 ? "1,000" : `,${Math.round(value * 1000).toString().padStart(3, "0")}`;
+  return value === null ? "–" : `${formatNumber(value * 100, 1)}%`;
 }
 
 export const heightM = (inches: number | null) => (inches === null ? "–" : `${formatNumber(inches * 0.0254, 2)} m`);
@@ -130,13 +129,6 @@ export function gameStatusText(game: Game): string {
     default:
       return game.detail || "Situação indisponível";
   }
-}
-
-export function ageText(seconds: number): string {
-  if (seconds < 5) return "agora";
-  if (seconds < 60) return `há ${seconds} s`;
-  const minutes = Math.floor(seconds / 60);
-  return minutes < 60 ? `há ${minutes} min` : `há ${Math.floor(minutes / 60)} h`;
 }
 
 /** Ano da temporada (pelo ano em que termina, como a ESPN numera) que está em curso numa data. */

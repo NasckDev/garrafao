@@ -3,9 +3,13 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Skeleton } from "@/components/states";
 import { TeamView } from "@/features/time/TeamView";
-import { isTeamAbbr } from "@/lib/teams";
+import { isTeamAbbr, TEAMS } from "@/lib/teams";
 
-export const metadata: Metadata = { title: "Time" };
+export async function generateMetadata({ params }: PageProps<"/time/[sigla]">): Promise<Metadata> {
+  const { sigla } = await params;
+  const abbr = sigla.toUpperCase();
+  return { title: isTeamAbbr(abbr) ? TEAMS[abbr][0] : "Time" };
+}
 
 async function Team({ params }: { params: Promise<{ sigla: string }> }) {
   const { sigla } = await params;

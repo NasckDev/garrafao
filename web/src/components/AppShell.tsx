@@ -2,28 +2,27 @@
 
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import Link from "next/link";
-import { createContext, Suspense, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { isRetryable } from "@/api/client";
 import { startInstall } from "@/lib/install";
+import { introSeen, markIntroSeen, shouldAskTeams, shouldPlayIntro } from "@/lib/intro";
+import { prefersReducedMotion } from "@/lib/theme";
 import { trackOpened } from "@/lib/metrics";
 import { getPersisted, setPersisted, usePersisted } from "@/lib/storage";
-import { nick, paletteByAbbr, swatch, TEAMS } from "@/lib/teams";
-import { Ball } from "./bits";
+import { nick, paletteByAbbr, TEAMS } from "@/lib/teams";
+import { Ball, TeamCrest } from "./bits";
 import { Dock, DockBar } from "./Dock";
+import { MenuDrawer } from "./MenuDrawer";
+import { ShellContext, type Shell } from "./shell-context";
 import { Intro } from "./Intro";
 import { OfflineBanner } from "./OfflineBanner";
 import { PushSync } from "@/features/mais/PushRow";
+import { AccountSync } from "./AccountSync";
+import { ProfileChip } from "./ProfileChip";
 import { TeamSheet } from "./TeamSheet";
 import { ThemeProvider } from "./ThemeProvider";
 
-interface Shell {
-  openTeams: () => void;
-  replayIntro: () => void;
-}
-
-const ShellContext = createContext<Shell>({ openTeams: () => undefined, replayIntro: () => undefined });
-
-export const useShell = () => useContext(ShellContext);
+export { useShell } from "./shell-context";
 
 /** Classe posta pelo script do <head> enquanto a abertura da primeira visita não termina. */
 export const INTRO_VEIL = "intro-first";
@@ -34,9 +33,13 @@ function MineButton({ onClick }: { onClick: () => void }) {
   const label = house ? `Seus times: ${teams.map((abbr) => TEAMS[abbr][0]).join(", ")}. Editar` : "Escolher seus times";
   return (
     <button className="mine" type="button" aria-haspopup="dialog" aria-label={label} onClick={onClick}>
-      <b className="sw" style={house ? swatch(house) : undefined} aria-hidden="true">
-        {house ? house.abbr : "+"}
-      </b>
+      {house ? (
+        <TeamCrest abbr={house.abbr} size={32} className="mine-crest" />
+      ) : (
+        <b className="sw" aria-hidden="true">
+          +
+        </b>
+      )}
       <span aria-hidden="true">{house ? `${nick(house.name)}${teams.length > 1 ? ` +${teams.length - 1}` : ""}` : "Escolher times"}</span>
     </button>
   );
@@ -45,6 +48,7 @@ function MineButton({ onClick }: { onClick: () => void }) {
 function Shell({ children }: { children: ReactNode }) {
   const [intro, setIntro] = useState(false);
   const [teamsOpen, setTeamsOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
   const main = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -53,14 +57,14 @@ function Shell({ children }: { children: ReactNode }) {
     const standalone = window.matchMedia?.("(display-mode: standalone)").matches === true;
     trackOpened(sessionStorageOrNull(), state.optOut === true, standalone ? { modo: "app" } : undefined);
     const frame = window.requestAnimationFrame(() => {
-      if (window.location.pathname !== "/") {
-        document.documentElement.classList.remove(INTRO_VEIL);
+      const path = window.location.pathname;
+      if (shouldPlayIntro(path, introSeen(sessionStorageOrNull()), prefersReducedMotion())) {
+        setIntro(true);
         return;
       }
-      if (state.intro) {
-        document.documentElement.classList.remove(INTRO_VEIL);
-        if (!state.teams.length && !state.skipTeam) setTeamsOpen(true);
-      } else setIntro(true);
+      document.documentElement.classList.remove(INTRO_VEIL);
+      if (shouldAskTeams(path, state, !state.intro)) setTeamsOpen(true);
+      if (!state.intro) setPersisted((current) => ({ ...current, intro: true }));
     });
     return () => window.cancelAnimationFrame(frame);
   }, []);
@@ -68,14 +72,16 @@ function Shell({ children }: { children: ReactNode }) {
   const finishIntro = useCallback(() => {
     setIntro(false);
     document.documentElement.classList.remove(INTRO_VEIL);
+    markIntroSeen(sessionStorageOrNull());
     const state = getPersisted();
-    if (!state.intro) {
-      setPersisted((current) => ({ ...current, intro: true }));
-      if (!state.teams.length && !state.skipTeam) setTeamsOpen(true);
-    }
+    if (shouldAskTeams(window.location.pathname, state, !state.intro)) setTeamsOpen(true);
+    if (!state.intro) setPersisted((current) => ({ ...current, intro: true }));
   }, []);
 
-  const shell = useMemo<Shell>(() => ({ openTeams: () => setTeamsOpen(true), replayIntro: () => setIntro(true) }), []);
+  const shell = useMemo<Shell>(
+    () => ({ openTeams: () => setTeamsOpen(true), replayIntro: () => setIntro(true), openMenu: () => setMenuOpen(true), menuOpen }),
+    [menuOpen],
+  );
 
   return (
     <ShellContext.Provider value={shell}>
@@ -99,17 +105,24 @@ function Shell({ children }: { children: ReactNode }) {
             <Ball />
             Garrafão
           </Link>
-          <MineButton onClick={shell.openTeams} />
+          <div className="top-actions">
+            <ProfileChip />
+            <MineButton onClick={shell.openTeams} />
+          </div>
         </header>
         <main id="conteudo" ref={main} tabIndex={-1}>
           {children}
         </main>
       </div>
-      <Suspense fallback={<DockBar current={null} />}>
+      <Suspense fallback={<DockBar current={null} menuOpen={menuOpen} onMenu={shell.openMenu} />}>
         <Dock />
       </Suspense>
       <OfflineBanner />
       <PushSync />
+      <AccountSync />
+      <Suspense fallback={null}>
+        <MenuDrawer open={menuOpen} onClose={() => setMenuOpen(false)} />
+      </Suspense>
       <TeamSheet open={teamsOpen} onClose={() => setTeamsOpen(false)} />
     </ShellContext.Provider>
   );

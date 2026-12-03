@@ -3,21 +3,18 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useId } from "react";
-import { useAwards, useDraft, useLeaders, useSeasonEvents } from "@/api/hooks";
+import { useAwards, useDraft, useSeasonEvents } from "@/api/hooks";
 import type { Award, AwardKey, AwardWinner } from "@/api/types";
 import { Headshot, TeamLogo } from "@/components/bits";
 import { EmptyState, ErrorState, PartialNotice, Skeleton, SourceNotice } from "@/components/states";
-import { formatDate, formatGameWhen, formatNumber, lastCompletedSeason, seasonLabel, seasonYearAt } from "@/lib/format";
+import { formatDate, formatGameWhen, lastCompletedSeason, seasonLabel, seasonYearAt } from "@/lib/format";
 import { playerPath } from "@/lib/routes";
+import { posLabel } from "@/features/jogadores/model";
 import { useNow } from "@/lib/today";
 
 const SEASONS_BACK = 10;
 const MAIN_AWARDS: readonly AwardKey[] = ["mvp", "roy"];
 const OTHER_AWARDS: readonly AwardKey[] = ["dpoy", "sixth", "mip", "clutch", "allstar-mvp"];
-
-function Source({ children }: { children: string }) {
-  return <p className="source-note">Fonte: {children}</p>;
-}
 
 function Winner({ winner, size = 56 }: { winner: AwardWinner; size?: number }) {
   const { athlete, team } = winner;
@@ -26,7 +23,7 @@ function Winner({ winner, size = 56 }: { winner: AwardWinner; size?: number }) {
       <Headshot src={athlete.headshot} name={athlete.name} size={size} />
       <span className="aw-person-text">
         <Link href={playerPath(athlete.name, athlete.id)}>{athlete.name}</Link>
-        <small>{[team?.name, athlete.position].filter(Boolean).join(" · ") || "Time não informado"}</small>
+        <small>{[team?.name, posLabel(athlete.position)].filter(Boolean).join(", ") || "Time não informado"}</small>
       </span>
     </div>
   );
@@ -64,10 +61,9 @@ function ChampionCard({ awards }: { awards: ReturnType<typeof useAwards> }) {
       ) : data.failed.includes("finals") ? (
         <p className="muted">O calendário dos playoffs não carregou agora. Tente de novo em instantes.</p>
       ) : (
-        <p className="muted">A fonte ainda não tem uma final encerrada nesta temporada.</p>
+        <p className="muted">Ainda não há uma final encerrada nesta temporada.</p>
       )}
       {finalsMvp ? <AwardBlock award={finalsMvp} /> : null}
-      <Source>calendário da ESPN, jogos com a nota oficial “NBA Finals”; MVP das Finais pela API core de prêmios.</Source>
     </section>
   );
 }
@@ -101,11 +97,10 @@ function CupCard({ year, cupMvp }: { year: number; cupMvp: Award | undefined }) 
         <p className="muted">Final da Copa NBA ainda não disputada: {formatGameWhen(game)}.</p>
       ) : (
         <p className="muted">
-          {data?.months.failed.length ? "Parte do calendário não carregou, e a final da Copa NBA não apareceu nos meses lidos." : "A fonte não publica uma final da Copa NBA nesta temporada."}
+          {data?.months.failed.length ? "Parte do calendário não carregou agora, então a final da Copa NBA pode não aparecer aqui." : "A final da Copa NBA desta temporada ainda não foi divulgada."}
         </p>
       )}
       {cupMvp ? <AwardBlock award={cupMvp} /> : null}
-      <Source>calendário da ESPN, jogo com a nota oficial “NBA Cup Championship”; MVP da Copa pela API core de prêmios.</Source>
     </section>
   );
 }
@@ -134,15 +129,14 @@ function DraftCard({ year }: { year: number }) {
                   <span className="sr">Escolha {pick.overall}: </span>
                   {pick.athlete?.name ?? "Escolha sem atleta informado"}
                 </strong>
-                <small>{[pick.team?.name, pick.athlete?.position, pick.athlete?.from].filter(Boolean).join(" · ")}</small>
+                <small>{[pick.team?.name, posLabel(pick.athlete?.position), pick.athlete?.from].filter(Boolean).join(", ")}</small>
               </span>
             </li>
           ))}
         </ol>
       ) : (
-        <p className="muted">As escolhas deste Draft ainda não foram publicadas pela fonte.</p>
+        <p className="muted">As escolhas deste Draft ainda não foram divulgadas.</p>
       )}
-      <Source>ESPN, página do Draft (escolhas).</Source>
     </section>
   );
 }
@@ -159,10 +153,10 @@ function SeasonPrizes({ year }: { year: number }) {
   return (
     <>
       <SourceNotice source={awards.data} what="os prêmios" />
-      {data.failed.length ? <PartialNotice>Parte dos prêmios não carregou agora ({data.failed.length}). O que aparece abaixo veio completo da fonte.</PartialNotice> : null}
+      {data.failed.length ? <PartialNotice>Alguns prêmios ainda não apareceram; o resto está completo.</PartialNotice> : null}
       {nothing ? (
         <EmptyState title="Nenhum prêmio publicado ainda">
-          A ESPN ainda não publicou campeão nem prêmios individuais da temporada {data.label}. Eles aparecem aqui quando a fonte os publica.
+          A ESPN ainda não publicou campeão nem prêmios individuais da temporada {data.label}. Eles aparecem aqui assim que saírem.
         </EmptyState>
       ) : null}
       <div className="ev-grid aw-grid">
@@ -174,7 +168,6 @@ function SeasonPrizes({ year }: { year: number }) {
             {main.map((award) => (
               <AwardBlock key={award.key} award={award} />
             ))}
-            <Source>ESPN, API core de prêmios da temporada.</Source>
           </section>
         ) : null}
         <DraftCard year={year} />
@@ -188,60 +181,10 @@ function SeasonPrizes({ year }: { year: number }) {
                 </li>
               ))}
             </ul>
-            <Source>ESPN, API core de prêmios da temporada.</Source>
           </section>
         ) : null}
       </div>
     </>
-  );
-}
-
-function MvpRace({ season }: { season: number }) {
-  const leaders = useLeaders(season);
-  const data = leaders.data?.data;
-  return (
-    <section className="ev-card aw-race" aria-labelledby="aw-race">
-      <h2 id="aw-race">
-        Disputa pelo MVP · <span className="nowrap">{seasonLabel(season)}</span>
-      </h2>
-      <p className="muted">
-        A ESPN não publica votação nem ranking do MVP nos dados abertos. Para acompanhar a disputa, estes são os líderes estatísticos da temporada em andamento (médias por jogo).
-      </p>
-      {leaders.isPending ? (
-        <Skeleton label="Carregando os líderes da temporada…" rows={3} variant="cards" />
-      ) : leaders.isError ? (
-        <ErrorState error={leaders.error} onRetry={() => void leaders.refetch()} title="Não foi possível carregar os líderes" />
-      ) : data && data.categories.length ? (
-        <div className="aw-leaders">
-          {data.categories.map((category) => (
-            <section key={category.key} aria-label={category.name}>
-              <h3>{category.name}</h3>
-              <ol>
-                {category.leaders.map((leader, index) => (
-                  <li key={leader.athlete.id}>
-                    <span className="aw-rank" aria-hidden="true">
-                      {index + 1}
-                    </span>
-                    <Headshot src={leader.athlete.headshot} name={leader.athlete.name} size={40} />
-                    <span className="aw-person-text">
-                      <Link href={playerPath(leader.athlete.name, leader.athlete.id)}>
-                        <span className="sr">{index + 1}º: </span>
-                        {leader.athlete.name}
-                      </Link>
-                      <small>{leader.team?.abbr ?? "Time não informado"}</small>
-                    </span>
-                    <b>{formatNumber(leader.value, 1)}</b>
-                  </li>
-                ))}
-              </ol>
-            </section>
-          ))}
-        </div>
-      ) : (
-        <EmptyState title="Ainda sem líderes">A temporada {seasonLabel(season)} ainda não tem estatísticas publicadas pela fonte.</EmptyState>
-      )}
-      <Source>ESPN, líderes da temporada regular.</Source>
-    </section>
   );
 }
 
@@ -264,8 +207,7 @@ export function AwardsView({ param }: { param: string | null }) {
   const seasons = Array.from({ length: SEASONS_BACK + 1 }, (_, index) => current - index);
   return (
     <div>
-      <p className="vt-sub">Campeões, prêmios individuais e Draft de cada temporada, só com o que a ESPN publica. Nada é estimado.</p>
-      <MvpRace season={current} />
+      <p className="vt-sub">Campeões, prêmios individuais e Draft de cada temporada.</p>
       <div className="aw-bar">
         <h2 id="aw-season">Temporada {seasonLabel(year)}</h2>
         <div className="aw-select">

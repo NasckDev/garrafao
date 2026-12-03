@@ -26,8 +26,8 @@ export function EmptyState({ title, children }: { title: string; children?: Reac
 export function errorMessage(error: unknown): string {
   if (error instanceof ApiError) {
     if (error.kind === "offline") return "Sem conexão. Confira a internet e tente de novo.";
-    if (error.kind === "unavailable") return "A fonte de dados não respondeu agora. Tente de novo em instantes.";
-    if (error.kind === "not-found") return "Não encontramos esse dado na fonte.";
+    if (error.kind === "unavailable") return "Os dados não chegaram agora. Tente de novo em instantes.";
+    if (error.kind === "not-found") return "Não encontramos isso por aqui.";
     if (error.kind === "busy") return `Muitos pedidos seguidos. Tente de novo${error.retryAfter ? ` em ${error.retryAfter} s` : " em instantes"}.`;
     return error.message;
   }
@@ -65,11 +65,11 @@ export function SourceNotice({ source, what, onRetry }: { source: Pick<Sourced<u
       <p>
         {source.source === "stale" ? (
           <>
-            <strong>A fonte não respondeu agora.</strong> Mostrando {what} com dados de {when(source.capturedAt)}.
+            <strong>Não deu para atualizar agora.</strong> Mostrando {what} de {when(source.capturedAt)}.
           </>
         ) : (
           <>
-            <strong>Sem conexão com a fonte.</strong> Mostrando {what} do instantâneo gravado em {when(source.capturedAt)}.
+            <strong>Sem conexão.</strong> Mostrando {what} da última cópia salva, de {when(source.capturedAt)}.
           </>
         )}
       </p>

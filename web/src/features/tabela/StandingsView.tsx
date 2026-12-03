@@ -3,12 +3,11 @@
 import Link from "next/link";
 import { useStandings } from "@/api/hooks";
 import type { ConferenceStandings } from "@/api/types";
-import { FavButton, TeamLogo } from "@/components/bits";
+import { TeamLogo } from "@/components/bits";
 import { ErrorState, Skeleton, SourceNotice } from "@/components/states";
 import { formatNumber, formatWinPct } from "@/lib/format";
-import { track } from "@/lib/metrics";
-import { setPersisted, toggleTeam, usePersisted } from "@/lib/storage";
-import { canonicalAbbr, isTeamAbbr } from "@/lib/teams";
+import { usePersisted } from "@/lib/storage";
+import { canonicalAbbr } from "@/lib/teams";
 
 function streakText(streak: string | null): string {
   const match = /^([WL])(\d+)$/.exec(streak ?? "");
@@ -44,7 +43,6 @@ function ConferenceTable({ conference, teams }: { conference: ConferenceStanding
               <th scope="col">Casa</th>
               <th scope="col">Fora</th>
               <th scope="col"><abbr title="Saldo de pontos">Saldo</abbr></th>
-              <th scope="col"><span className="sr">Seus times</span></th>
             </tr>
           </thead>
           <tbody>
@@ -59,7 +57,7 @@ function ConferenceTable({ conference, teams }: { conference: ConferenceStanding
                     <Link className="team-cell" href={`/time/${abbr.toLowerCase()}`}>
                       <TeamLogo team={row.team} size={26} />
                       <span className="team-name">{row.team.name}</span>
-                      <span className="team-abbr" aria-hidden="true">{row.team.abbr}</span>
+                      <span className="team-abbr" aria-hidden="true">{abbr}</span>
                     </Link>
                   </th>
                   <td className="num">{row.wins}</td>
@@ -74,20 +72,6 @@ function ConferenceTable({ conference, teams }: { conference: ConferenceStanding
                   <td className="num">{row.home ?? "–"}</td>
                   <td className="num">{row.road ?? "–"}</td>
                   <td className="num">{row.pointDiff === null ? "–" : `${row.pointDiff > 0 ? "+" : ""}${row.pointDiff}`}</td>
-                  <td className="col-follow">
-                    {isTeamAbbr(abbr) ? (
-                      <FavButton
-                        active={fav}
-                        name={row.team.name}
-                        kind="team"
-                        compact
-                        onToggle={() => {
-                          if (!fav) track("escolheu_time", { time: abbr });
-                          setPersisted((current) => toggleTeam(current, abbr));
-                        }}
-                      />
-                    ) : null}
-                  </td>
                 </tr>
               );
             })}
@@ -104,7 +88,7 @@ export function StandingsView() {
   return (
     <div>
       <p className="vt-sub">
-        {standings.data?.data.season ? `Temporada ${standings.data.data.season}. ` : ""}Os 6 primeiros de cada conferência vão direto aos playoffs; do 7º ao 10º disputam o play-in.
+        {standings.data?.data.season ? `Temporada ${standings.data.data.season}. ` : ""}Toque no time para abrir a página dele.
       </p>
       {standings.isPending ? (
         <Skeleton label="Carregando classificação…" rows={6} />
@@ -113,6 +97,17 @@ export function StandingsView() {
       ) : (
         <>
           <SourceNotice source={standings.data} what="a classificação" onRetry={() => void standings.refetch()} />
+          <p className="legend-cuts">
+            <span>
+              <i className="cut solid" aria-hidden="true" /> Playoffs diretos (1º ao 6º)
+            </span>
+            <span>
+              <i className="cut dashed" aria-hidden="true" /> Play-in (7º ao 10º)
+            </span>
+            <span>
+              <i className="cut mine" aria-hidden="true" /> Seus times
+            </span>
+          </p>
           <div className="confs">
             {standings.data.data.conferences.map((conference) => (
               <ConferenceTable key={conference.id} conference={conference} teams={teams} />

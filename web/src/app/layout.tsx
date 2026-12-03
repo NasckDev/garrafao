@@ -21,8 +21,10 @@ export const metadata: Metadata = {
   title: { default: "Garrafão, NBA na cor do seu time", template: "%s · Garrafão" },
   description: "NBA em português, na cor do seu time: jogos de hoje, jogadores, classificação e prêmios com dados públicos da ESPN.",
   applicationName: "Garrafão",
-  icons: { apple: "/icons/apple-touch-icon.png" },
+  icons: { icon: [{ url: "/icon.svg", type: "image/svg+xml", sizes: "any" }], apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180", type: "image/png" }] },
   appleWebApp: { capable: true, title: "Garrafão", statusBarStyle: "black-translucent" },
+  openGraph: { type: "website", siteName: "Garrafão", locale: "pt_BR" },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {

@@ -7,12 +7,13 @@ import { useState } from "react";
 import { leaveGroup, pickWinner, useGroup, type GroupGame, type GroupView, type Side } from "@/api/groups";
 import { ApiError } from "@/api/client";
 import type { ApiResult } from "@/api/client";
+import { TeamLogo } from "@/components/bits";
 import { EmptyState, Skeleton } from "@/components/states";
 import { formatDayLong, isDayKey, shiftDay } from "@/lib/format";
 import { groupError, invitePath } from "@/lib/groups";
 import { track } from "@/lib/metrics";
-import { forgetGroup, setPersisted, usePersisted, type GroupEntry } from "@/lib/storage";
-import { swatch, teamPalette } from "@/lib/teams";
+import { challengeDay } from "@/lib/challenge";
+import { forgetGroup, recordAction, setPersisted, usePersisted, type GroupEntry } from "@/lib/storage";
 import { buzz } from "@/lib/theme";
 import { useToday } from "@/lib/today";
 import { statusLine } from "@/features/jogos/GameCard";
@@ -92,9 +93,7 @@ function PickCard({ item, group, onPicked }: { item: GroupGame; group: GroupEntr
         const lose = game.state === "post" && !team.winner;
         return (
           <div key={s.side} className={`game-t${lose ? " lose" : ""}`}>
-            <span className="sw" style={team.team.tbd ? undefined : swatch(teamPalette(team.team))} aria-hidden="true">
-              {team.team.tbd ? "?" : teamPalette(team.team).abbr}
-            </span>
+            <TeamLogo team={team.team} size={36} />
             <span>
               <strong>{s.name}</strong>
               <small>{s.side === "home" ? "Mandante" : "Visitante"}</small>
@@ -257,6 +256,7 @@ export function GroupPage({ code }: { code: string }) {
   const view = query.data?.data;
 
   const onPicked = (gameId: string, side: Side) => {
+    setPersisted((current) => recordAction(current, challengeDay(new Date())));
     client.setQueryData<ApiResult<GroupView>>(["group", code, date, group?.token ?? null], (old) =>
       old ? { ...old, data: { ...old.data, games: old.data.games?.map((g) => (g.game.id === gameId ? { ...g, myPick: side } : g)) ?? null } } : old,
     );
@@ -314,9 +314,9 @@ export function GroupPage({ code }: { code: string }) {
                 </button>
               </div>
             ) : view && view.games === null ? (
-              <EmptyState title="Jogos indisponíveis agora">A fonte dos jogos não respondeu. O ranking continua valendo; tente de novo em instantes.</EmptyState>
+              <EmptyState title="Jogos indisponíveis agora">Os jogos não carregaram agora. O ranking continua valendo; tente de novo em instantes.</EmptyState>
             ) : view && view.games && view.games.length === 0 ? (
-              <EmptyState title="Sem jogos neste dia">A fonte não tem jogos da NBA marcados para {date ? formatDayLong(date) : "este dia"}. Use as setas para ver outro dia.</EmptyState>
+              <EmptyState title="Sem jogos neste dia">Não há jogos da NBA marcados para {date ? formatDayLong(date) : "este dia"}. Use as setas para ver outro dia.</EmptyState>
             ) : view?.games ? (
               <ul className="games-grid pick-list">
                 {view.games.map((item) => (

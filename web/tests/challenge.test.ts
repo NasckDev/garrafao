@@ -1,72 +1,44 @@
 import { describe, expect, it } from "vitest";
-import { answerFor, challengeDay, clues, hintList, shareText, status, TRIES, type ChallengePlayer } from "@/lib/challenge";
+import { challengeDay, challengeNumber, distribution, formatDuration, shareText, TRIES, type Mark } from "@/lib/challenge";
 
-const player = (patch: Partial<ChallengePlayer>): ChallengePlayer => ({
-  id: "1",
-  name: "Fulano Silva",
-  last: "Silva",
-  teamAbbr: "BOS",
-  posAbbr: "PG",
-  posGroup: "G",
-  posName: "Armador",
-  heightIn: 76,
-  age: 25,
-  jersey: "7",
-  ...patch,
-});
+const row = (...marks: Mark[]) => ({ clues: marks.map((mark) => ({ mark })) });
 
 describe("Quem é o cara?", () => {
-  it("o dia é o do aparelho e o jogador do dia é o mesmo para todo mundo", () => {
+  it("o dia do aparelho vale para a sequência de ações", () => {
     expect(challengeDay(new Date(2026, 11, 2, 23, 59))).toBe("2026-12-02");
-    const ids = ["100", "101", "102", "103"];
-    expect(answerFor("2026-12-02", ids)).toBe(answerFor("2026-12-02", [...ids]));
-    expect(ids).toContain(answerFor("2026-12-03", ids));
-    expect(answerFor("2026-12-02", [])).toBeNull();
   });
 
-  it("pistas: certo, perto (até 2) com seta e errado", () => {
-    const answer = player({ id: "9", teamAbbr: "BOS", posAbbr: "PG", heightIn: 78, age: 25, jersey: "11" });
-    const guess = player({ id: "2", teamAbbr: "NYK", posAbbr: "SG", heightIn: 77, age: 30, jersey: "11" });
-    expect(clues(guess, answer).map((c) => [c.label, c.mark, c.arrow])).toEqual([
-      ["Time", "miss", ""],
-      ["Conf.", "hit", ""],
-      ["Posição", "near", ""],
-      ["Altura", "near", "↑"],
-      ["Idade", "miss", "↓"],
-      ["Camisa", "hit", ""],
-    ]);
+  it("resultado para colar no grupo, com número do dia, grade das pistas do servidor e link", () => {
+    const text = shareText({
+      rows: [row("miss", "hit", "near", "near", "miss", "hit"), row("hit", "hit", "hit", "hit", "hit", "hit")],
+      won: true,
+      hintsUsed: 1,
+      day: "2026-12-12",
+      link: "https://garrafao-app.vercel.app/desafio",
+    });
+    const lines = text.split("\n");
+    expect(lines[0]).toBe(`Garrafão #12 2/${TRIES}, com 1 dica extra`);
+    expect(lines[1]).toBe("⬛🟩🟨🟨⬛🟩");
+    expect(lines[2]).toBe("🟩🟩🟩🟩🟩🟩");
+    expect(lines[3]).toBe("https://garrafao-app.vercel.app/desafio");
+    expect(shareText({ rows: [row("miss")], won: false, hintsUsed: 0, day: "2026-12-01", link: "x" }).split("\n")[0]).toBe(`Garrafão #1 X/${TRIES}`);
   });
 
-  it("dado ausente nunca vira acerto", () => {
-    const answer = player({ heightIn: null, jersey: null });
-    const guess = player({ id: "2", heightIn: null, jersey: null });
-    const byLabel = Object.fromEntries(clues(guess, answer).map((c) => [c.label, c.mark]));
-    expect(byLabel.Altura).toBe("miss");
-    expect(byLabel.Camisa).toBe("miss");
+  it("número do dia e distribuição dos resultados", () => {
+    expect(challengeNumber("2026-12-01")).toBe(1);
+    expect(challengeNumber("2027-01-01")).toBe(32);
+    expect(distribution([{ won: true, tries: 3 }, { won: true, tries: 3 }, { won: false, tries: 8 }, { won: true, tries: 1 }])).toEqual({
+      counts: [1, 0, 2, 0, 0, 0, 0, 0],
+      lost: 1,
+      played: 4,
+      wins: 3,
+    });
   });
 
-  it("dicas vêm dos dados do jogador, sem inventar", () => {
-    expect(hintList(player({ teamAbbr: "LAL", posName: "Pivô", age: 30, jersey: "23", last: "James" }))).toEqual([
-      "Joga no Oeste.",
-      "Joga de pivô.",
-      "Tem 30 anos.",
-      "Usa a camisa 23.",
-      "O sobrenome começa com J.",
-    ]);
-    expect(hintList(player({ teamAbbr: null, posName: null, age: null, jersey: null, last: "X" }))).toEqual(["O sobrenome começa com X."]);
-  });
-
-  it("fim de jogo por acerto ou por tentativas", () => {
-    expect(status(["1", "9"], "9")).toEqual({ won: true, over: true, left: TRIES - 2 });
-    expect(status(Array.from({ length: TRIES }, (_, i) => String(i + 10)), "9")).toMatchObject({ won: false, over: true, left: 0 });
-    expect(status([], "9")).toMatchObject({ over: false, left: TRIES });
-  });
-
-  it("resultado para colar no grupo", () => {
-    const answer = player({ id: "9" });
-    const text = shareText([player({ id: "2", teamAbbr: "LAL", heightIn: 90 }), answer], answer, 1);
-    expect(text.split("\n")[0]).toBe(`Garrafão, Quem é o cara? 2/${TRIES}, com 1 dica extra`);
-    expect(text.split("\n")[2]).toBe("🟩🟩🟩🟩🟩🟩");
-    expect(shareText([player({ id: "2" })], answer, 0).split("\n")[0]).toBe(`Garrafão, Quem é o cara? X/${TRIES}`);
+  it("tempo da partida no ranking", () => {
+    expect(formatDuration(48_400)).toBe("48 s");
+    expect(formatDuration(185_000)).toBe("3 min 05 s");
+    expect(formatDuration(3_720_000)).toBe("1 h 02 min");
+    expect(formatDuration(null)).toBe("–");
   });
 });

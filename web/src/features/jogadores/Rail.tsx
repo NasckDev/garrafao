@@ -1,5 +1,6 @@
 "use client";
 
+import { Headshot } from "@/components/bits";
 import { useEffect, useRef } from "react";
 import { swatch, teamPalette } from "@/lib/teams";
 import { animate, EASE, prefersReducedMotion } from "@/lib/theme";
@@ -45,8 +46,9 @@ export function Rail({ players, remote, selectedId, favorites, message, onSelect
         const fav = favorites.includes(p.id);
         return (
           <button key={p.id} className="chip" type="button" data-id={p.id} aria-current={p.id === selectedId} onClick={(event) => onSelect(p.id, event.currentTarget, p.name)}>
-            <span className="sw" style={swatch(palette)} aria-hidden="true">
-              {p.jersey ?? ""}
+            <span className="sw sw-photo" style={swatch(palette)} aria-hidden="true">
+              <Headshot src={p.headshot} name={p.name} size={46} />
+              {p.jersey ? <i>{p.jersey}</i> : null}
             </span>
             <strong>
               {p.name}

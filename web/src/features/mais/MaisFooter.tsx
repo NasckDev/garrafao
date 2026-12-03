@@ -63,7 +63,7 @@ export function MaisFooter() {
             </Link>
           </p>
         </div>
-        <div>
+        <div className="foot-keys">
           <h2>Atalhos</h2>
           <ul>
             <li>Arraste a foto para o lado para trocar de jogador</li>

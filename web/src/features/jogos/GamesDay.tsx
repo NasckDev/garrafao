@@ -5,12 +5,12 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo } from "react";
 import { useScoreboard } from "@/api/hooks";
 import { EmptyState, ErrorState, PartialNotice, Skeleton, SourceNotice } from "@/components/states";
-import { ageText, formatDayLong, shiftDay } from "@/lib/format";
-import { usePageVisible, useSecondsSince } from "@/lib/polling";
+import { formatDayLong, shiftDay } from "@/lib/format";
 import { gamesPath } from "@/lib/routes";
 import { usePersisted } from "@/lib/storage";
 import { useToday } from "@/lib/today";
-import { GameCard, isMine, sortGames } from "./GameCard";
+import { useHighlights } from "@/api/hooks";
+import { GameList, starsByGame } from "./GameList";
 
 /** Faixa de dias no padrão do seletor do protótipo: dia a dia, sem pular datas. */
 function DayStrip({ date, today }: { date: string; today: string | null }) {
@@ -46,7 +46,7 @@ function DayStrip({ date, today }: { date: string; today: string | null }) {
         <span aria-hidden="true">→</span>
       </Link>
       {today && date !== today ? (
-        <Link className="btn small" href={gamesPath(today)}>
+        <Link className="btn small today-chip" href={gamesPath(today)}>
           Voltar para hoje
         </Link>
       ) : null}
@@ -65,10 +65,10 @@ export function GamesDay({ date }: { date: string }) {
   }, [gameId, router]);
   const { teams } = usePersisted();
   const board = useScoreboard(date);
-  const visible = usePageVisible();
-  const seconds = useSecondsSince(board.dataUpdatedAt || undefined);
   const current = board.data?.data.date === date ? board.data : undefined;
-  const games = useMemo(() => sortGames(current?.data.games ?? [], teams), [current, teams]);
+  const games = useMemo(() => current?.data.games ?? [], [current]);
+  const highlights = useHighlights(games.some((g) => g.state === "post") ? date : null);
+  const stars = useMemo(() => starsByGame(highlights.data?.data.highlights), [highlights.data]);
   const stale = board.isPlaceholderData || !current;
 
   return (
@@ -77,21 +77,10 @@ export function GamesDay({ date }: { date: string }) {
         <span aria-hidden="true">←</span> Hoje
       </Link>
       <h1 className="vt">Jogos</h1>
-      <p className="vt-sub">Placares da rodada, com horários no fuso do seu aparelho. Jogos dos seus times aparecem primeiro.</p>
+      <p className="vt-sub">Placares da rodada. Jogos dos seus times aparecem primeiro.</p>
       <DayStrip date={date} today={today} />
       <div className="board-meta">
         <h2 className="board-day">{formatDayLong(date)}</h2>
-        {current && !stale ? (
-          <p className="updated">
-            {current.data.hasLive ? (
-              <>
-                <span className="pulse" aria-hidden="true" />
-                {visible ? "Atualizando a cada 15 s" : "Atualização pausada com a aba em segundo plano"} ·{" "}
-              </>
-            ) : null}
-            Atualizado {ageText(seconds ?? 0)}
-          </p>
-        ) : null}
       </div>
 
       {board.isError && !board.data ? (
@@ -99,16 +88,12 @@ export function GamesDay({ date }: { date: string }) {
       ) : board.isPending || stale ? (
         <Skeleton label="Carregando placares…" rows={4} variant="cards" />
       ) : games.length === 0 ? (
-        <EmptyState title="Nenhum jogo neste dia">A fonte não tem jogos da NBA marcados para {formatDayLong(date)}. Use as setas para ver outro dia.</EmptyState>
+        <EmptyState title="Nenhum jogo neste dia">Não há jogos da NBA marcados para {formatDayLong(date)}. Use as setas para ver outro dia.</EmptyState>
       ) : (
         <>
           <SourceNotice source={current} what="os placares" onRetry={() => void board.refetch()} />
-          {board.isError ? <PartialNotice>A última atualização falhou; mostrando os placares anteriores.</PartialNotice> : null}
-          <ul className="games-grid" aria-label={`Jogos de ${formatDayLong(date)}`}>
-            {games.map((game) => (
-              <GameCard key={game.id} as="li" game={game} mine={isMine(game, teams)} detailed />
-            ))}
-          </ul>
+          {board.isError ? <PartialNotice>Sem conexão agora, mostrando o último placar.</PartialNotice> : null}
+          <GameList games={games} teams={teams} label={`Jogos de ${formatDayLong(date)}`} stars={stars} />
         </>
       )}
     </div>

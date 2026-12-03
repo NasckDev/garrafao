@@ -14,13 +14,29 @@ export const SCHEMA_VERSION = 2;
 
 export type ThemeMode = "system" | "light" | "dark";
 
+export interface Streak {
+  last: string;
+  count: number;
+  best: number;
+}
+
+/** Desafio terminado num dia (para o resumo de ontem). */
+export interface ChallengeResult {
+  day: string;
+  won: boolean;
+  tries: number;
+}
+
 export interface DailyGame {
   day: string;
   ids: string[];
   hints: number;
 }
 
-/** Grupo de palpites em que este aparelho entrou. O token é do membro e só vai no cabeçalho Authorization. */
+/**
+ * Grupo de palpites em que este aparelho entrou. O token é do membro e só vai no cabeçalho Authorization;
+ * vazio quando o grupo veio da conta (a sessão da conta basta).
+ */
 export interface GroupEntry {
   code: string;
   name: string;
@@ -38,6 +54,12 @@ export interface Persisted {
   theme: ThemeMode;
   votes: Record<string, string>;
   game: DailyGame | null;
+  /** Dias seguidos com pelo menos uma ação (voto, desafio ou palpite), com o recorde. */
+  streak: Streak | null;
+  /** Últimos desafios terminados, do mais novo ao mais antigo (até 60, para a distribuição). */
+  results: ChallengeResult[];
+  /** Convite para ligar os avisos já mostrado (ou dispensado). */
+  pushAsked?: true;
   /** Id anônimo do aparelho. */
   device: string;
   groups: GroupEntry[];
@@ -47,6 +69,7 @@ export interface Persisted {
 }
 
 export const MAX_FAVORITES = 30;
+export const MAX_VOTES = 300;
 const PLAYER_ID = /^[1-9]\d{0,11}$/;
 const GAME_ID = /^\d{1,14}$/;
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
@@ -59,6 +82,8 @@ export const DEFAULTS: Persisted = Object.freeze({
   theme: "system",
   votes: {},
   game: null,
+  streak: null,
+  results: [],
   device: "",
   groups: [],
 }) as Persisted;
@@ -76,7 +101,8 @@ const record = (value: unknown): Record<string, unknown> => (typeof value === "o
 
 function votes(value: unknown): Record<string, string> {
   const out: Record<string, string> = {};
-  for (const [game, team] of Object.entries(record(value))) if (GAME_ID.test(game) && isTeamAbbr(team)) out[game] = team;
+  const entries = Object.entries(record(value)).filter(([game, team]) => GAME_ID.test(game) && isTeamAbbr(team));
+  for (const [game, team] of entries.slice(-MAX_VOTES)) out[game] = team as string;
   return out;
 }
 
@@ -99,7 +125,7 @@ function groups(value: unknown): GroupEntry[] {
       typeof g.code === "string" &&
       GROUP_CODE.test(g.code) &&
       typeof g.token === "string" &&
-      GROUP_TOKEN.test(g.token) &&
+      (g.token === "" || GROUP_TOKEN.test(g.token)) &&
       typeof g.name === "string" &&
       g.name.length > 0 &&
       g.name.length <= 40 &&
@@ -112,6 +138,58 @@ function groups(value: unknown): GroupEntry[] {
     if (ok && !out.some((x) => x.code === g.code)) out.push({ code: g.code as string, name: g.name as string, memberId: g.memberId as number, nickname: g.nickname as string, token: g.token as string });
   }
   return out.slice(0, MAX_GROUPS);
+}
+
+const count = (value: unknown) => (typeof value === "number" && Number.isInteger(value) && value >= 1 && value <= 10_000 ? value : null);
+
+function streak(value: unknown): Streak | null {
+  const data = record(value);
+  const current = count(data.count);
+  if (typeof data.last !== "string" || !DAY.test(data.last) || current === null) return null;
+  return { last: data.last, count: current, best: Math.max(current, count(data.best) ?? current) };
+}
+
+function results(value: unknown): ChallengeResult[] {
+  if (!Array.isArray(value)) return [];
+  const out: ChallengeResult[] = [];
+  for (const item of value) {
+    const r = record(item);
+    const tries = count(r.tries);
+    if (typeof r.day === "string" && DAY.test(r.day) && typeof r.won === "boolean" && tries !== null && tries <= 8 && !out.some((x) => x.day === r.day)) {
+      out.push({ day: r.day, won: r.won, tries });
+    }
+  }
+  return out.slice(0, 60);
+}
+
+/** Guarda o resultado do desafio do dia (o mais novo primeiro). */
+export function recordResult(current: Persisted, result: ChallengeResult): Persisted {
+  return { ...current, results: results([result, ...current.results]) };
+}
+
+/** Qualquer ação do dia (voto, desafio, palpite) mantém a sequência viva. */
+export function recordAction(current: Persisted, day: string): Persisted {
+  const next = advanceStreak(current.streak, day);
+  return next === current.streak ? current : { ...current, streak: next };
+}
+
+/** Dia seguinte a AAAA-MM-DD (calendário, sem fuso). */
+const nextDay = (day: string) => {
+  const date = new Date(Date.UTC(Number(day.slice(0, 4)), Number(day.slice(5, 7)) - 1, Number(day.slice(8, 10)) + 1));
+  return date.toISOString().slice(0, 10);
+};
+
+/** Terminar o desafio do dia conta para a sequência; pular um dia recomeça do 1. */
+export function advanceStreak(current: Streak | null, day: string): Streak {
+  if (current?.last === day) return current;
+  const value = current && nextDay(current.last) === day ? current.count + 1 : 1;
+  return { last: day, count: value, best: Math.max(value, current?.best ?? 0) };
+}
+
+/** Sequência que ainda vale hoje: terminou hoje ou ontem. */
+export function liveStreak(current: Streak | null, today: string): number {
+  if (!current) return 0;
+  return current.last === today || nextDay(current.last) === today ? current.count : 0;
 }
 
 const device = (value: unknown) => (typeof value === "string" && DEVICE.test(value) ? value : "");
@@ -130,11 +208,14 @@ export function migrate(raw: unknown): Persisted {
       theme: themeMode(data.theme),
       votes: votes(data.votes),
       game: dailyGame(data.game),
+      streak: streak(data.streak),
+      results: results(data.results),
       device: device(data.device),
       groups: groups(data.groups),
       ...(data.optOut === true ? { optOut: true as const } : {}),
       ...(data.intro === true ? { intro: true as const } : {}),
       ...(data.skipTeam === true ? { skipTeam: true as const } : {}),
+      ...(data.pushAsked === true ? { pushAsked: true as const } : {}),
     };
   }
   if (data.version === 1) {

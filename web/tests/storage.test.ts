@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { DEFAULTS, forgetGroup, LEGACY_KEY, load, migrate, saveGroup, SCHEMA_VERSION, setHouse, STORAGE_KEY, togglePlayer, toggleTeam, type KeyValueStore } from "@/lib/storage";
+import { advanceStreak, DEFAULTS, forgetGroup, liveStreak, recordAction, recordResult, LEGACY_KEY, load, migrate, saveGroup, SCHEMA_VERSION, setHouse, STORAGE_KEY, togglePlayer, toggleTeam, type KeyValueStore } from "@/lib/storage";
 
 class MemoryStore implements KeyValueStore {
   data = new Map<string, string>();
@@ -39,6 +39,8 @@ describe("estado local v2: validação", () => {
       theme: "system",
       votes: { "401": "BOS" },
       game: { day: "2026-12-02", ids: ["3975"], hints: 0 },
+      streak: null,
+      results: [],
       device: "",
       groups: [],
       intro: true,
@@ -111,9 +113,9 @@ describe("grupos de palpites no aparelho", () => {
   it("guarda só grupos válidos, sem repetir código", () => {
     const state = migrate({
       ...DEFAULTS,
-      groups: [good, { ...good, name: "Repetido" }, { ...good, code: "curto" }, { ...good, code: "BbCdEfGh_-123456", token: "x" }, { ...good, code: "CbCdEfGh_-123456", memberId: 0 }, "lixo"],
+      groups: [good, { ...good, name: "Repetido" }, { ...good, code: "curto" }, { ...good, code: "BbCdEfGh_-123456", token: "x" }, { ...good, code: "DbCdEfGh_-123456", token: "" }, { ...good, code: "CbCdEfGh_-123456", memberId: 0 }, "lixo"],
     });
-    expect(state.groups).toEqual([good]);
+    expect(state.groups).toEqual([good, { ...good, code: "DbCdEfGh_-123456", token: "" }]);
   });
 
   it("entrar de novo atualiza e sair tira da lista", () => {
@@ -121,5 +123,40 @@ describe("grupos de palpites no aparelho", () => {
     state = saveGroup(state, { ...good, nickname: "Outro" });
     expect(state.groups).toEqual([{ ...good, nickname: "Outro" }]);
     expect(forgetGroup(state, good.code).groups).toEqual([]);
+  });
+});
+
+describe("sequência do desafio", () => {
+  it("dias seguidos somam, pular recomeça, o mesmo dia não conta duas vezes", () => {
+    let s = advanceStreak(null, "2026-12-30");
+    s = advanceStreak(s, "2026-12-31");
+    s = advanceStreak(s, "2027-01-01");
+    expect(s).toEqual({ last: "2027-01-01", count: 3, best: 3 });
+    expect(advanceStreak(s, "2027-01-01")).toBe(s);
+    expect(advanceStreak(s, "2027-01-03")).toEqual({ last: "2027-01-03", count: 1, best: 3 });
+  });
+
+  it("vale hoje se terminou hoje ou ontem", () => {
+    expect(liveStreak({ last: "2026-12-01", count: 4, best: 4 }, "2026-12-02")).toBe(4);
+    expect(liveStreak({ last: "2026-11-30", count: 4, best: 6 }, "2026-12-02")).toBe(0);
+    expect(liveStreak(null, "2026-12-02")).toBe(0);
+    expect(migrate({ ...DEFAULTS, streak: { last: "lixo", count: 2 } }).streak).toBeNull();
+  });
+});
+
+describe("hábito diário", () => {
+  it("qualquer ação do dia conta uma vez para a sequência", () => {
+    let state = recordAction(DEFAULTS, "2026-12-01");
+    state = recordAction(state, "2026-12-02");
+    expect(recordAction(state, "2026-12-02")).toBe(state);
+    expect(state.streak).toEqual({ last: "2026-12-02", count: 2, best: 2 });
+  });
+
+  it("guarda os últimos desafios, sem repetir dia, e descarta lixo", () => {
+    let state = recordResult(DEFAULTS, { day: "2026-12-01", won: true, tries: 3 });
+    state = recordResult(state, { day: "2026-12-02", won: false, tries: 8 });
+    expect(state.results.map((r) => r.day)).toEqual(["2026-12-02", "2026-12-01"]);
+    expect(migrate({ ...DEFAULTS, results: [{ day: "x", won: true, tries: 2 }, { day: "2026-12-01", won: "sim", tries: 2 }] }).results).toEqual([]);
+    expect(migrate({ ...DEFAULTS, streak: { last: "2026-12-01", count: 5 } }).streak).toEqual({ last: "2026-12-01", count: 5, best: 5 });
   });
 });

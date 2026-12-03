@@ -1,9 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import type { Game, GameCompetitor } from "@/api/types";
-import { formatGameWhen, formatTime, gameLabel, gameStatusText, periodShort } from "@/lib/format";
-import { canonicalAbbr, swatch, teamPalette } from "@/lib/teams";
+import type { Game, GameCompetitor, Highlight } from "@/api/types";
+import { formatGameWhen, formatNumber, formatTime, gameLabel, gameStatusText, periodShort } from "@/lib/format";
+import { Headshot, TeamLogo } from "@/components/bits";
+import { canonicalAbbr } from "@/lib/teams";
 import { Poll } from "./Poll";
 
 export const isMine = (game: Game, teams: readonly string[]) =>
@@ -82,19 +83,13 @@ export function LineScore({ game }: { game: Game }) {
 }
 
 function Side({ game, side }: { game: Game; side: GameCompetitor }) {
-  const palette = teamPalette(side.team.tbd ? null : side.team, side.team.name);
   const lose = game.state === "post" && !side.winner;
   return (
-    <div className={`game-t${lose ? " lose" : ""}`}>
-      <span className="sw" style={side.team.tbd ? undefined : swatch(palette)} aria-hidden="true">
-        {side.team.tbd ? "?" : palette.abbr}
-      </span>
-      <span>
+    <div className={`gc-team${lose ? " lose" : ""}${game.state === "post" && side.winner ? " won" : ""}`}>
+      <TeamLogo team={side.team} size={40} />
+      <span className="gc-name">
         <strong>{side.team.tbd ? "A definir" : side.team.shortName}</strong>
-        <small>
-          {side.homeAway === "home" ? "Mandante" : "Visitante"}
-          {side.record ? `, ${side.record}` : ""}
-        </small>
+        {side.record ? <small>{side.record}</small> : null}
       </span>
       {game.state === "pre" ? null : (
         <b>
@@ -106,25 +101,57 @@ function Side({ game, side }: { game: Game; side: GameCompetitor }) {
   );
 }
 
-export function GameCard({ game, mine, detailed = false, withDate = false, as: Tag = "article" }: { game: Game; mine: boolean; detailed?: boolean; withDate?: boolean; as?: "article" | "li" }) {
-  const name = (side: GameCompetitor) => (side.team.tbd ? "A definir" : side.team.name);
-  return (
-    <Tag className={`game${mine ? " is-mine" : ""}`} data-state={game.state}>
-      <p className={`game-st${game.state === "in" ? " live" : ""}`}>
-        {game.state === "in" ? <i aria-hidden="true" /> : null}
-        {statusLine(game, withDate)}
-        {mine ? <span className="mine-tag">seu time</span> : null}
+/** Situação no topo do cartão: selo "Ao vivo" pulsando, horário ou resultado. */
+function Status({ game, withDate }: { game: Game; withDate: boolean }) {
+  if (game.state === "in") {
+    return (
+      <p className="gc-status live">
+        <span className="live-badge">
+          <i aria-hidden="true" />
+          Ao vivo
+        </span>
+        <span>{gameStatusText(game)}</span>
       </p>
-      <Side game={game} side={game.away} />
-      <Side game={game} side={game.home} />
+    );
+  }
+  return <p className="gc-status">{statusLine(game, withDate)}</p>;
+}
+
+export function GameCard({ game, mine, detailed = false, withDate = false, star, as: Tag = "article" }: { game: Game; mine: boolean; detailed?: boolean; withDate?: boolean; star?: Highlight; as?: "article" | "li" }) {
+  const name = (side: GameCompetitor) => (side.team.tbd ? "A definir" : side.team.shortName);
+  const mark = !game.home.team.tbd ? game.home.team : null;
+  const label = gameLabel(game);
+  const special = game.note !== null || game.kind !== "regular";
+  return (
+    <Tag className={`gc${mine ? " is-mine" : ""}`} data-state={game.state}>
+      {mark ? (
+        <span className="gc-mark" aria-hidden="true">
+          <TeamLogo team={mark} size={150} />
+        </span>
+      ) : null}
+      <div className="gc-top">
+        <Status game={game} withDate={withDate} />
+        {special ? (
+          <span className="game-kind" lang={label.lang}>
+            {label.text}
+          </span>
+        ) : null}
+        {mine ? <span className="mine-tag">seu time</span> : null}
+      </div>
+      <Link className="gc-hit" href={`/jogo/${game.id}`} aria-label={`${name(game.away)} @ ${name(game.home)}: ver o jogo`}>
+        <Side game={game} side={game.away} />
+        <Side game={game} side={game.home} />
+      </Link>
+      {star ? (
+        <p className="gc-star">
+          <Headshot src={star.athlete.headshot} name={star.athlete.name} size={28} />
+          <span>
+            {star.athlete.name} <b>{formatNumber(star.pts, 0)} pts</b>
+          </span>
+        </p>
+      ) : null}
       {detailed ? <LineScore game={game} /> : null}
       <Poll game={game} />
-      <div className="game-foot">
-        <GameTag game={game} />
-        <Link className="btn ghost small" href={`/jogo/${game.id}`}>
-          Detalhes<span className="sr">: {name(game.away)} contra {name(game.home)}</span>
-        </Link>
-      </div>
     </Tag>
   );
 }
