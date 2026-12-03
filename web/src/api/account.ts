@@ -26,18 +26,51 @@ export interface Providers {
   recovery: boolean;
 }
 
-/** Conta da sessão (cookie da própria API). Sem conta, `null`; com a API de contas fora, erro. */
-export async function fetchMe(signal?: AbortSignal): Promise<Profile | null> {
+const ACCOUNT_HINT = "garrafao:conta";
+
+/** Marca no aparelho que existe conta, para não consultar a API à toa a cada página. */
+export function markAccount(on: boolean): void {
   try {
-    return (await apiGet<Profile>("/me", {}, signal)).data;
+    if (on) localStorage.setItem(ACCOUNT_HINT, "1");
+    else localStorage.removeItem(ACCOUNT_HINT);
+  } catch {
+    return;
+  }
+}
+
+function accountLikely(): boolean {
+  try {
+    if (localStorage.getItem(ACCOUNT_HINT) === "1") return true;
+    const { pathname, search } = window.location;
+    return pathname.startsWith("/perfil") || new URLSearchParams(search).has("google");
+  } catch {
+    return true;
+  }
+}
+
+/** Conta da sessão (cookie da própria API). Sem conta, null; com a API de contas fora, erro. */
+export async function fetchMe(signal?: AbortSignal, force = false): Promise<Profile | null> {
+  if (!force && !accountLikely()) return null;
+  try {
+    const profile = (await apiGet<Profile>("/me", {}, signal)).data;
+    markAccount(true);
+    return profile;
   } catch (error) {
-    if (error instanceof ApiError && error.status === 401) return null;
+    if (error instanceof ApiError && error.status === 401) {
+      markAccount(false);
+      return null;
+    }
     throw error;
   }
 }
 
+const remember = (profile: Profile): Profile => {
+  markAccount(true);
+  return profile;
+};
+
 export const createAccount = async () =>
-  (await apiSend<Profile>("POST", "/me", {})).data;
+  remember((await apiSend<Profile>("POST", "/me", {})).data);
 export const renameAccount = async (nickname: string) =>
   (await apiSend<Profile>("PATCH", "/me", { nickname })).data;
 export const suggestNicknames = async () =>
@@ -48,8 +81,11 @@ export const fetchProviders = async () =>
 export const createRecoveryCode = async () =>
   (await apiSend<{ code: string }>("POST", "/me/recovery", {})).data.code;
 export const loginWithRecovery = async (code: string) =>
-  (await apiSend<Profile>("POST", "/auth/recovery", { code })).data;
-export const logout = () => apiSend<null>("DELETE", "/me/session", {});
+  remember((await apiSend<Profile>("POST", "/auth/recovery", { code })).data);
+export const logout = async () => {
+  await apiSend<null>("DELETE", "/me/session", {});
+  markAccount(false);
+};
 export const myGroups = async () =>
   (
     await apiGet<{ groups: { group: GroupInfo; member: MemberInfo }[] }>(
@@ -92,13 +128,15 @@ export async function loginWithPasskey(): Promise<Profile> {
     publicKey: requestOptions(options),
   })) as PublicKeyCredential | null;
   if (!credential) throw new Error("cancelado");
-  return (
-    await apiSend<Profile>(
-      "POST",
-      "/auth/passkey/verify",
-      credentialJson(credential),
-    )
-  ).data;
+  return remember(
+    (
+      await apiSend<Profile>(
+        "POST",
+        "/auth/passkey/verify",
+        credentialJson(credential),
+      )
+    ).data,
+  );
 }
 
 export const ME_KEY = ["me"] as const;
@@ -127,7 +165,7 @@ export function useEnsureAccount() {
   return useCallback(async (): Promise<Profile> => {
     const known = client.getQueryData<Profile | null>(ME_KEY);
     if (known) return known;
-    const current = await fetchMe();
+    const current = await fetchMe(undefined, true);
     const profile = current ?? (await createAccount());
     client.setQueryData(ME_KEY, profile);
     return profile;
