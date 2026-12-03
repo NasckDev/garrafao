@@ -23,6 +23,7 @@ import {
 import { ApiError } from "@/api/client";
 import { Skeleton } from "@/components/states";
 import { safeProfileImage } from "@/lib/urls";
+import { useSyncStatus } from "@/lib/stateSync";
 import { passkeysSupported } from "@/lib/webauthn";
 
 const GOOGLE_START = "/api/v1/auth/google/start?return=/perfil";
@@ -50,6 +51,17 @@ function Notice({
       role={tone === "error" ? "alert" : "status"}
     >
       {children}
+    </p>
+  );
+}
+
+/** Times, favoritos e sequência acompanham a conta; quando tudo foi enviado, confirma sem jargão. */
+function SyncLine() {
+  const status = useSyncStatus();
+  return (
+    <p className="pf-sync">
+      Seus times, favoritos e sequência ficam salvos na sua conta.
+      {status === "saved" ? <span className="pf-saved" role="status"> Salvo na conta</span> : null}
     </p>
   );
 }
@@ -461,6 +473,7 @@ export function ProfileView() {
               <dd>{profile.stats.groups}</dd>
             </div>
           </dl>
+          <SyncLine />
 
           <section className="card pf-card" aria-labelledby="keepT">
             <h2 id="keepT">Não perca sua conta</h2>

@@ -27,6 +27,18 @@ export interface ChallengeResult {
   tries: number;
 }
 
+/** O que a pessoa fez num dia: votos na enquete, desafio terminado e palpites em grupo. */
+export interface DailyActivity {
+  votes: number;
+  challenge: boolean;
+  picks: number;
+}
+
+export type ActivityKind = "votes" | "challenge" | "picks";
+
+/** Voto da enquete: o lado do jogo; votos antigos guardam a sigla do time. */
+export type VoteSide = "home" | "away";
+
 export interface DailyGame {
   day: string;
   ids: string[];
@@ -52,12 +64,15 @@ export interface Persisted {
   /** Ids da ESPN. */
   players: string[];
   theme: ThemeMode;
+  /** Jogo → "home"/"away" (ou a sigla do time, em votos antigos). */
   votes: Record<string, string>;
   game: DailyGame | null;
   /** Dias seguidos com pelo menos uma ação (voto, desafio ou palpite), com o recorde. */
   streak: Streak | null;
   /** Últimos desafios terminados, do mais novo ao mais antigo (até 60, para a distribuição). */
   results: ChallengeResult[];
+  /** Atividade por dia (AAAA-MM-DD), até 400 dias. */
+  daily: Record<string, DailyActivity>;
   /** Convite para ligar os avisos já mostrado (ou dispensado). */
   pushAsked?: true;
   /** Id anônimo do aparelho. */
@@ -68,8 +83,10 @@ export interface Persisted {
   skipTeam?: true;
 }
 
-export const MAX_FAVORITES = 30;
-export const MAX_VOTES = 300;
+export const MAX_TEAMS = 30;
+export const MAX_PLAYERS = 100;
+export const MAX_VOTES = 500;
+export const MAX_DAILY_DAYS = 400;
 const PLAYER_ID = /^[1-9]\d{0,11}$/;
 const GAME_ID = /^\d{1,14}$/;
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
@@ -84,6 +101,7 @@ export const DEFAULTS: Persisted = Object.freeze({
   game: null,
   streak: null,
   results: [],
+  daily: {},
   device: "",
   groups: [],
 }) as Persisted;
@@ -91,9 +109,11 @@ export const DEFAULTS: Persisted = Object.freeze({
 const unique = <T,>(list: T[]) => [...new Set(list)];
 
 const playerIds = (value: unknown): string[] =>
-  Array.isArray(value) ? unique(value.filter((v): v is string => typeof v === "string" && PLAYER_ID.test(v))).slice(0, MAX_FAVORITES) : [];
+  Array.isArray(value) ? unique(value.filter((v): v is string => typeof v === "string" && PLAYER_ID.test(v))).slice(0, MAX_PLAYERS) : [];
 
-const teamAbbrs = (value: unknown): string[] => (Array.isArray(value) ? unique(value.filter(isTeamAbbr)).slice(0, MAX_FAVORITES) : []);
+const teamAbbrs = (value: unknown): string[] => (Array.isArray(value) ? unique(value.filter(isTeamAbbr)).slice(0, MAX_TEAMS) : []);
+
+export const isVoteSide = (value: unknown): value is VoteSide => value === "home" || value === "away";
 
 const themeMode = (value: unknown): ThemeMode => (value === "light" || value === "dark" || value === "system" ? value : DEFAULTS.theme);
 
@@ -101,7 +121,7 @@ const record = (value: unknown): Record<string, unknown> => (typeof value === "o
 
 function votes(value: unknown): Record<string, string> {
   const out: Record<string, string> = {};
-  const entries = Object.entries(record(value)).filter(([game, team]) => GAME_ID.test(game) && isTeamAbbr(team));
+  const entries = Object.entries(record(value)).filter(([game, vote]) => GAME_ID.test(game) && (isVoteSide(vote) || isTeamAbbr(vote)));
   for (const [game, team] of entries.slice(-MAX_VOTES)) out[game] = team as string;
   return out;
 }
@@ -141,13 +161,32 @@ function groups(value: unknown): GroupEntry[] {
 }
 
 const count = (value: unknown) => (typeof value === "number" && Number.isInteger(value) && value >= 1 && value <= 10_000 ? value : null);
+const amount = (value: unknown) => (typeof value === "number" && Number.isInteger(value) && value >= 0 && value <= 10_000 ? value : 0);
 
 function streak(value: unknown): Streak | null {
   const data = record(value);
-  const current = count(data.count);
+  const current = typeof data.count === "number" ? amount(data.count) : null;
   if (typeof data.last !== "string" || !DAY.test(data.last) || current === null) return null;
-  return { last: data.last, count: current, best: Math.max(current, count(data.best) ?? current) };
+  return { last: data.last, count: current, best: Math.max(current, amount(data.best)) };
 }
+
+/** Atividade por dia, validada; mantém os dias mais recentes. */
+export function dailyLog(value: unknown): Record<string, DailyActivity> {
+  const days = Object.entries(record(value))
+    .filter(([day]) => DAY.test(day))
+    .sort(([a], [b]) => (a < b ? 1 : -1))
+    .slice(0, MAX_DAILY_DAYS);
+  const out: Record<string, DailyActivity> = {};
+  for (const [day, raw] of days.reverse()) {
+    const item = record(raw);
+    const entry = { votes: amount(item.votes), challenge: item.challenge === true, picks: amount(item.picks) };
+    if (entry.votes || entry.challenge || entry.picks) out[day] = entry;
+  }
+  return out;
+}
+
+/** Quem já usava antes do registro diário: os desafios terminados viram dias com desafio. */
+const dailyFromResults = (list: ChallengeResult[]) => dailyLog(Object.fromEntries(list.map((r) => [r.day, { votes: 0, challenge: true, picks: 0 }])));
 
 function results(value: unknown): ChallengeResult[] {
   if (!Array.isArray(value)) return [];
@@ -167,10 +206,14 @@ export function recordResult(current: Persisted, result: ChallengeResult): Persi
   return { ...current, results: results([result, ...current.results]) };
 }
 
-/** Qualquer ação do dia (voto, desafio, palpite) mantém a sequência viva. */
-export function recordAction(current: Persisted, day: string): Persisted {
+/** Qualquer ação do dia (voto, desafio, palpite) mantém a sequência viva e entra na atividade do dia. */
+export function recordAction(current: Persisted, day: string, kind?: ActivityKind): Persisted {
   const next = advanceStreak(current.streak, day);
-  return next === current.streak ? current : { ...current, streak: next };
+  const withStreak = next === current.streak ? current : { ...current, streak: next };
+  if (!kind || !DAY.test(day)) return withStreak;
+  const today = current.daily[day] ?? { votes: 0, challenge: false, picks: 0 };
+  const bumped = kind === "challenge" ? { ...today, challenge: true } : { ...today, [kind]: today[kind] + 1 };
+  return { ...withStreak, daily: dailyLog({ ...current.daily, [day]: bumped }) };
 }
 
 /** Dia seguinte a AAAA-MM-DD (calendário, sem fuso). */
@@ -210,6 +253,7 @@ export function migrate(raw: unknown): Persisted {
       game: dailyGame(data.game),
       streak: streak(data.streak),
       results: results(data.results),
+      daily: data.daily === undefined ? dailyFromResults(results(data.results)) : dailyLog(data.daily),
       device: device(data.device),
       groups: groups(data.groups),
       ...(data.optOut === true ? { optOut: true as const } : {}),
@@ -295,6 +339,11 @@ export function resetPersistedCache() {
   state = null;
 }
 
+/** Avisa a cada mudança do estado (nesta aba ou em outra). */
+export function watchPersisted(listener: () => void): () => void {
+  return subscribe(listener);
+}
+
 function subscribe(listener: () => void) {
   listeners.add(listener);
   const onStorage = (event: StorageEvent) => {
@@ -315,14 +364,14 @@ export function usePersisted(): Persisted {
 
 export function togglePlayer(current: Persisted, id: string): Persisted {
   if (!PLAYER_ID.test(id)) return current;
-  const players = current.players.includes(id) ? current.players.filter((x) => x !== id) : [id, ...current.players].slice(0, MAX_FAVORITES);
+  const players = current.players.includes(id) ? current.players.filter((x) => x !== id) : [id, ...current.players].slice(0, MAX_PLAYERS);
   return { ...current, players };
 }
 
 /** Liga ou desliga um time do coração; o novo entra no fim da lista (o primeiro continua pintando a casa). */
 export function toggleTeam(current: Persisted, abbr: string): Persisted {
   if (!isTeamAbbr(abbr)) return current;
-  const teams = current.teams.includes(abbr) ? current.teams.filter((x) => x !== abbr) : [...current.teams, abbr].slice(0, MAX_FAVORITES);
+  const teams = current.teams.includes(abbr) ? current.teams.filter((x) => x !== abbr) : [...current.teams, abbr].slice(0, MAX_TEAMS);
   return { ...current, teams };
 }
 

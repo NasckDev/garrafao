@@ -15,7 +15,7 @@ const EMPTY: readonly string[] = [];
 /** Guarda no aparelho o fim da partida (sequência e distribuição), uma vez por dia. */
 function saveOutcome(day: string, status: ChallengeStatus) {
   setPersisted((current) =>
-    current.results.some((r) => r.day === day) ? current : recordResult(recordAction(current, day), { day, won: status.solved, tries: status.guesses.length }),
+    current.results.some((r) => r.day === day) ? current : recordResult(recordAction(current, day, "challenge"), { day, won: status.solved, tries: status.guesses.length }),
   );
 }
 

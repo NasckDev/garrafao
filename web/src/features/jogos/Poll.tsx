@@ -7,6 +7,7 @@ import { usePoll } from "@/api/hooks";
 import type { Game, GameCompetitor, PollCounts } from "@/api/types";
 import { TeamLogo } from "@/components/bits";
 import { challengeDay } from "@/lib/challenge";
+import { votedAbbr } from "@/lib/daily";
 import { recordAction, setPersisted, usePersisted } from "@/lib/storage";
 import { canonicalAbbr, isTeamAbbr, teamPalette } from "@/lib/teams";
 import { teamFill } from "@/lib/teamfill";
@@ -38,7 +39,7 @@ export function Poll({ game }: { game: Game }) {
   });
   if (!ready) return null;
 
-  const vote = votes[game.id];
+  const vote = votedAbbr(votes[game.id], game);
   const sides: SideInfo[] = (["away", "home"] as const).map((side) => {
     const competitor = game[side];
     return { side, abbr: canonicalAbbr(competitor.team.abbr), name: competitor.team.shortName, competitor, fill: teamFill(teamPalette(competitor.team)) };
@@ -53,7 +54,7 @@ export function Poll({ game }: { game: Game }) {
   if (!open && !showBars && !(winner && vote)) return null;
 
   const choose = (s: SideInfo) => {
-    setPersisted((current) => recordAction({ ...current, votes: { ...current.votes, [game.id]: s.abbr } }, challengeDay(new Date())));
+    setPersisted((current) => recordAction({ ...current, votes: { ...current.votes, [game.id]: s.side } }, challengeDay(new Date()), current.votes[game.id] === undefined ? "votes" : undefined));
     buzz([10, 30, 10]);
     if (device) send.mutate(s.side);
   };

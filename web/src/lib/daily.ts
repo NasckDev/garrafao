@@ -1,13 +1,19 @@
 import type { Game } from "@/api/types";
 import { canonicalAbbr } from "./teams";
 
+/** Sigla do time escolhido num voto: o voto guarda o lado do jogo (votos antigos guardam a própria sigla). */
+export function votedAbbr(vote: string | undefined, game: Pick<Game, "home" | "away">): string | undefined {
+  if (vote === "home" || vote === "away") return canonicalAbbr(game[vote].team.abbr);
+  return vote;
+}
+
 /** Votos da enquete num conjunto de jogos: quantos foram votados e, dos encerrados, quantos acertaram. */
 export function voteSummary(votes: Readonly<Record<string, string>>, games: readonly Game[]) {
   let voted = 0;
   let decided = 0;
   let hits = 0;
   for (const game of games) {
-    const vote = votes[game.id];
+    const vote = votedAbbr(votes[game.id], game);
     if (!vote) continue;
     voted++;
     if (game.state !== "post") continue;
