@@ -18,6 +18,7 @@ import { Intro } from "./Intro";
 import { OfflineBanner } from "./OfflineBanner";
 import { PushSync } from "@/features/mais/PushRow";
 import { AccountSync } from "./AccountSync";
+import { StateSync } from "./StateSync";
 import { ProfileChip } from "./ProfileChip";
 import { TeamSheet } from "./TeamSheet";
 import { ThemeProvider } from "./ThemeProvider";
@@ -120,6 +121,7 @@ function Shell({ children }: { children: ReactNode }) {
       <OfflineBanner />
       <PushSync />
       <AccountSync />
+      <StateSync />
       <Suspense fallback={null}>
         <MenuDrawer open={menuOpen} onClose={() => setMenuOpen(false)} />
       </Suspense>

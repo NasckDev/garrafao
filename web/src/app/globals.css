@@ -1229,3 +1229,6 @@ dialog.drawer::backdrop { background: rgb(4 6 9 / .55); }
 .pf-other[open] summary::after { content: "–"; }
 .pf-other summary h2 { margin: 0; }
 @media (min-width: 1024px) { .top-profile { padding-right: 4px; } .top-profile .nick { display: none; } }
+.pf-sync { margin: 0 0 14px; color: var(--muted); font-size: .9rem; }
+.pf-saved { display: inline-flex; align-items: center; gap: 4px; margin-left: 6px; color: var(--ink); font-weight: 700; }
+.pf-saved::before { content: "✓"; color: #1F8A4C; font-weight: 900; }

@@ -256,7 +256,7 @@ export function GroupPage({ code }: { code: string }) {
   const view = query.data?.data;
 
   const onPicked = (gameId: string, side: Side) => {
-    setPersisted((current) => recordAction(current, challengeDay(new Date())));
+    setPersisted((current) => recordAction(current, challengeDay(new Date()), "picks"));
     client.setQueryData<ApiResult<GroupView>>(["group", code, date, group?.token ?? null], (old) =>
       old ? { ...old, data: { ...old.data, games: old.data.games?.map((g) => (g.game.id === gameId ? { ...g, myPick: side } : g)) ?? null } } : old,
     );
